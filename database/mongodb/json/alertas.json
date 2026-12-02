@@ -1,0 +1,1651 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "tipo": "VACUNACION",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Firulais",
+  "fecha_programada": {
+   "$date": "2024-04-08T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-04-08T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "1"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "1"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-04-08T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-04-08T10:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Michi",
+  "fecha_programada": {
+   "$date": "2024-04-17T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-04-17T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "2"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "2"
+   },
+   "correo": "admin02@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-04-17T08:02:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2024-04-17T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-04-18T00:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Rocky",
+  "fecha_programada": {
+   "$date": "2024-04-26T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-04-26T08:05:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "3"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "3"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-04-26T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-04-27T13:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Luna",
+  "fecha_programada": {
+   "$date": "2024-05-05T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-05-05T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "4"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "4"
+   },
+   "correo": "admin04@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-05-05T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-05-05T22:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Max",
+  "fecha_programada": {
+   "$date": "2024-05-14T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-05-14T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "5"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "5"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-05-14T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-05-14T11:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Nala",
+  "fecha_programada": {
+   "$date": "2024-05-23T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-05-23T08:05:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "6"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "6"
+   },
+   "correo": "admin06@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-05-23T08:02:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2024-05-23T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-05-24T06:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Toby",
+  "fecha_programada": {
+   "$date": "2024-06-01T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-06-01T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "7"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "7"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-06-01T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-06-01T22:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Kira",
+  "fecha_programada": {
+   "$date": "2024-06-10T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-06-10T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "8"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "8"
+   },
+   "correo": "admin08@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-06-10T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-06-10T16:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "tipo": "VACUNACION",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Bruno",
+  "fecha_programada": {
+   "$date": "2024-06-19T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-06-19T08:05:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "9"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "9"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-06-19T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-06-20T00:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Mia",
+  "fecha_programada": {
+   "$date": "2024-06-28T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-06-28T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "10"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "10"
+   },
+   "correo": "admin10@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-06-28T08:02:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2024-06-28T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-06-28T19:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Coco",
+  "fecha_programada": {
+   "$date": "2024-07-07T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-07-07T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "11"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "11"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-07-07T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-07-08T07:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Simba",
+  "fecha_programada": {
+   "$date": "2024-07-16T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-07-16T08:05:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "12"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "12"
+   },
+   "correo": "admin12@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-07-16T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-07-17T06:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Lola",
+  "fecha_programada": {
+   "$date": "2024-07-25T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-07-25T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "13"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "13"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-07-25T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-07-25T21:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "EMAIL",
+  "mensaje": "Control programado para el animal Thor",
+  "fecha_programada": {
+   "$date": "2024-08-03T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-08-03T08:05:00Z"
+  },
+  "estado": "ATENDIDA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "14"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "14"
+   },
+   "correo": "admin14@huellitas.pe",
+   "asunto": "Recordatorio de control veterinario"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-08-03T08:02:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2024-08-03T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-08-04T10:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "tipo": "CONTROL_MEDICO",
+  "canal": "SISTEMA",
+  "mensaje": "Control programado para el animal Canela",
+  "fecha_programada": {
+   "$date": "2024-08-12T08:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2024-08-12T08:05:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "TRATAMIENTO",
+   "id_tratamiento": {
+    "$numberInt": "15"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADMINISTRADOR",
+   "id_administrador": {
+    "$numberInt": "15"
+   }
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2024-08-12T08:05:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "TrazHuella",
+    "codigo_respuesta": {
+     "$numberInt": "0"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2024-08-12T18:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-04-01T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-04-01T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "16"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "16"
+   },
+   "correo": "adoptante16@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-04-01T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-04-04T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-04-04T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "17"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "17"
+   },
+   "telefono": "972000017",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-04-04T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-04-04T19:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-04-07T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-04-07T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "18"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "18"
+   },
+   "correo": "adoptante18@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-04-07T09:00:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-04-07T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-04-10T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-04-10T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "19"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "19"
+   },
+   "telefono": "972000019",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-04-10T09:00:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-04-10T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-04-11T14:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-04-13T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-04-13T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "20"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "20"
+   },
+   "correo": "adoptante20@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-04-13T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-04-14T01:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-10-30T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-10-30T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "21"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "8"
+   },
+   "telefono": "972000008",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-10-30T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-10-31T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-10-31T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "22"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "9"
+   },
+   "correo": "adoptante09@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-10-31T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-10-31T11:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-01T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-11-01T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "23"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "10"
+   },
+   "telefono": "972000010",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-01T09:00:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-11-01T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-02T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-11-02T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "24"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "11"
+   },
+   "correo": "adoptante11@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-02T09:00:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-11-02T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-11-03T05:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-03T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-11-03T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "25"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "12"
+   },
+   "telefono": "972000012",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-03T09:00:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "503"
+    },
+    "detalle": "Servicio del proveedor no disponible"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-11-03T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-11-03T11:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-04T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-11-04T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "26"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "13"
+   },
+   "correo": "adoptante13@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-04T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": true,
+   "fecha_lectura": {
+    "$date": "2025-11-05T08:01:00Z"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-05T09:00:00Z"
+  },
+  "fecha_envio": {
+   "$date": "2025-11-05T09:01:00Z"
+  },
+  "estado": "ENVIADA",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "27"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "14"
+   },
+   "telefono": "972000014",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-05T09:01:00Z"
+    },
+    "estado": "ENTREGADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "200"
+    },
+    "detalle": "Entregado al destinatario"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-06T09:00:00Z"
+  },
+  "estado": "PENDIENTE",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "28"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "15"
+   },
+   "correo": "adoptante15@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-06T09:15:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "550"
+    },
+    "detalle": "Destino no disponible, se reintentará"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-11-06T09:30:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "550"
+    },
+    "detalle": "Destino no disponible, se reintentará"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "WHATSAPP",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-07T09:00:00Z"
+  },
+  "estado": "PENDIENTE",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "29"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "16"
+   },
+   "telefono": "972000016",
+   "plantilla": "seguimiento_post_adopcion_v1"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-07T09:15:00Z"
+    },
+    "estado": "REBOTADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "470"
+    },
+    "detalle": "Destino no disponible, se reintentará"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-11-07T09:30:00Z"
+    },
+    "estado": "REBOTADO",
+    "proveedor": "Twilio",
+    "codigo_respuesta": {
+     "$numberInt": "470"
+    },
+    "detalle": "Destino no disponible, se reintentará"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "tipo": "SEGUIMIENTO_POST_ADOPCION",
+  "canal": "EMAIL",
+  "mensaje": "Recuerde completar el seguimiento de su mascota adoptada",
+  "fecha_programada": {
+   "$date": "2025-11-08T09:00:00Z"
+  },
+  "estado": "PENDIENTE",
+  "origen": {
+   "tipo": "SEGUIMIENTO",
+   "id_seguimiento": {
+    "$numberInt": "30"
+   }
+  },
+  "destinatario": {
+   "tipo": "ADOPTANTE",
+   "id_adoptante": {
+    "$numberInt": "17"
+   },
+   "correo": "adoptante17@gmail.com",
+   "asunto": "Seguimiento de su mascota adoptada"
+  },
+  "intentos": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "fecha": {
+     "$date": "2025-11-08T09:15:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "550"
+    },
+    "detalle": "Destino no disponible, se reintentará"
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "fecha": {
+     "$date": "2025-11-08T09:30:00Z"
+    },
+    "estado": "FALLIDO",
+    "proveedor": "SendGrid",
+    "codigo_respuesta": {
+     "$numberInt": "550"
+    },
+    "detalle": "Destino no disponible, se reintentará"
+   }
+  ],
+  "lectura": {
+   "leido": false
+  }
+ }
+]

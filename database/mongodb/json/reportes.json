@@ -1,0 +1,2093 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "id_albergue": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-12-02T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-01-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-01-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "1"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-03T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "586"
+    },
+    "descargas": {
+     "$numberInt": "73"
+    },
+    "compartidos": {
+     "$numberInt": "21"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Aceptan voluntarios?",
+     "fecha": {
+      "$date": "2025-12-08T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "1"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g01_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "1"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g01_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "id_albergue": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-12-03T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-02-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-02-28T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "2"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-04T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "FACEBOOK"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "583"
+    },
+    "descargas": {
+     "$numberInt": "41"
+    },
+    "compartidos": {
+     "$numberInt": "16"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Cómo puedo donar alimento?",
+     "fecha": {
+      "$date": "2025-12-11T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "2"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g02_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "2"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g02_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "id_albergue": {
+   "$numberInt": "2"
+  },
+  "id_donante": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2025-12-04T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-03-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-03-31T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "3"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-05T09:00:00Z"
+   },
+   "canales": [
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "289"
+    },
+    "descargas": {
+     "$numberInt": "48"
+    },
+    "compartidos": {
+     "$numberInt": "8"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "3"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-06T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "3"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g03_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "id_albergue": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2025-12-05T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-04-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-04-30T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "4"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-06T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "681"
+    },
+    "descargas": {
+     "$numberInt": "75"
+    },
+    "compartidos": {
+     "$numberInt": "29"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "4"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g04_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "id_albergue": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2025-12-06T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-05-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-05-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "5"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-07T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "FACEBOOK"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1441"
+    },
+    "descargas": {
+     "$numberInt": "240"
+    },
+    "compartidos": {
+     "$numberInt": "62"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-09T09:00:00Z"
+     },
+     "respondido": true
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-15T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "5"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g05_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "id_albergue": {
+   "$numberInt": "3"
+  },
+  "id_donante": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2025-12-07T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-06-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-06-30T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "6"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-08T09:00:00Z"
+   },
+   "canales": [
+    "INSTAGRAM",
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "497"
+    },
+    "descargas": {
+     "$numberInt": "49"
+    },
+    "compartidos": {
+     "$numberInt": "23"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "6"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-09T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "6"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g06_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "6"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g06_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "id_albergue": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-12-08T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-07-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-07-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "7"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-09T09:00:00Z"
+   },
+   "canales": [
+    "FACEBOOK",
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1351"
+    },
+    "descargas": {
+     "$numberInt": "135"
+    },
+    "compartidos": {
+     "$numberInt": "61"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "7"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g07_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "7"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g07_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "id_albergue": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-12-09T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-08-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-08-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "8"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-10T09:00:00Z"
+   },
+   "canales": [
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1173"
+    },
+    "descargas": {
+     "$numberInt": "167"
+    },
+    "compartidos": {
+     "$numberInt": "29"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2025-12-12T09:00:00Z"
+     },
+     "respondido": true
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2025-12-19T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "8"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g08_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "id_albergue": {
+   "$numberInt": "5"
+  },
+  "id_donante": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2025-12-10T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-09-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-09-30T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "9"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-11T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "185"
+    },
+    "descargas": {
+     "$numberInt": "18"
+    },
+    "compartidos": {
+     "$numberInt": "4"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "9"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-12T09:00:00Z"
+     },
+     "respondido": true
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Aceptan voluntarios?",
+     "fecha": {
+      "$date": "2025-12-16T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "9"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g09_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "id_albergue": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2025-12-11T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-10-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-10-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "10"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-12T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO",
+    "FACEBOOK"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "400"
+    },
+    "descargas": {
+     "$numberInt": "33"
+    },
+    "compartidos": {
+     "$numberInt": "17"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-19T09:00:00Z"
+     },
+     "respondido": false
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-13T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "10"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g10_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "10"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g10_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "id_albergue": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2025-12-12T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-11-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-11-30T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "11"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-13T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1209"
+    },
+    "descargas": {
+     "$numberInt": "151"
+    },
+    "compartidos": {
+     "$numberInt": "30"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-16T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "11"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g11_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "11"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g11_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "id_albergue": {
+   "$numberInt": "6"
+  },
+  "id_donante": {
+   "$numberInt": "12"
+  },
+  "fecha": {
+   "$date": "2025-12-13T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-12-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-12-31T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "12"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-14T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "411"
+    },
+    "descargas": {
+     "$numberInt": "29"
+    },
+    "compartidos": {
+     "$numberInt": "16"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "12"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-15T09:00:00Z"
+     },
+     "respondido": true
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-17T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "12"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g12_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "id_albergue": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-12-14T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-01-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-01-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "13"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-15T09:00:00Z"
+   },
+   "canales": [
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1068"
+    },
+    "descargas": {
+     "$numberInt": "97"
+    },
+    "compartidos": {
+     "$numberInt": "50"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-16T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "13"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g13_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "13"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g13_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "id_albergue": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-12-15T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-02-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-02-28T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "14"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-16T09:00:00Z"
+   },
+   "canales": [
+    "CORREO",
+    "WEB",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1351"
+    },
+    "descargas": {
+     "$numberInt": "112"
+    },
+    "compartidos": {
+     "$numberInt": "34"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "14"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g14_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "id_albergue": {
+   "$numberInt": "8"
+  },
+  "id_donante": {
+   "$numberInt": "15"
+  },
+  "fecha": {
+   "$date": "2025-12-16T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-03-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-03-31T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "15"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-17T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "898"
+    },
+    "descargas": {
+     "$numberInt": "64"
+    },
+    "compartidos": {
+     "$numberInt": "35"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "15"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-18T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "15"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g15_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "15"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g15_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "id_albergue": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2025-12-17T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-04-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-04-30T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "16"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-18T09:00:00Z"
+   },
+   "canales": [
+    "INSTAGRAM",
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1231"
+    },
+    "descargas": {
+     "$numberInt": "205"
+    },
+    "compartidos": {
+     "$numberInt": "41"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "16"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g16_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "16"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g16_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "id_albergue": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2025-12-18T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-05-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-05-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "17"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-19T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "995"
+    },
+    "descargas": {
+     "$numberInt": "71"
+    },
+    "compartidos": {
+     "$numberInt": "29"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2025-12-24T09:00:00Z"
+     },
+     "respondido": false
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2025-12-26T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "17"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g17_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "17"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g17_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "id_albergue": {
+   "$numberInt": "9"
+  },
+  "id_donante": {
+   "$numberInt": "18"
+  },
+  "fecha": {
+   "$date": "2025-12-19T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-06-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-06-30T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "18"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-20T09:00:00Z"
+   },
+   "canales": [
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1018"
+    },
+    "descargas": {
+     "$numberInt": "127"
+    },
+    "compartidos": {
+     "$numberInt": "29"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "18"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-21T09:00:00Z"
+     },
+     "respondido": true
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Excelente trabajo",
+     "fecha": {
+      "$date": "2025-12-28T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "18"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g18_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "18"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g18_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "id_albergue": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-12-20T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-07-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-07-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "19"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-21T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1425"
+    },
+    "descargas": {
+     "$numberInt": "237"
+    },
+    "compartidos": {
+     "$numberInt": "67"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Cómo puedo donar alimento?",
+     "fecha": {
+      "$date": "2025-12-29T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "19"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g19_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "19"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g19_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "id_albergue": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-12-21T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-08-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-08-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "20"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-22T09:00:00Z"
+   },
+   "canales": [
+    "FACEBOOK",
+    "WEB",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "215"
+    },
+    "descargas": {
+     "$numberInt": "14"
+    },
+    "compartidos": {
+     "$numberInt": "9"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Cómo puedo donar alimento?",
+     "fecha": {
+      "$date": "2025-12-23T09:00:00Z"
+     },
+     "respondido": false
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2025-12-25T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "20"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g20_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "id_albergue": {
+   "$numberInt": "11"
+  },
+  "id_donante": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-12-22T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-09-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-09-30T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "21"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-23T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "FACEBOOK"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "532"
+    },
+    "descargas": {
+     "$numberInt": "76"
+    },
+    "compartidos": {
+     "$numberInt": "17"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "1"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-24T09:00:00Z"
+     },
+     "respondido": true
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Aceptan voluntarios?",
+     "fecha": {
+      "$date": "2025-12-26T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "21"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g21_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "id_albergue": {
+   "$numberInt": "11"
+  },
+  "fecha": {
+   "$date": "2025-12-23T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-10-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-10-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "22"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-24T09:00:00Z"
+   },
+   "canales": [
+    "INSTAGRAM",
+    "WEB",
+    "FACEBOOK"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1063"
+    },
+    "descargas": {
+     "$numberInt": "118"
+    },
+    "compartidos": {
+     "$numberInt": "27"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2025-12-27T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "22"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g22_comprobante_escaneado.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "id_albergue": {
+   "$numberInt": "12"
+  },
+  "fecha": {
+   "$date": "2025-12-24T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-11-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-11-30T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "23"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-25T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "FACEBOOK",
+    "CORREO"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "906"
+    },
+    "descargas": {
+     "$numberInt": "113"
+    },
+    "compartidos": {
+     "$numberInt": "22"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "23"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g23_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "23"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g23_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "id_albergue": {
+   "$numberInt": "12"
+  },
+  "id_donante": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-12-25T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-12-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-12-31T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "24"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-26T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "INSTAGRAM",
+    "FACEBOOK"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1166"
+    },
+    "descargas": {
+     "$numberInt": "194"
+    },
+    "compartidos": {
+     "$numberInt": "29"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "DONANTE",
+     "id_donante": {
+      "$numberInt": "4"
+     },
+     "texto": "Gracias por mostrar en qué se usó mi aporte",
+     "fecha": {
+      "$date": "2025-12-27T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "24"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g24_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "24"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g24_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "id_albergue": {
+   "$numberInt": "13"
+  },
+  "fecha": {
+   "$date": "2025-12-26T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-01-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-01-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "25"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-27T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "835"
+    },
+    "descargas": {
+     "$numberInt": "55"
+    },
+    "compartidos": {
+     "$numberInt": "34"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "Muy claro el reporte",
+     "fecha": {
+      "$date": "2026-01-02T09:00:00Z"
+     },
+     "respondido": true
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "25"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g25_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "25"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g25_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "id_albergue": {
+   "$numberInt": "13"
+  },
+  "fecha": {
+   "$date": "2025-12-27T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-02-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-02-28T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "26"
+   }
+  ],
+  "publicacion": {
+   "estado": "PUBLICADO",
+   "fecha": {
+    "$date": "2025-12-28T09:00:00Z"
+   },
+   "canales": [
+    "INSTAGRAM",
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "1279"
+    },
+    "descargas": {
+     "$numberInt": "116"
+    },
+    "compartidos": {
+     "$numberInt": "63"
+    }
+   },
+   "comentarios": [
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Cómo puedo donar alimento?",
+     "fecha": {
+      "$date": "2026-01-02T09:00:00Z"
+     },
+     "respondido": false
+    },
+    {
+     "autor": "PUBLICO",
+     "texto": "¿Aceptan voluntarios?",
+     "fecha": {
+      "$date": "2026-01-02T09:00:00Z"
+     },
+     "respondido": false
+    }
+   ],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "26"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g26_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "26"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g26_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "id_albergue": {
+   "$numberInt": "14"
+  },
+  "id_donante": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-12-28T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-03-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-03-31T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "27"
+   }
+  ],
+  "publicacion": {
+   "estado": "BORRADOR",
+   "fecha": {
+    "$date": "2025-12-29T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "0"
+    },
+    "descargas": {
+     "$numberInt": "0"
+    },
+    "compartidos": {
+     "$numberInt": "0"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "27"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g27_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "27"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g27_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "id_albergue": {
+   "$numberInt": "14"
+  },
+  "fecha": {
+   "$date": "2025-12-01T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-04-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-04-30T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "28"
+   }
+  ],
+  "publicacion": {
+   "estado": "BORRADOR",
+   "fecha": {
+    "$date": "2025-12-30T09:00:00Z"
+   },
+   "canales": [
+    "INSTAGRAM",
+    "WEB"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "0"
+    },
+    "descargas": {
+     "$numberInt": "0"
+    },
+    "compartidos": {
+     "$numberInt": "0"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "28"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g28_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "28"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g28_foto_compra.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "id_albergue": {
+   "$numberInt": "15"
+  },
+  "fecha": {
+   "$date": "2025-12-02T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-05-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-05-31T00:00:00Z"
+  },
+  "observacion": "Reporte general de transparencia",
+  "gastos": [
+   {
+    "$numberInt": "29"
+   }
+  ],
+  "publicacion": {
+   "estado": "ARCHIVADO",
+   "fecha": {
+    "$date": "2025-12-03T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "CORREO",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "0"
+    },
+    "descargas": {
+     "$numberInt": "0"
+    },
+    "compartidos": {
+     "$numberInt": "0"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "29"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g29_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "29"
+     },
+     "tipo": "FOTO_USO",
+     "url": "https://storage.huellitas.pe/evidencias/g29_foto_uso.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "id_albergue": {
+   "$numberInt": "15"
+  },
+  "id_donante": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-12-03T09:00:00Z"
+  },
+  "periodo_inicio": {
+   "$date": "2025-06-01T00:00:00Z"
+  },
+  "periodo_fin": {
+   "$date": "2025-06-30T00:00:00Z"
+  },
+  "observacion": "Reporte personalizado para donante",
+  "gastos": [
+   {
+    "$numberInt": "30"
+   }
+  ],
+  "publicacion": {
+   "estado": "ARCHIVADO",
+   "fecha": {
+    "$date": "2025-12-04T09:00:00Z"
+   },
+   "canales": [
+    "WEB",
+    "INSTAGRAM"
+   ],
+   "interacciones": {
+    "vistas": {
+     "$numberInt": "0"
+    },
+    "descargas": {
+     "$numberInt": "0"
+    },
+    "compartidos": {
+     "$numberInt": "0"
+    }
+   },
+   "comentarios": [],
+   "evidencias": [
+    {
+     "id_gasto": {
+      "$numberInt": "30"
+     },
+     "tipo": "COMPROBANTE_ESCANEADO",
+     "url": "https://storage.huellitas.pe/evidencias/g30_comprobante_escaneado.jpg"
+    },
+    {
+     "id_gasto": {
+      "$numberInt": "30"
+     },
+     "tipo": "FOTO_COMPRA",
+     "url": "https://storage.huellitas.pe/evidencias/g30_foto_compra.jpg"
+    }
+   ]
+  }
+ }
+]

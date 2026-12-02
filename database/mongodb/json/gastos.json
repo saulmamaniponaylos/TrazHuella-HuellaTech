@@ -1,0 +1,962 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "id_albergue": {
+   "$numberInt": "1"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-02-15T00:00:00Z"
+  },
+  "categoria": "MEDICINA",
+  "descripcion": "Compra de medicina para el albergue",
+  "monto": {
+   "$numberDouble": "103.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "16"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000001",
+   "fecha_emision": {
+    "$date": "2025-02-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "230.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "id_albergue": {
+   "$numberInt": "1"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-02-15T00:00:00Z"
+  },
+  "categoria": "SERVICIOS",
+  "descripcion": "Compra de servicios para el albergue",
+  "monto": {
+   "$numberDouble": "127.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "16"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000001",
+   "fecha_emision": {
+    "$date": "2025-02-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "230.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "id_albergue": {
+   "$numberInt": "2"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2025-03-15T00:00:00Z"
+  },
+  "categoria": "ALQUILER",
+  "descripcion": "Compra de alquiler para el albergue",
+  "monto": {
+   "$numberDouble": "150.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "17"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000002",
+   "fecha_emision": {
+    "$date": "2025-03-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "324.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "id_albergue": {
+   "$numberInt": "2"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2025-03-15T00:00:00Z"
+  },
+  "categoria": "LIMPIEZA",
+  "descripcion": "Compra de limpieza para el albergue",
+  "monto": {
+   "$numberDouble": "174.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "17"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000002",
+   "fecha_emision": {
+    "$date": "2025-03-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "324.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "id_albergue": {
+   "$numberInt": "3"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2025-04-15T00:00:00Z"
+  },
+  "categoria": "OTROS",
+  "descripcion": "Compra de otros para el albergue",
+  "monto": {
+   "$numberDouble": "197.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "18"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000003",
+   "fecha_emision": {
+    "$date": "2025-04-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "418.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "id_albergue": {
+   "$numberInt": "3"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2025-04-15T00:00:00Z"
+  },
+  "categoria": "ALIMENTO",
+  "descripcion": "Compra de alimento para el albergue",
+  "monto": {
+   "$numberDouble": "221.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "18"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000003",
+   "fecha_emision": {
+    "$date": "2025-04-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "418.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "id_albergue": {
+   "$numberInt": "4"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-05-15T00:00:00Z"
+  },
+  "categoria": "MEDICINA",
+  "descripcion": "Compra de medicina para el albergue",
+  "monto": {
+   "$numberDouble": "244.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "19"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000004",
+   "fecha_emision": {
+    "$date": "2025-05-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "512.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "id_albergue": {
+   "$numberInt": "4"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-05-15T00:00:00Z"
+  },
+  "categoria": "SERVICIOS",
+  "descripcion": "Compra de servicios para el albergue",
+  "monto": {
+   "$numberDouble": "268.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "19"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000004",
+   "fecha_emision": {
+    "$date": "2025-05-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "512.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "id_albergue": {
+   "$numberInt": "5"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2025-06-15T00:00:00Z"
+  },
+  "categoria": "ALQUILER",
+  "descripcion": "Compra de alquiler para el albergue",
+  "monto": {
+   "$numberDouble": "291.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "20"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000005",
+   "fecha_emision": {
+    "$date": "2025-06-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "606.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "id_albergue": {
+   "$numberInt": "5"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2025-06-15T00:00:00Z"
+  },
+  "categoria": "LIMPIEZA",
+  "descripcion": "Compra de limpieza para el albergue",
+  "monto": {
+   "$numberDouble": "315.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "20"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000005",
+   "fecha_emision": {
+    "$date": "2025-06-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "606.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "id_albergue": {
+   "$numberInt": "6"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2025-07-15T00:00:00Z"
+  },
+  "categoria": "OTROS",
+  "descripcion": "Compra de otros para el albergue",
+  "monto": {
+   "$numberDouble": "338.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "21"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000006",
+   "fecha_emision": {
+    "$date": "2025-07-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "700.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "id_albergue": {
+   "$numberInt": "6"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2025-07-15T00:00:00Z"
+  },
+  "categoria": "ALIMENTO",
+  "descripcion": "Compra de alimento para el albergue",
+  "monto": {
+   "$numberDouble": "362.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "21"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000006",
+   "fecha_emision": {
+    "$date": "2025-07-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "700.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "id_albergue": {
+   "$numberInt": "7"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-08-15T00:00:00Z"
+  },
+  "categoria": "MEDICINA",
+  "descripcion": "Compra de medicina para el albergue",
+  "monto": {
+   "$numberDouble": "385.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "22"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000007",
+   "fecha_emision": {
+    "$date": "2025-08-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "794.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "id_albergue": {
+   "$numberInt": "7"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-08-15T00:00:00Z"
+  },
+  "categoria": "SERVICIOS",
+  "descripcion": "Compra de servicios para el albergue",
+  "monto": {
+   "$numberDouble": "409.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "22"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000007",
+   "fecha_emision": {
+    "$date": "2025-08-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "794.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "id_albergue": {
+   "$numberInt": "8"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2025-09-15T00:00:00Z"
+  },
+  "categoria": "ALQUILER",
+  "descripcion": "Compra de alquiler para el albergue",
+  "monto": {
+   "$numberDouble": "432.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "23"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000008",
+   "fecha_emision": {
+    "$date": "2025-09-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "888.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "id_albergue": {
+   "$numberInt": "8"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2025-09-15T00:00:00Z"
+  },
+  "categoria": "LIMPIEZA",
+  "descripcion": "Compra de limpieza para el albergue",
+  "monto": {
+   "$numberDouble": "456.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "23"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000008",
+   "fecha_emision": {
+    "$date": "2025-09-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "888.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "id_albergue": {
+   "$numberInt": "9"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2025-10-15T00:00:00Z"
+  },
+  "categoria": "OTROS",
+  "descripcion": "Compra de otros para el albergue",
+  "monto": {
+   "$numberDouble": "479.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "24"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000009",
+   "fecha_emision": {
+    "$date": "2025-10-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "982.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "id_albergue": {
+   "$numberInt": "9"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2025-10-15T00:00:00Z"
+  },
+  "categoria": "ALIMENTO",
+  "descripcion": "Compra de alimento para el albergue",
+  "monto": {
+   "$numberDouble": "503.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "24"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000009",
+   "fecha_emision": {
+    "$date": "2025-10-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "982.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "id_albergue": {
+   "$numberInt": "10"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-11-15T00:00:00Z"
+  },
+  "categoria": "MEDICINA",
+  "descripcion": "Compra de medicina para el albergue",
+  "monto": {
+   "$numberDouble": "526.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "25"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000010",
+   "fecha_emision": {
+    "$date": "2025-11-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1076.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "id_albergue": {
+   "$numberInt": "10"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-11-15T00:00:00Z"
+  },
+  "categoria": "SERVICIOS",
+  "descripcion": "Compra de servicios para el albergue",
+  "monto": {
+   "$numberDouble": "550.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "25"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000010",
+   "fecha_emision": {
+    "$date": "2025-11-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1076.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "id_albergue": {
+   "$numberInt": "11"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "11"
+  },
+  "fecha": {
+   "$date": "2025-12-15T00:00:00Z"
+  },
+  "categoria": "ALQUILER",
+  "descripcion": "Compra de alquiler para el albergue",
+  "monto": {
+   "$numberDouble": "573.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "26"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000011",
+   "fecha_emision": {
+    "$date": "2025-12-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1170.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "id_albergue": {
+   "$numberInt": "11"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "11"
+  },
+  "fecha": {
+   "$date": "2025-12-15T00:00:00Z"
+  },
+  "categoria": "LIMPIEZA",
+  "descripcion": "Compra de limpieza para el albergue",
+  "monto": {
+   "$numberDouble": "597.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "26"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000011",
+   "fecha_emision": {
+    "$date": "2025-12-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1170.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "id_albergue": {
+   "$numberInt": "12"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "12"
+  },
+  "fecha": {
+   "$date": "2025-01-15T00:00:00Z"
+  },
+  "categoria": "OTROS",
+  "descripcion": "Compra de otros para el albergue",
+  "monto": {
+   "$numberDouble": "620.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "27"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000012",
+   "fecha_emision": {
+    "$date": "2025-01-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1264.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "id_albergue": {
+   "$numberInt": "12"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "12"
+  },
+  "fecha": {
+   "$date": "2025-01-15T00:00:00Z"
+  },
+  "categoria": "ALIMENTO",
+  "descripcion": "Compra de alimento para el albergue",
+  "monto": {
+   "$numberDouble": "644.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "27"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000012",
+   "fecha_emision": {
+    "$date": "2025-01-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1264.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "id_albergue": {
+   "$numberInt": "13"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "13"
+  },
+  "fecha": {
+   "$date": "2025-02-15T00:00:00Z"
+  },
+  "categoria": "MEDICINA",
+  "descripcion": "Compra de medicina para el albergue",
+  "monto": {
+   "$numberDouble": "667.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "28"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000013",
+   "fecha_emision": {
+    "$date": "2025-02-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1358.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "id_albergue": {
+   "$numberInt": "13"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "13"
+  },
+  "fecha": {
+   "$date": "2025-02-15T00:00:00Z"
+  },
+  "categoria": "SERVICIOS",
+  "descripcion": "Compra de servicios para el albergue",
+  "monto": {
+   "$numberDouble": "691.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "28"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000013",
+   "fecha_emision": {
+    "$date": "2025-02-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1358.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "id_albergue": {
+   "$numberInt": "14"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "14"
+  },
+  "fecha": {
+   "$date": "2025-03-15T00:00:00Z"
+  },
+  "categoria": "ALQUILER",
+  "descripcion": "Compra de alquiler para el albergue",
+  "monto": {
+   "$numberDouble": "714.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "29"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000014",
+   "fecha_emision": {
+    "$date": "2025-03-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1452.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "id_albergue": {
+   "$numberInt": "14"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "14"
+  },
+  "fecha": {
+   "$date": "2025-03-15T00:00:00Z"
+  },
+  "categoria": "LIMPIEZA",
+  "descripcion": "Compra de limpieza para el albergue",
+  "monto": {
+   "$numberDouble": "738.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "29"
+   },
+   "tipo": "BOLETA",
+   "numero": "B001-000014",
+   "fecha_emision": {
+    "$date": "2025-03-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1452.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "id_albergue": {
+   "$numberInt": "15"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "15"
+  },
+  "fecha": {
+   "$date": "2025-04-15T00:00:00Z"
+  },
+  "categoria": "OTROS",
+  "descripcion": "Compra de otros para el albergue",
+  "monto": {
+   "$numberDouble": "761.5"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "30"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000015",
+   "fecha_emision": {
+    "$date": "2025-04-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1546.5"
+   }
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "id_albergue": {
+   "$numberInt": "15"
+  },
+  "id_administrador_registro": {
+   "$numberInt": "15"
+  },
+  "fecha": {
+   "$date": "2025-04-15T00:00:00Z"
+  },
+  "categoria": "ALIMENTO",
+  "descripcion": "Compra de alimento para el albergue",
+  "monto": {
+   "$numberDouble": "785.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "30"
+   },
+   "tipo": "FACTURA",
+   "numero": "F001-000015",
+   "fecha_emision": {
+    "$date": "2025-04-15T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "1546.5"
+   }
+  }
+ }
+]
