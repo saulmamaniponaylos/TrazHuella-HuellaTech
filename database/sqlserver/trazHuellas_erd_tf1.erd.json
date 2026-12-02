@@ -1,0 +1,2937 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 3068,
+    "database": 2,
+    "databaseName": "TrazHuella",
+    "canvasType": "ERD",
+    "language": 4,
+    "tableNameCase": 1,
+    "columnNameCase": 1,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": 300,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "1eb983c0-ed9d-4431-be49-8710140bc67b",
+      "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+      "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+      "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+      "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+      "08fa36d9-7e47-4bf6-ace5-585f99026051",
+      "ad201758-a34c-4db9-983e-f204df089947",
+      "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+      "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+      "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+      "552b2d9d-f77c-443f-a350-00b02b4127b3",
+      "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+      "bdbc3551-a509-4f1b-9358-25b5818841b5",
+      "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc",
+      "7be97191-17c8-42cc-84cc-0bb91722da34",
+      "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+      "1793b086-1008-45c7-8feb-def4be30cd05",
+      "776a1a73-3d16-46ad-b03b-9249598f6731",
+      "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+      "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+      "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+      "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+      "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+      "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+      "81657371-016f-4227-bd00-9d34b22f0c11",
+      "50ef672a-254d-486d-85cf-fdfb80500872",
+      "03h2w0tp5bdrnz24w05rr28yg"
+    ],
+    "relationshipIds": [
+      "2bc7545c-e1f5-4846-9208-56655bd52565",
+      "f2398cc5-cd3b-49ce-bd16-1d882e4713fa",
+      "a75fc51e-874c-4d46-a87a-af271cbb5589",
+      "2a8706ac-9ddd-4892-89d7-e5d1e770a68b",
+      "baba8aaa-f45a-4f10-a935-f18f2f8e84e2",
+      "b0d9d266-353d-4b27-b51a-025f19b250e4",
+      "39289a4f-4dd2-42c2-a1ce-fbc99ea2c4ac",
+      "7a8d3c7a-3780-4153-8826-3fc2c8767c12",
+      "1b960325-ace6-4a8c-b806-f4c90451a7a9",
+      "0ab0f629-48da-432d-9728-97383304ab81",
+      "310fa9d5-e0d3-432b-910c-cc7b19067db2",
+      "0ebc913a-f4bd-464c-9763-d17bcd2f84f5",
+      "4d8ad12e-3295-4c2f-b701-bb41a30af7a0",
+      "02206f3d-c234-4364-b750-8e8e919775dc",
+      "21038ec0-b7ef-4d0c-a1af-fa3b7b0c10f1",
+      "141436e8-a659-4036-a4af-f59665f3a585",
+      "8298e962-ea0c-4d59-9eda-dad4e4578bb1",
+      "889aa82d-a5c9-4179-ab5d-12c6f9238487",
+      "02c7448c-5c16-4077-a28b-c4b6ab0ab552",
+      "0e155e21-7ba6-41cb-aeed-20e166e9c192",
+      "9e165013-1576-4d4d-a6d1-cf5efe7038ea",
+      "6c6e6063-5cf7-48ed-a967-124724381042",
+      "39f2cd74-9525-4731-87ec-885a44e567f0",
+      "b26a0fc3-d2a4-428b-adc5-cd0d93a568ac",
+      "0414e387-4f66-46ca-9a4b-5ccaaaa58dc4",
+      "d63a47f3-8c73-42f9-be7b-64576b1b554e",
+      "c83f47d9-2873-446d-9f9a-d924bb53fad6",
+      "03h1mzvvd6nfxk4iepqxwu7gb",
+      "03h1n1o3aqlxnubeq0pqjao5w",
+      "d60493b4-cc9b-410f-957a-248de55b1cc8",
+      "96c0663c-c67e-440a-b5e1-937d34190733",
+      "baf6b673-df14-4cd8-a4ed-4390dca0e9ab",
+      "02f0dc34-0ea0-47db-bb1a-0adf5c929991",
+      "03h2w3ej17oz7mzx4esg9woh2"
+    ],
+    "indexIds": [
+      "3d26f206-5978-4881-8a92-3ea5dcf03cef",
+      "6abfa53c-979e-40b5-b7ae-bba77b74110e",
+      "7f1660d7-d8fe-42a0-8a73-7fe82588ba64",
+      "f6d32256-e413-4679-83ce-3c0cd8e34013",
+      "4e477e74-243c-4ab6-a955-9676691c1914",
+      "10ce604c-4208-41da-bc8d-02f129a7cc8d"
+    ],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "03h2w0tp5bdrnz24w05rr28yg": {
+        "id": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "bitacora_auditoria",
+        "comment": "Representa el registro de las acciones realizadas por los administradores dentro del sistema, indicando qué información fue modificada, el tipo de operación y la fecha y hora en que se realizó.",
+        "columnIds": [
+          "03h2w1cvpiyuk75xea1hoql7u",
+          "03h2w3eizujseue4wd5goll7a",
+          "03h2w1l3y66gnqrc61av90jw6",
+          "03h2w1phnre0kb1uvhjisnxl0",
+          "03h2w2x8uecltmzzov43rm2cf",
+          "03h2w2yxwehvkssllffxs3t5p",
+          "03h2w34dtgf48jhevd28nrdb3"
+        ],
+        "ui": {
+          "x": 2605.3951,
+          "y": -2068.0669,
+          "color": ""
+        }
+      },
+      "08fa36d9-7e47-4bf6-ace5-585f99026051": {
+        "id": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "adoptante",
+        "comment": "Representa a la persona natural interesada en adoptar un animal rescatado, que postula y posteriormente asume la tenencia responsable.",
+        "columnIds": [
+          "30a34f6b-4592-4839-b151-1eea27ad69a4",
+          "25ae96d0-d9c6-47ce-9dd5-ec79672eda81",
+          "2476fc99-9fe6-4f23-936e-d0d2b6775d01",
+          "25ab7c15-2f1f-417f-95e6-041257e60f95",
+          "bbaa0be8-2d90-410b-93b3-dce114758265",
+          "edced0d3-36e2-4bda-ac9f-2e149fac5c8c",
+          "cefeb3f8-76e0-4d37-996b-b11497070ace"
+        ],
+        "ui": {
+          "x": 986.6402,
+          "y": -1668.1217,
+          "color": "#ca8a04"
+        }
+      },
+      "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b": {
+        "id": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "donacion",
+        "comment": "Representa la transacción de aporte realizada por un donante a un albergue, distinguiendo entre modalidad MONETARIA y en ESPECIE. Reglas: CHECK de tabla: (tipo_donacion = 'MONETARIA' AND monto IS NOT NULL AND medio_pago IS NOT NULL) OR (tipo_donacion = 'ESPECIE' AND monto IS NULL AND medio_pago IS NULL)",
+        "columnIds": [
+          "f3d9e4f3-6e1c-47a4-a505-5225c5adea34",
+          "91aaca25-b1f6-4a37-a158-4dfdac92a488",
+          "bcf62015-e304-44c9-ae94-70c3d98962f4",
+          "a904c5c9-1199-424d-baa0-416a5edc6e0b",
+          "4d82ef90-ad53-435d-aa65-07182975baf0",
+          "8c097d9f-bbdb-4bdc-8d1f-726a3024514b",
+          "d695c045-ab1d-4669-920d-6534987fce33",
+          "c236048c-26a2-431e-997a-323d9c53e47d"
+        ],
+        "ui": {
+          "x": 5436.7893,
+          "y": 196.0368,
+          "color": "#16a34a"
+        }
+      },
+      "1793b086-1008-45c7-8feb-def4be30cd05": {
+        "id": "1793b086-1008-45c7-8feb-def4be30cd05",
+        "name": "diagnostico",
+        "comment": "Representa el juicio o conclusión clínica emitida por el médico veterinario como resultado de una atención veterinaria.",
+        "columnIds": [
+          "5b96b8a2-b01e-425d-bba3-696d2fad5079",
+          "1351b97c-8203-48a9-86d1-9087d83db1a6",
+          "aa9562e7-f8c7-4d7a-916a-e599ac2b4655",
+          "9ec5810d-6281-493d-8f9d-7bc873428899",
+          "fab901cd-deed-4d34-ab1f-418934a9583c"
+        ],
+        "ui": {
+          "x": 4735.0991,
+          "y": -1376.7579,
+          "color": "#9333ea"
+        }
+      },
+      "1eb983c0-ed9d-4431-be49-8710140bc67b": {
+        "id": "1eb983c0-ed9d-4431-be49-8710140bc67b",
+        "name": "especie",
+        "comment": "Representa el catálogo biológico general al que pertenece un animal rescatado.",
+        "columnIds": [
+          "d8b93f7f-58ce-4da1-9feb-551f2f86fc02",
+          "83e3c749-0d38-4589-8002-f3b36882c6b8",
+          "654429b7-634a-43aa-83d7-1ea70ead0409"
+        ],
+        "ui": {
+          "x": 3336.5495,
+          "y": -3552.0007,
+          "color": "#0f766e"
+        }
+      },
+      "2889cecb-f913-4a20-b3c2-b7e3add9f3ce": {
+        "id": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "animal",
+        "comment": "Representa a cada mascota rescatada e ingresada a un albergue, constituyendo el núcleo del expediente clínico y del proceso de adopción. Reglas: FK compuesta (id_administrador_registro,id_albergue) -> administrador: el administrador que registra debe pertenecer al mismo albergue.",
+        "columnIds": [
+          "a796313e-abc5-4a7e-9aa0-b93a17821bb4",
+          "03h1mzvvd6nfxk4iepq4k6n25",
+          "d682ae92-3344-46c9-921f-7a278eeb4f67",
+          "e835f991-a594-4e96-9d36-582251f8dbcb",
+          "b9546915-32ee-47e9-a368-86e2cd290876",
+          "7ca816cb-7a2b-46b9-a50a-909aa8acb8d6",
+          "67bc79c7-ba1e-42f0-bfbf-9816de7dd5de",
+          "688cc71b-a779-4147-8be9-a2bfff7e47e2",
+          "a2e6cc5a-c3a9-4ca4-afd2-baba717deb24",
+          "72bb9d86-3c12-42ac-80f1-f2fe8909e32f",
+          "f2a8d379-e7ad-4277-9787-20e5022c1c32",
+          "625bb757-91bb-4b79-bcb5-4c289482942c",
+          "d8e2759f-303e-48be-8677-45dfca5f9ddf",
+          "79f04648-50e9-40c2-b7c1-ea0590ce5d65"
+        ],
+        "ui": {
+          "x": 2331.9181,
+          "y": -2912.706,
+          "color": "#0f766e"
+        }
+      },
+      "3b833c23-10d7-4fff-b9b8-3464d54d6421": {
+        "id": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "reporte",
+        "comment": "Representa el informe periódico de rendición de cuentas y transparencia emitido por un albergue para un periodo determinado. Reglas: id_donante NULL = reporte general de transparencia del albergue. CHECK de tabla: periodo_fin >= periodo_inicio",
+        "columnIds": [
+          "6b70d9a0-7d9c-4ea9-87be-6bd60ee0675e",
+          "0becb148-ce71-48d8-a96b-556a2ea9d24b",
+          "663ec9f3-5ced-41a9-80cc-36e6f465833f",
+          "726a4155-4be8-4fa3-86c6-2b83271d9e41",
+          "640b12a8-eeae-40f3-97e1-0875fd4911f1",
+          "71c9073f-1f73-461b-b252-2b04fbea2f60",
+          "871b31e6-99b9-4451-9521-fe26c3759503"
+        ],
+        "ui": {
+          "x": 3856.5556,
+          "y": 569.7553,
+          "color": "#16a34a"
+        }
+      },
+      "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44": {
+        "id": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+        "name": "detalle_donacion",
+        "comment": "Representa el desglose de bienes o insumos (descripción, cantidad y unidad de medida) correspondientes a una donación en especie. Reglas: Solo para donaciones en especie.",
+        "columnIds": [
+          "8cea5e1c-a664-47a6-b6f5-43656c5c1f17",
+          "17a29398-bbb5-4370-9fc9-0b44c5d9a1c8",
+          "cd1cc2d3-de94-421c-a5d6-45d8ca1502f7",
+          "2e726b03-7b94-41b6-8482-f8b2bdd6aeb8",
+          "e042d1ed-443c-4459-8e2c-c0da0b9c565d"
+        ],
+        "ui": {
+          "x": 6891.087,
+          "y": 239.3478,
+          "color": "#16a34a"
+        }
+      },
+      "50ef672a-254d-486d-85cf-fdfb80500872": {
+        "id": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "alerta",
+        "comment": "Representa la notificación o recordatorio programado por el sistema para controles médicos, vacunaciones o seguimientos post-adopción. Reglas: RF-07. Exactamente un origen (tratamiento o seguimiento) y exactamente un destinatario (adoptante o administrador). CHECK de tabla: (CASE WHEN id_tratamiento IS NULL THEN 0 ELSE 1 END) + (CASE WHEN id_seguimiento IS NULL THEN 0 ELSE 1 END) = 1 ; (CASE WHEN id_adoptante IS NULL THEN 0 ELSE 1 END) + (CASE WHEN id_administrador IS NULL THEN 0 ELSE 1 END) = 1 ; fecha_envio IS NULL OR fecha_envio >= fecha_programada",
+        "columnIds": [
+          "9d9787da-0d9f-4cff-ae6b-a00d299ea79c",
+          "12c478aa-c6cd-4425-aa3d-02bd7f2c6d4f",
+          "0b294f5c-5509-466f-9699-d170768b3062",
+          "276a02b1-d26a-4e9c-8046-e1c553100722",
+          "a60ee893-0082-4ba7-9227-4595154354a1",
+          "8a071740-8e91-466b-bd2c-f18dfe0c88e3",
+          "c3f2d8ce-60af-42fb-b3ae-9abf76e7a1b4",
+          "ed3dc23f-50c8-4d4e-b96a-6835031b5fbb",
+          "c9682779-7d9e-4053-bfda-e61be0db3248",
+          "ac2500df-43f6-4bc9-8b6f-00c6dcdea2ab",
+          "42eb53d7-3e20-4d78-afd2-c30bb83af539"
+        ],
+        "ui": {
+          "x": 958.0592,
+          "y": -1071.9865,
+          "color": "#334155"
+        }
+      },
+      "552b2d9d-f77c-443f-a350-00b02b4127b3": {
+        "id": "552b2d9d-f77c-443f-a350-00b02b4127b3",
+        "name": "clinica_albergue",
+        "comment": "Convenio de atención entre una clínica veterinaria y un albergue (N:M).",
+        "columnIds": [
+          "a4f98258-5011-40b0-97bc-ba4c5a6ae1ba",
+          "ce2e93fe-87cd-449e-9819-5dd0370e2a6f",
+          "8d111d6f-322c-49bb-9f31-402e680844e4"
+        ],
+        "ui": {
+          "x": 4123.5933,
+          "y": -475.9541,
+          "color": "#dc2626"
+        }
+      },
+      "59e29d02-be14-444b-aa18-cfa9a02d4a23": {
+        "id": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "donante",
+        "comment": "Representa a la persona natural (DNI) o empresa (RUC) que realiza aportes económicos o en especie a favor de un albergue. Reglas: documento_identidad = DNI (persona) o RUC (empresa).",
+        "columnIds": [
+          "df33285e-d1e2-4d99-bec9-f03edb3637ae",
+          "7e76b837-9dc5-4074-80bd-c9815c2a90d3",
+          "fc07b68d-2283-4627-9220-555e068f8e9c",
+          "d1ec40dc-e28b-4d14-b8bb-e2e75ecac616",
+          "565ac73f-73ac-4ab2-b403-78cad4ab2e3c",
+          "f826cf21-ac2b-4290-aa48-dd0fdbdaa41c"
+        ],
+        "ui": {
+          "x": 4249.2518,
+          "y": 1222.4127,
+          "color": "#16a34a"
+        }
+      },
+      "776a1a73-3d16-46ad-b03b-9249598f6731": {
+        "id": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "tratamiento",
+        "comment": "Representa la prescripción médica, vacunación, desparasitación, esterilización o medicación derivada de un diagnóstico. Reglas: CHECK de tabla: fecha_fin IS NULL OR fecha_fin >= fecha_inicio ; fecha_proximo_control IS NULL OR fecha_proximo_control >= fecha_inicio",
+        "columnIds": [
+          "a3327116-769b-4d95-b4f8-be9339d18f09",
+          "56387e5c-e30e-4c9f-8c45-d4fd18242300",
+          "27bfdfb5-28ca-42de-93d1-ce5c2b4d2109",
+          "c644433f-1c41-4611-b85e-d6d5a165eb67",
+          "cd62b1e6-4adb-4893-9ec6-a78bfee71ad4",
+          "8e6b086a-cf1e-4830-a8ff-0048ed108f9f",
+          "a9c5fb8d-814c-4a93-af8d-d219d76f8eeb",
+          "5db35bd4-4ede-4a45-921d-b09b7286b1e2",
+          "bfe9b693-db5f-456c-8cb0-7b22dda678c7"
+        ],
+        "ui": {
+          "x": 3537.5576,
+          "y": -1765.1128,
+          "color": "#9333ea"
+        }
+      },
+      "7be97191-17c8-42cc-84cc-0bb91722da34": {
+        "id": "7be97191-17c8-42cc-84cc-0bb91722da34",
+        "name": "veterinario_especialidad",
+        "comment": "Especialidades acreditadas de cada veterinario (N:M).",
+        "columnIds": [
+          "78cada56-f68a-4715-8623-3599e566d523",
+          "99a045e2-f87d-4ce0-90c8-9124a162826e",
+          "a01c36a7-cf32-462f-a43f-4a1e82f08cef"
+        ],
+        "ui": {
+          "x": 6096.6086,
+          "y": -64.1884,
+          "color": "#dc2626"
+        }
+      },
+      "81657371-016f-4227-bd00-9d34b22f0c11": {
+        "id": "81657371-016f-4227-bd00-9d34b22f0c11",
+        "name": "reporte_gasto",
+        "comment": "Gastos incluidos en cada reporte de transparencia (N:M).",
+        "columnIds": [
+          "f1d762d7-3388-419c-ba1f-3eb54bdbbb1f",
+          "8963e458-6d10-4de8-8444-50155f3ee68a"
+        ],
+        "ui": {
+          "x": 3235.1351,
+          "y": 861.6217,
+          "color": "#16a34a"
+        }
+      },
+      "99189886-8a9a-4e58-a2ce-2fd132e6311b": {
+        "id": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "seguimiento_post_adopcion",
+        "comment": "Representa cada control o reporte periódico programado posterior a la entrega del animal adoptado para verificar su adaptación y salud. Reglas: RF-06. Nucleo en SQL; encuesta dinamica completa en MongoDB (id_documento_mongo) segun RNF-01. CHECK de tabla: estado_seguimiento <> 'COMPLETADO' OR fecha_reporte IS NOT NULL",
+        "columnIds": [
+          "195d2518-648e-414d-abeb-0429b9af9792",
+          "5615100d-bdae-4ed2-8383-51368d72316e",
+          "af300c9d-d99d-48a7-a032-11d70bf47e5c",
+          "7fe59d4a-f687-4af9-9b00-8af546b0f464",
+          "1fc75cc9-4cc6-42ca-a61f-c804b488bf85",
+          "33248884-0ee4-4630-beff-821252090e7a",
+          "1555dca8-37fd-4bee-bc41-482e226a00e2",
+          "6c481097-9230-47a1-bad6-48c6e0dde908",
+          "29b1e908-c9be-47c6-b4c5-0848ebd17268"
+        ],
+        "ui": {
+          "x": -1018.7583,
+          "y": -1256.1541,
+          "color": "#ca8a04"
+        }
+      },
+      "a136f121-f368-4e6c-bba1-3fb81fddbec3": {
+        "id": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "comprobante",
+        "comment": "Representa el documento sustentatorio (boleta, factura, recibo o voucher) que respalda una donación recibida o un gasto ejecutado. Reglas: UNIQUE(tipo_comprobante,numero_comprobante). Sustenta donaciones (RF-10/11) y gastos (RF-12).",
+        "columnIds": [
+          "acff164d-a403-435b-9113-665f1cc1f2dc",
+          "87b0675e-98ad-44a3-bfae-b6292914669c",
+          "be5d3642-60e4-45da-978a-cecffb6fe1ff",
+          "0e485ac8-9de7-423f-a174-8cdcfe801efb",
+          "d586afca-bc02-4e20-9f36-f3d3e80de795",
+          "b7764abf-3683-48bb-80c8-f083807cc427"
+        ],
+        "ui": {
+          "x": 4996.9347,
+          "y": 1499.5619,
+          "color": "#16a34a"
+        }
+      },
+      "a4b5127c-de1a-466f-91d7-9c7061661e5e": {
+        "id": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "veterinario",
+        "comment": "Representa al médico veterinario colegiado (CMVP) habilitado para realizar atenciones clínicas, diagnósticos y tratamientos.",
+        "columnIds": [
+          "af270b64-f710-4edd-9f4c-e9da1ecaa674",
+          "fd5d9cb1-d039-4050-8578-8b2dad16c0f3",
+          "c1ff4448-6abb-4375-b136-529a96f69aab",
+          "458a066a-a927-4ec3-8ba2-79908e30c902",
+          "9850e72c-2ceb-4833-bf80-3b50a7b901b5",
+          "8433e718-b6d0-4256-80c4-48a2d418600b",
+          "acf66edf-17cf-46f9-aca5-65b0737ed688"
+        ],
+        "ui": {
+          "x": 5550.6016,
+          "y": -292.119,
+          "color": "#dc2626"
+        }
+      },
+      "ac8ba9fc-35d5-47be-adc1-6a71d3521788": {
+        "id": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "clinica_veterinaria",
+        "comment": "Representa al establecimiento médico veterinario que mantiene convenios de atención con uno o más albergues.",
+        "columnIds": [
+          "874b6a0c-2ea8-4864-859f-cc00425cef79",
+          "b821fc84-7019-4265-ae9d-e8dd0f649bbd",
+          "658b732b-70f2-420c-a43a-143c98a74346",
+          "bb389fd7-82df-469b-9af4-5c6c0ed45836",
+          "b9c5dc65-2921-4772-adbf-67247554ad1d",
+          "bd72643f-6c6f-49da-b5f6-bca785fef8fe"
+        ],
+        "ui": {
+          "x": 4782.4333,
+          "y": -266.6969,
+          "color": "#dc2626"
+        }
+      },
+      "ad201758-a34c-4db9-983e-f204df089947": {
+        "id": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "solicitud_adopcion",
+        "comment": "Representa el acto transaccional de postulación enviado por un adoptante para solicitar la custodia de un animal específico. Reglas: Postulacion. UNIQUE(id_solicitud,id_animal). Indice unico filtrado (id_adoptante,id_animal) WHERE estado IN (PENDIENTE,EN_REVISION): evita solicitudes activas duplicadas (ver script SQL). CHECK de tabla: fecha_resolucion IS NULL OR fecha_resolucion >= fecha_solicitud",
+        "columnIds": [
+          "ec161d9b-cd14-42e3-83ee-3e77b1b7f569",
+          "82a296bd-e053-43bf-a630-ff65ab12b02e",
+          "1886dea9-42df-4948-8a03-9a85fdfcb9f8",
+          "074dfb52-0511-4302-81f4-fa8d1da4e659",
+          "5d92d0f0-4595-4469-9efd-c2e999f75c62",
+          "2a9c083f-3921-49ad-8bb6-7bae90c29814",
+          "16d87240-2cc8-4cbc-87ae-143e5cee7d30",
+          "058e4131-2500-4af6-84c1-356d1f38df6f"
+        ],
+        "ui": {
+          "x": 103.1501,
+          "y": -2527.7778,
+          "color": "#ca8a04"
+        }
+      },
+      "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12": {
+        "id": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "atencion_veterinaria",
+        "comment": "Representa cada consulta, revisión o intervención médica realizada a un animal por un veterinario en una clínica específica. Reglas: FK compuesta (id_clinica,id_veterinario) -> veterinario_clinica conserva la clinica real de la atencion. Detalle clinico dinamico en MongoDB (RNF-01).",
+        "columnIds": [
+          "823bfe7d-06b0-4846-8d8c-ba059f26a470",
+          "916abb80-13bc-4625-a5f7-2f7ce71dff12",
+          "79638781-1c17-413f-b52a-b4ecf143e1a3",
+          "dbd4e982-8f10-40d5-bac7-7c3b73cf6a2d",
+          "5d19dc5b-05f3-48ae-a0ce-fa1646eed2e4",
+          "ebdc355a-632e-4332-ab61-938c3c7a70d7",
+          "4ac51fa5-807a-4fe4-b7c5-049e54de7b5b",
+          "756a5050-ad4a-47ab-95f3-d02bd18f6b86"
+        ],
+        "ui": {
+          "x": 5338.3073,
+          "y": -2119.637,
+          "color": "#9333ea"
+        }
+      },
+      "bdbc3551-a509-4f1b-9358-25b5818841b5": {
+        "id": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+        "name": "veterinario_clinica",
+        "comment": "Afiliación de un veterinario a una clínica, con historial de fechas (N:M). Reglas: Afiliacion veterinario-clinica con historial: un veterinario puede cambiar o trabajar en varias clinicas. CHECK de tabla: fecha_fin IS NULL OR fecha_fin >= fecha_inicio",
+        "columnIds": [
+          "7a4429b0-85e5-4d63-8920-31c676807e3c",
+          "219798fb-ab9d-420c-ba9d-1d9e81553b30",
+          "e8f8f91c-fa7b-466c-b6c1-389d42f6c24c",
+          "70a4fef8-62e4-46a5-bc3a-b4e722df4fa2"
+        ],
+        "ui": {
+          "x": 5023.7626,
+          "y": -594.5151,
+          "color": "#dc2626"
+        }
+      },
+      "c9ea201f-864c-4ba1-8f27-21251050c4b4": {
+        "id": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+        "name": "raza",
+        "comment": "Representa la clasificación racial específica o condición de mestizaje perteneciente a una especie determinada.",
+        "columnIds": [
+          "50baa160-98db-4643-83ef-b6e395c6c001",
+          "03h1n1o3aqlxnubeq0mvmj67s",
+          "5a7d224d-42a2-4993-932f-414d3ce8e5a1",
+          "74fd0ed9-4d62-4b06-ad4c-26f332107c13"
+        ],
+        "ui": {
+          "x": 2916.8455,
+          "y": -3314.3548,
+          "color": "#0f766e"
+        }
+      },
+      "d08647ea-1dbd-4ab5-bba5-0af4581a5519": {
+        "id": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "administrador",
+        "comment": "Representa al personal o usuario autorizado perteneciente a un albergue responsable de gestionar los registros operativos y evaluar solicitudes. Reglas: UNIQUE(id_administrador,id_albergue) permite la FK compuesta desde animal y gasto.",
+        "columnIds": [
+          "4590256f-8758-4114-8432-cd69b752fa0b",
+          "a69faa57-5bf8-4af2-9e7a-32bed2214995",
+          "a4f0cfd7-501c-45c2-905f-2d8f223bd4b2",
+          "0280b22c-e208-41be-8611-be375e0caadf",
+          "4e571981-339d-4074-a65c-4ff81597f209",
+          "7dd31d3b-f283-41ec-b99c-52ae1744d428",
+          "58964349-50cf-4e5c-aa51-4792ea08dcf0",
+          "97d04f95-56d7-4e3d-ab98-aac32ee50836"
+        ],
+        "ui": {
+          "x": 1960.524,
+          "y": -2062.2312,
+          "color": "#2563eb"
+        }
+      },
+      "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0": {
+        "id": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "gasto",
+        "comment": "Representa cada egreso económico efectuado por un albergue (alimento, medicina, servicios, alquiler, limpieza) respaldado por un comprobante. Reglas: RF-12. FK compuesta (id_administrador_registro,id_albergue) -> administrador.",
+        "columnIds": [
+          "ef0e1ebb-070b-49df-8389-78197fe772b4",
+          "a62a8d90-acea-4481-95a6-fc7146d6b783",
+          "edc347b5-dd6d-42c9-bc6c-deb9f83e340d",
+          "05d5891b-842d-4d6a-adeb-f81fcc5ff8b3",
+          "5f23ea0e-70cb-47d9-a0a0-c306f84cf229",
+          "04af5b2f-915e-4cfd-ad1d-60a39a9147e5",
+          "ba44c033-b2ce-4b59-a4f3-60a45e311cb1",
+          "f2f54e88-d0fc-431c-9302-6b9dfbf87d24"
+        ],
+        "ui": {
+          "x": 2118.4539,
+          "y": 1325.0727,
+          "color": "#16a34a"
+        }
+      },
+      "d81994d6-0642-4b99-ae94-b697a40f0fbf": {
+        "id": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "albergue",
+        "comment": "Representa a la organización o refugio encargado del rescate, cuidado, custodia temporal y gestión de los animales dentro de la plataforma.",
+        "columnIds": [
+          "ca017974-4e98-4872-90b7-f508441be802",
+          "07d8d34e-c9ff-4b51-8cb1-06b8c585457c",
+          "9b4b5bbe-54d2-4705-9976-70bb0fc83640",
+          "e55dc00a-46e8-4f2a-99a7-8a8ddc1b7082",
+          "6b66d31a-b14e-423b-93bb-ee2921c47646",
+          "86049855-7651-4896-b720-5c1917c8cd82",
+          "268b92af-a55d-4c2e-bded-12009e9a770e"
+        ],
+        "ui": {
+          "x": 2909.3036,
+          "y": -466.7283,
+          "color": "#2563eb"
+        }
+      },
+      "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc": {
+        "id": "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc",
+        "name": "especialidad",
+        "comment": "Representa el catálogo de áreas de especialización médica veterinaria (p. ej., cirugía, dermatología, medicina interna).",
+        "columnIds": [
+          "46d56019-a714-4f31-a010-55ea7196178c",
+          "feee9866-9eb8-4d77-85aa-aa76cc42c3c9",
+          "9c14ede1-6e08-4445-831e-c796d8644243"
+        ],
+        "ui": {
+          "x": 6565.8695,
+          "y": -324.3043,
+          "color": "#dc2626"
+        }
+      },
+      "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa": {
+        "id": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "adopcion",
+        "comment": "Representa el hecho jurídico y operativo de la adopción concretada a partir de una solicitud aprobada, registrando fecha de entrega y contrato. Reglas: Adopcion concretada (1:1 con una solicitud aprobada). FK compuesta (id_solicitud,id_animal). Indice unico filtrado (id_animal) WHERE estado=VIGENTE. CHECK de tabla: fecha_entrega IS NULL OR fecha_entrega >= fecha_adopcion",
+        "columnIds": [
+          "5d4a1e41-a1e8-4c8c-82b5-80222a4d82f4",
+          "4dbab91b-5f84-4f06-b2af-cc48fcb788f6",
+          "08a0a99d-7cd1-4987-866d-85b987e2f88f",
+          "f5e10765-9807-45e7-b6c2-fbb8bc9af21b",
+          "3bf26abf-0c7c-42a6-b102-4bc3f1c38fa4",
+          "0182f66f-8f1d-4a86-b929-ed41155c2d2e",
+          "19bd35b7-5422-48d0-b66f-660c3fe155ee"
+        ],
+        "ui": {
+          "x": -538.0232,
+          "y": -1992.6262,
+          "color": "#ca8a04"
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h2w1cvpiyuk75xea1hoql7u": {
+        "id": "03h2w1cvpiyuk75xea1hoql7u",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "id_auditoria",
+        "comment": "Identificador único del evento de auditoría.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "03h2w1l3y66gnqrc61av90jw6": {
+        "id": "03h2w1l3y66gnqrc61av90jw6",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "tabla_afectada",
+        "comment": "Nombre de la tabla donde se realizó la operación, p. ej., adopcion o donacion.",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2w1phnre0kb1uvhjisnxl0": {
+        "id": "03h2w1phnre0kb1uvhjisnxl0",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "id_registro_modificado",
+        "comment": "Identificador del registro creado, modificado o eliminado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "03h2w2x8uecltmzzov43rm2cf": {
+        "id": "03h2w2x8uecltmzzov43rm2cf",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "accion",
+        "comment": "Tipo de operación: INSERT, UPDATE o DELETE.",
+        "dataType": "VARCHAR(10) CHECK (accion IN ('INSERT', 'UPDATE', 'DELETE'))",
+        "default": "",
+        "options": 8
+      },
+      "03h2w2yxwehvkssllffxs3t5p": {
+        "id": "03h2w2yxwehvkssllffxs3t5p",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "fecha_hora",
+        "comment": "Fecha y hora en que se realizó la operación.",
+        "dataType": "DATETIME2",
+        "default": "(SYSDATETIME())",
+        "options": 8
+      },
+      "03h2w34dtgf48jhevd28nrdb3": {
+        "id": "03h2w34dtgf48jhevd28nrdb3",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "detalle_cambio",
+        "comment": "Descripción breve del cambio realizado.",
+        "dataType": "NVARCHAR(255)",
+        "default": "",
+        "options": 0
+      },
+      "03h2w3eizujseue4wd5goll7a": {
+        "id": "03h2w3eizujseue4wd5goll7a",
+        "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+        "name": "id_administrador",
+        "comment": "Administrador responsable de la operación auditada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "2476fc99-9fe6-4f23-936e-d0d2b6775d01": {
+        "id": "2476fc99-9fe6-4f23-936e-d0d2b6775d01",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "nombres",
+        "comment": "Nombres del adoptante.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "25ab7c15-2f1f-417f-95e6-041257e60f95": {
+        "id": "25ab7c15-2f1f-417f-95e6-041257e60f95",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "apellidos",
+        "comment": "Apellidos del adoptante.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "25ae96d0-d9c6-47ce-9dd5-ec79672eda81": {
+        "id": "25ae96d0-d9c6-47ce-9dd5-ec79672eda81",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "documento_identidad",
+        "comment": "Número de DNI o CE único del adoptante.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "30a34f6b-4592-4839-b151-1eea27ad69a4": {
+        "id": "30a34f6b-4592-4839-b151-1eea27ad69a4",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "id_adoptante",
+        "comment": "Identificador único del postulante o adoptante.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "bbaa0be8-2d90-410b-93b3-dce114758265": {
+        "id": "bbaa0be8-2d90-410b-93b3-dce114758265",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "correo",
+        "comment": "Correo electrónico personal único.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 12
+      },
+      "cefeb3f8-76e0-4d37-996b-b11497070ace": {
+        "id": "cefeb3f8-76e0-4d37-996b-b11497070ace",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "distrito_residencia",
+        "comment": "Distrito de domicilio del adoptante.",
+        "dataType": "NVARCHAR(60)",
+        "default": "",
+        "options": 0
+      },
+      "edced0d3-36e2-4bda-ac9f-2e149fac5c8c": {
+        "id": "edced0d3-36e2-4bda-ac9f-2e149fac5c8c",
+        "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+        "name": "telefono",
+        "comment": "Teléfono de contacto único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 4
+      },
+      "4d82ef90-ad53-435d-aa65-07182975baf0": {
+        "id": "4d82ef90-ad53-435d-aa65-07182975baf0",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "fecha_donacion",
+        "comment": "Fecha y hora de registro del aporte.",
+        "dataType": "DATETIME2",
+        "default": "(SYSDATETIME())",
+        "options": 8
+      },
+      "8c097d9f-bbdb-4bdc-8d1f-726a3024514b": {
+        "id": "8c097d9f-bbdb-4bdc-8d1f-726a3024514b",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "tipo_donacion",
+        "comment": "Modalidad del aporte: MONETARIA o ESPECIE.",
+        "dataType": "VARCHAR(10) CHECK (tipo_donacion IN ('MONETARIA','ESPECIE'))",
+        "default": "",
+        "options": 8
+      },
+      "91aaca25-b1f6-4a37-a158-4dfdac92a488": {
+        "id": "91aaca25-b1f6-4a37-a158-4dfdac92a488",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "id_albergue",
+        "comment": "Identifica al albergue beneficiario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "a904c5c9-1199-424d-baa0-416a5edc6e0b": {
+        "id": "a904c5c9-1199-424d-baa0-416a5edc6e0b",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "id_comprobante",
+        "comment": "Identifica el comprobante asociado cuando corresponde.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "bcf62015-e304-44c9-ae94-70c3d98962f4": {
+        "id": "bcf62015-e304-44c9-ae94-70c3d98962f4",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "id_donante",
+        "comment": "Identifica al donante aportante.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "c236048c-26a2-431e-997a-323d9c53e47d": {
+        "id": "c236048c-26a2-431e-997a-323d9c53e47d",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "monto",
+        "comment": "Importe monetario (> 0 si MONETARIA; NULL obligatorio si ESPECIE).",
+        "dataType": "DECIMAL(10,2) CHECK (monto IS NULL OR monto > 0)",
+        "default": "",
+        "options": 0
+      },
+      "d695c045-ab1d-4669-920d-6534987fce33": {
+        "id": "d695c045-ab1d-4669-920d-6534987fce33",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "medio_pago",
+        "comment": "Canal (BANCARIO_DIGITAL, BILLETERA_DIGITAL, EFECTIVO, DEPOSITO); NULL si ESPECIE.",
+        "dataType": "VARCHAR(20) CHECK (medio_pago IS NULL OR medio_pago IN ('BANCARIO_DIGITAL','BILLETERA_DIGITAL','EFECTIVO','DEPOSITO'))",
+        "default": "",
+        "options": 0
+      },
+      "f3d9e4f3-6e1c-47a4-a505-5225c5adea34": {
+        "id": "f3d9e4f3-6e1c-47a4-a505-5225c5adea34",
+        "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+        "name": "id_donacion",
+        "comment": "Identificador único de la donación recibida.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "1351b97c-8203-48a9-86d1-9087d83db1a6": {
+        "id": "1351b97c-8203-48a9-86d1-9087d83db1a6",
+        "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+        "name": "id_atencion",
+        "comment": "Identifica la atención veterinaria de origen.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "5b96b8a2-b01e-425d-bba3-696d2fad5079": {
+        "id": "5b96b8a2-b01e-425d-bba3-696d2fad5079",
+        "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+        "name": "id_diagnostico",
+        "comment": "Identificador único del diagnóstico médico.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "9ec5810d-6281-493d-8f9d-7bc873428899": {
+        "id": "9ec5810d-6281-493d-8f9d-7bc873428899",
+        "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+        "name": "fecha_diagnostico",
+        "comment": "Fecha de emisión del diagnóstico.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "aa9562e7-f8c7-4d7a-916a-e599ac2b4655": {
+        "id": "aa9562e7-f8c7-4d7a-916a-e599ac2b4655",
+        "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+        "name": "descripcion",
+        "comment": "Conclusión diagnóstica determinada por el veterinario.",
+        "dataType": "NVARCHAR(500)",
+        "default": "",
+        "options": 8
+      },
+      "fab901cd-deed-4d34-ab1f-418934a9583c": {
+        "id": "fab901cd-deed-4d34-ab1f-418934a9583c",
+        "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+        "name": "observaciones",
+        "comment": "Notas clínicas complementarias.",
+        "dataType": "NVARCHAR(500)",
+        "default": "",
+        "options": 0
+      },
+      "654429b7-634a-43aa-83d7-1ea70ead0409": {
+        "id": "654429b7-634a-43aa-83d7-1ea70ead0409",
+        "tableId": "1eb983c0-ed9d-4431-be49-8710140bc67b",
+        "name": "descripcion",
+        "comment": "Descripción general de la especie.",
+        "dataType": "NVARCHAR(200)",
+        "default": "",
+        "options": 0
+      },
+      "83e3c749-0d38-4589-8002-f3b36882c6b8": {
+        "id": "83e3c749-0d38-4589-8002-f3b36882c6b8",
+        "tableId": "1eb983c0-ed9d-4431-be49-8710140bc67b",
+        "name": "nombre_especie",
+        "comment": "Nombre único de la especie, p. ej., Perro, Gato.",
+        "dataType": "NVARCHAR(50)",
+        "default": "",
+        "options": 12
+      },
+      "d8b93f7f-58ce-4da1-9feb-551f2f86fc02": {
+        "id": "d8b93f7f-58ce-4da1-9feb-551f2f86fc02",
+        "tableId": "1eb983c0-ed9d-4431-be49-8710140bc67b",
+        "name": "id_especie",
+        "comment": "Identificador único de la especie biológica.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "03h1mzvvd6nfxk4iepq4k6n25": {
+        "id": "03h1mzvvd6nfxk4iepq4k6n25",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "id_raza",
+        "comment": "Identifica la raza del animal.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "625bb757-91bb-4b79-bcb5-4c289482942c": {
+        "id": "625bb757-91bb-4b79-bcb5-4c289482942c",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "fecha_ingreso",
+        "comment": "Fecha de ingreso al albergue.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "67bc79c7-ba1e-42f0-bfbf-9816de7dd5de": {
+        "id": "67bc79c7-ba1e-42f0-bfbf-9816de7dd5de",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "sexo",
+        "comment": "Sexo biológico del animal: M (Macho) o H (Hembra).",
+        "dataType": "CHAR(1) CHECK (sexo IN ('M','H'))",
+        "default": "",
+        "options": 8
+      },
+      "688cc71b-a779-4147-8be9-a2bfff7e47e2": {
+        "id": "688cc71b-a779-4147-8be9-a2bfff7e47e2",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "tamanio",
+        "comment": "Clasificación de tamaño: PEQUENO, MEDIANO o GRANDE.",
+        "dataType": "VARCHAR(10) CHECK (tamanio IN ('PEQUENO','MEDIANO','GRANDE'))",
+        "default": "",
+        "options": 0
+      },
+      "72bb9d86-3c12-42ac-80f1-f2fe8909e32f": {
+        "id": "72bb9d86-3c12-42ac-80f1-f2fe8909e32f",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "temperamento",
+        "comment": "Rasgos de comportamiento y sociabilidad.",
+        "dataType": "NVARCHAR(200)",
+        "default": "",
+        "options": 0
+      },
+      "79f04648-50e9-40c2-b7c1-ea0590ce5d65": {
+        "id": "79f04648-50e9-40c2-b7c1-ea0590ce5d65",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "estado_animal",
+        "comment": "Situación actual: EN_ALBERGUE, EN_ADOPCION, ADOPTADO o FALLECIDO.",
+        "dataType": "VARCHAR(15) CHECK (estado_animal IN ('EN_ALBERGUE','EN_ADOPCION','ADOPTADO','FALLECIDO'))",
+        "default": "('EN_ALBERGUE')",
+        "options": 8
+      },
+      "7ca816cb-7a2b-46b9-a50a-909aa8acb8d6": {
+        "id": "7ca816cb-7a2b-46b9-a50a-909aa8acb8d6",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "fecha_nacimiento",
+        "comment": "Fecha de nacimiento conocida o estimada; validación CHECK (<= fecha actual).",
+        "dataType": "DATE CHECK (fecha_nacimiento IS NULL OR fecha_nacimiento <= CONVERT(date, GETDATE()))",
+        "default": "",
+        "options": 0
+      },
+      "a2e6cc5a-c3a9-4ca4-afd2-baba717deb24": {
+        "id": "a2e6cc5a-c3a9-4ca4-afd2-baba717deb24",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "color",
+        "comment": "Color predominante del pelaje.",
+        "dataType": "NVARCHAR(40)",
+        "default": "",
+        "options": 8
+      },
+      "a796313e-abc5-4a7e-9aa0-b93a17821bb4": {
+        "id": "a796313e-abc5-4a7e-9aa0-b93a17821bb4",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "id_animal",
+        "comment": "Identificador único del animal rescatado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "b9546915-32ee-47e9-a368-86e2cd290876": {
+        "id": "b9546915-32ee-47e9-a368-86e2cd290876",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "nombre",
+        "comment": "Nombre asignado a la mascota rescatada.",
+        "dataType": "NVARCHAR(60)",
+        "default": "",
+        "options": 8
+      },
+      "d682ae92-3344-46c9-921f-7a278eeb4f67": {
+        "id": "d682ae92-3344-46c9-921f-7a278eeb4f67",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "id_albergue",
+        "comment": "Identifica el albergue custodio; integra FK compuesta con id_administrador_registro.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "d8e2759f-303e-48be-8677-45dfca5f9ddf": {
+        "id": "d8e2759f-303e-48be-8677-45dfca5f9ddf",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "lugar_rescate",
+        "comment": "Zona o referencia geográfica del rescate.",
+        "dataType": "NVARCHAR(150)",
+        "default": "",
+        "options": 0
+      },
+      "e835f991-a594-4e96-9d36-582251f8dbcb": {
+        "id": "e835f991-a594-4e96-9d36-582251f8dbcb",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "id_administrador_registro",
+        "comment": "Administrador que registró al animal; validado en el mismo albergue mediante FK compuesta.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "f2a8d379-e7ad-4277-9787-20e5022c1c32": {
+        "id": "f2a8d379-e7ad-4277-9787-20e5022c1c32",
+        "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+        "name": "peso_kg",
+        "comment": "Peso registrado en kilogramos; validación CHECK (peso_kg > 0).",
+        "dataType": "DECIMAL(6,2) CHECK (peso_kg IS NULL OR peso_kg > 0)",
+        "default": "",
+        "options": 0
+      },
+      "0becb148-ce71-48d8-a96b-556a2ea9d24b": {
+        "id": "0becb148-ce71-48d8-a96b-556a2ea9d24b",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "id_albergue",
+        "comment": "Albergue emisor del reporte financiero.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "640b12a8-eeae-40f3-97e1-0875fd4911f1": {
+        "id": "640b12a8-eeae-40f3-97e1-0875fd4911f1",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "periodo_inicio",
+        "comment": "Fecha inicial del periodo reportado.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8
+      },
+      "663ec9f3-5ced-41a9-80cc-36e6f465833f": {
+        "id": "663ec9f3-5ced-41a9-80cc-36e6f465833f",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "id_donante",
+        "comment": "Donante destinatario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "6b70d9a0-7d9c-4ea9-87be-6bd60ee0675e": {
+        "id": "6b70d9a0-7d9c-4ea9-87be-6bd60ee0675e",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "id_reporte",
+        "comment": "Identificador único del reporte de transparencia.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "71c9073f-1f73-461b-b252-2b04fbea2f60": {
+        "id": "71c9073f-1f73-461b-b252-2b04fbea2f60",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "periodo_fin",
+        "comment": "Fecha final del periodo; CHECK (periodo_fin >= periodo_inicio).",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8
+      },
+      "726a4155-4be8-4fa3-86c6-2b83271d9e41": {
+        "id": "726a4155-4be8-4fa3-86c6-2b83271d9e41",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "fecha_reporte",
+        "comment": "Fecha y hora de generación del reporte.",
+        "dataType": "DATETIME2",
+        "default": "(SYSDATETIME())",
+        "options": 8
+      },
+      "871b31e6-99b9-4451-9521-fe26c3759503": {
+        "id": "871b31e6-99b9-4451-9521-fe26c3759503",
+        "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+        "name": "observacion",
+        "comment": "Resumen ejecutivo de la rendición de cuentas.",
+        "dataType": "NVARCHAR(500)",
+        "default": "",
+        "options": 0
+      },
+      "17a29398-bbb5-4370-9fc9-0b44c5d9a1c8": {
+        "id": "17a29398-bbb5-4370-9fc9-0b44c5d9a1c8",
+        "tableId": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+        "name": "id_donacion",
+        "comment": "Identifica la donación en especie a la que pertenece.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "2e726b03-7b94-41b6-8482-f8b2bdd6aeb8": {
+        "id": "2e726b03-7b94-41b6-8482-f8b2bdd6aeb8",
+        "tableId": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+        "name": "cantidad",
+        "comment": "Cantidad entregada del bien; validación CHECK (cantidad > 0).",
+        "dataType": "DECIMAL(10,2) CHECK (cantidad > 0)",
+        "default": "",
+        "options": 8
+      },
+      "8cea5e1c-a664-47a6-b6f5-43656c5c1f17": {
+        "id": "8cea5e1c-a664-47a6-b6f5-43656c5c1f17",
+        "tableId": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+        "name": "id_detalle",
+        "comment": "Identificador único del ítem donado en especie.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "cd1cc2d3-de94-421c-a5d6-45d8ca1502f7": {
+        "id": "cd1cc2d3-de94-421c-a5d6-45d8ca1502f7",
+        "tableId": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+        "name": "descripcion_bien",
+        "comment": "Descripción del insumo donado, p. ej., alimento, medicina.",
+        "dataType": "NVARCHAR(150)",
+        "default": "",
+        "options": 8
+      },
+      "e042d1ed-443c-4459-8e2c-c0da0b9c565d": {
+        "id": "e042d1ed-443c-4459-8e2c-c0da0b9c565d",
+        "tableId": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+        "name": "unidad",
+        "comment": "Unidad de medida del insumo: KG, UNIDAD, SACO, CAJA, LITRO.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8
+      },
+      "0b294f5c-5509-466f-9699-d170768b3062": {
+        "id": "0b294f5c-5509-466f-9699-d170768b3062",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "id_seguimiento",
+        "comment": "Origen post-adopción opcional; excluyente con id_tratamiento mediante CHECK XOR.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "12c478aa-c6cd-4425-aa3d-02bd7f2c6d4f": {
+        "id": "12c478aa-c6cd-4425-aa3d-02bd7f2c6d4f",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "id_tratamiento",
+        "comment": "Origen médico opcional; excluyente con id_seguimiento mediante CHECK XOR.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "276a02b1-d26a-4e9c-8046-e1c553100722": {
+        "id": "276a02b1-d26a-4e9c-8046-e1c553100722",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "id_adoptante",
+        "comment": "Destinatario adoptante opcional; excluyente con id_administrador mediante CHECK XOR.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "42eb53d7-3e20-4d78-afd2-c30bb83af539": {
+        "id": "42eb53d7-3e20-4d78-afd2-c30bb83af539",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "estado_alerta",
+        "comment": "Estado: PENDIENTE, ENVIADA, ATENDIDA o CANCELADA.",
+        "dataType": "VARCHAR(10) CHECK (estado_alerta IN ('PENDIENTE','ENVIADA','ATENDIDA','CANCELADA'))",
+        "default": "('PENDIENTE')",
+        "options": 8
+      },
+      "8a071740-8e91-466b-bd2c-f18dfe0c88e3": {
+        "id": "8a071740-8e91-466b-bd2c-f18dfe0c88e3",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "tipo_alerta",
+        "comment": "Categoría: VACUNACION, CONTROL_MEDICO, SEGUIMIENTO_POST_ADOPCION u OTRO.",
+        "dataType": "VARCHAR(25) CHECK (tipo_alerta IN ('VACUNACION','CONTROL_MEDICO','SEGUIMIENTO_POST_ADOPCION','OTRO'))",
+        "default": "",
+        "options": 8
+      },
+      "9d9787da-0d9f-4cff-ae6b-a00d299ea79c": {
+        "id": "9d9787da-0d9f-4cff-ae6b-a00d299ea79c",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "id_alerta",
+        "comment": "Identificador único de la alerta o recordatorio.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "a60ee893-0082-4ba7-9227-4595154354a1": {
+        "id": "a60ee893-0082-4ba7-9227-4595154354a1",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "id_administrador",
+        "comment": "Destinatario administrador opcional; excluyente con id_adoptante mediante CHECK XOR.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "ac2500df-43f6-4bc9-8b6f-00c6dcdea2ab": {
+        "id": "ac2500df-43f6-4bc9-8b6f-00c6dcdea2ab",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "fecha_envio",
+        "comment": "Fecha y hora efectiva de envío; CHECK (fecha_envio >= fecha_programada).",
+        "dataType": "DATETIME2",
+        "default": "",
+        "options": 0
+      },
+      "c3f2d8ce-60af-42fb-b3ae-9abf76e7a1b4": {
+        "id": "c3f2d8ce-60af-42fb-b3ae-9abf76e7a1b4",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "canal",
+        "comment": "Medio de envío: EMAIL, WHATSAPP, SMS o SISTEMA.",
+        "dataType": "VARCHAR(10) CHECK (canal IN ('EMAIL','WHATSAPP','SMS','SISTEMA'))",
+        "default": "",
+        "options": 8
+      },
+      "c9682779-7d9e-4053-bfda-e61be0db3248": {
+        "id": "c9682779-7d9e-4053-bfda-e61be0db3248",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "fecha_programada",
+        "comment": "Fecha y hora programada de disparo.",
+        "dataType": "DATETIME2",
+        "default": "",
+        "options": 8
+      },
+      "ed3dc23f-50c8-4d4e-b96a-6835031b5fbb": {
+        "id": "ed3dc23f-50c8-4d4e-b96a-6835031b5fbb",
+        "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+        "name": "mensaje",
+        "comment": "Contenido informativo del recordatorio.",
+        "dataType": "NVARCHAR(300)",
+        "default": "",
+        "options": 8
+      },
+      "8d111d6f-322c-49bb-9f31-402e680844e4": {
+        "id": "8d111d6f-322c-49bb-9f31-402e680844e4",
+        "tableId": "552b2d9d-f77c-443f-a350-00b02b4127b3",
+        "name": "fecha_convenio",
+        "comment": "Fecha de suscripción del convenio de atención.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "a4f98258-5011-40b0-97bc-ba4c5a6ae1ba": {
+        "id": "a4f98258-5011-40b0-97bc-ba4c5a6ae1ba",
+        "tableId": "552b2d9d-f77c-443f-a350-00b02b4127b3",
+        "name": "id_clinica",
+        "comment": "Identifica la clínica veterinaria en convenio (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "ce2e93fe-87cd-449e-9819-5dd0370e2a6f": {
+        "id": "ce2e93fe-87cd-449e-9819-5dd0370e2a6f",
+        "tableId": "552b2d9d-f77c-443f-a350-00b02b4127b3",
+        "name": "id_albergue",
+        "comment": "Identifica el albergue beneficiario del convenio (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "565ac73f-73ac-4ab2-b403-78cad4ab2e3c": {
+        "id": "565ac73f-73ac-4ab2-b403-78cad4ab2e3c",
+        "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "correo",
+        "comment": "Correo electrónico de contacto único.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 12
+      },
+      "7e76b837-9dc5-4074-80bd-c9815c2a90d3": {
+        "id": "7e76b837-9dc5-4074-80bd-c9815c2a90d3",
+        "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "tipo_donante",
+        "comment": "Clasificación jurídica: PERSONA o EMPRESA.",
+        "dataType": "VARCHAR(10) CHECK (tipo_donante IN ('PERSONA','EMPRESA'))",
+        "default": "",
+        "options": 8
+      },
+      "d1ec40dc-e28b-4d14-b8bb-e2e75ecac616": {
+        "id": "d1ec40dc-e28b-4d14-b8bb-e2e75ecac616",
+        "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "nombre",
+        "comment": "Nombre completo o razón social del donante.",
+        "dataType": "NVARCHAR(150)",
+        "default": "",
+        "options": 8
+      },
+      "df33285e-d1e2-4d99-bec9-f03edb3637ae": {
+        "id": "df33285e-d1e2-4d99-bec9-f03edb3637ae",
+        "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "id_donante",
+        "comment": "Identificador único del donante o auspiciador.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "f826cf21-ac2b-4290-aa48-dd0fdbdaa41c": {
+        "id": "f826cf21-ac2b-4290-aa48-dd0fdbdaa41c",
+        "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "telefono",
+        "comment": "Teléfono de contacto único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "fc07b68d-2283-4627-9220-555e068f8e9c": {
+        "id": "fc07b68d-2283-4627-9220-555e068f8e9c",
+        "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+        "name": "documento_identidad",
+        "comment": "DNI (persona) o RUC (empresa) único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "27bfdfb5-28ca-42de-93d1-ce5c2b4d2109": {
+        "id": "27bfdfb5-28ca-42de-93d1-ce5c2b4d2109",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "tipo_tratamiento",
+        "comment": "Clasificación: VACUNA, DESPARASITACION, ESTERILIZACION, MEDICACION u OTRO.",
+        "dataType": "VARCHAR(20) CHECK (tipo_tratamiento IN ('VACUNA','DESPARASITACION','ESTERILIZACION','MEDICACION','OTRO'))",
+        "default": "",
+        "options": 8
+      },
+      "56387e5c-e30e-4c9f-8c45-d4fd18242300": {
+        "id": "56387e5c-e30e-4c9f-8c45-d4fd18242300",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "id_diagnostico",
+        "comment": "Identifica el diagnóstico que origina el tratamiento.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "5db35bd4-4ede-4a45-921d-b09b7286b1e2": {
+        "id": "5db35bd4-4ede-4a45-921d-b09b7286b1e2",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "fecha_fin",
+        "comment": "Fecha de término; validación CHECK (fecha_fin >= fecha_inicio).",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0
+      },
+      "8e6b086a-cf1e-4830-a8ff-0048ed108f9f": {
+        "id": "8e6b086a-cf1e-4830-a8ff-0048ed108f9f",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "indicaciones",
+        "comment": "Posología, dosis y cuidados indicados.",
+        "dataType": "NVARCHAR(500)",
+        "default": "",
+        "options": 8
+      },
+      "a3327116-769b-4d95-b4f8-be9339d18f09": {
+        "id": "a3327116-769b-4d95-b4f8-be9339d18f09",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "id_tratamiento",
+        "comment": "Identificador único del tratamiento prescrito.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "a9c5fb8d-814c-4a93-af8d-d219d76f8eeb": {
+        "id": "a9c5fb8d-814c-4a93-af8d-d219d76f8eeb",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "fecha_inicio",
+        "comment": "Fecha de inicio del tratamiento.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "bfe9b693-db5f-456c-8cb0-7b22dda678c7": {
+        "id": "bfe9b693-db5f-456c-8cb0-7b22dda678c7",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "fecha_proximo_control",
+        "comment": "Fecha del siguiente control; CHECK (fecha_proximo_control >= fecha_inicio).",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0
+      },
+      "c644433f-1c41-4611-b85e-d6d5a165eb67": {
+        "id": "c644433f-1c41-4611-b85e-d6d5a165eb67",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "medicamento",
+        "comment": "Fármaco o biológico administrado/prescrito.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 0
+      },
+      "cd62b1e6-4adb-4893-9ec6-a78bfee71ad4": {
+        "id": "cd62b1e6-4adb-4893-9ec6-a78bfee71ad4",
+        "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+        "name": "motivo",
+        "comment": "Objetivo terapéutico del tratamiento.",
+        "dataType": "NVARCHAR(200)",
+        "default": "",
+        "options": 8
+      },
+      "78cada56-f68a-4715-8623-3599e566d523": {
+        "id": "78cada56-f68a-4715-8623-3599e566d523",
+        "tableId": "7be97191-17c8-42cc-84cc-0bb91722da34",
+        "name": "id_veterinario",
+        "comment": "Identifica al médico veterinario acreditado (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "99a045e2-f87d-4ce0-90c8-9124a162826e": {
+        "id": "99a045e2-f87d-4ce0-90c8-9124a162826e",
+        "tableId": "7be97191-17c8-42cc-84cc-0bb91722da34",
+        "name": "id_especialidad",
+        "comment": "Identifica la especialidad médica acreditada (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "a01c36a7-cf32-462f-a43f-4a1e82f08cef": {
+        "id": "a01c36a7-cf32-462f-a43f-4a1e82f08cef",
+        "tableId": "7be97191-17c8-42cc-84cc-0bb91722da34",
+        "name": "fecha_acreditacion",
+        "comment": "Fecha de registro o certificación de la especialidad.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "8963e458-6d10-4de8-8444-50155f3ee68a": {
+        "id": "8963e458-6d10-4de8-8444-50155f3ee68a",
+        "tableId": "81657371-016f-4227-bd00-9d34b22f0c11",
+        "name": "id_gasto",
+        "comment": "Identifica cada gasto incluido en la rendición (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "f1d762d7-3388-419c-ba1f-3eb54bdbbb1f": {
+        "id": "f1d762d7-3388-419c-ba1f-3eb54bdbbb1f",
+        "tableId": "81657371-016f-4227-bd00-9d34b22f0c11",
+        "name": "id_reporte",
+        "comment": "Identifica el reporte de transparencia (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "1555dca8-37fd-4bee-bc41-482e226a00e2": {
+        "id": "1555dca8-37fd-4bee-bc41-482e226a00e2",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "puntaje_bienestar",
+        "comment": "Escala cuantitativa de adaptación entre 1 y 5.",
+        "dataType": "TINYINT CHECK (puntaje_bienestar IS NULL OR puntaje_bienestar BETWEEN 1 AND 5)",
+        "default": "",
+        "options": 0
+      },
+      "195d2518-648e-414d-abeb-0429b9af9792": {
+        "id": "195d2518-648e-414d-abeb-0429b9af9792",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "id_seguimiento",
+        "comment": "Identificador único del control post-adopción.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "1fc75cc9-4cc6-42ca-a61f-c804b488bf85": {
+        "id": "1fc75cc9-4cc6-42ca-a61f-c804b488bf85",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "estado_seguimiento",
+        "comment": "Estado del control: PENDIENTE, COMPLETADO o VENCIDO.",
+        "dataType": "VARCHAR(10) CHECK (estado_seguimiento IN ('PENDIENTE','COMPLETADO','VENCIDO'))",
+        "default": "('PENDIENTE')",
+        "options": 8
+      },
+      "29b1e908-c9be-47c6-b4c5-0848ebd17268": {
+        "id": "29b1e908-c9be-47c6-b4c5-0848ebd17268",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "id_documento_mongo",
+        "comment": "ObjectId hexadecimal (VARCHAR(24)) del formulario dinámico en MongoDB.",
+        "dataType": "VARCHAR(24)",
+        "default": "",
+        "options": 0
+      },
+      "33248884-0ee4-4630-beff-821252090e7a": {
+        "id": "33248884-0ee4-4630-beff-821252090e7a",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "estado_salud",
+        "comment": "Valoración sanitaria: EXCELENTE, BUENO, REGULAR o MALO.",
+        "dataType": "VARCHAR(10) CHECK (estado_salud IS NULL OR estado_salud IN ('EXCELENTE','BUENO','REGULAR','MALO'))",
+        "default": "",
+        "options": 0
+      },
+      "5615100d-bdae-4ed2-8383-51368d72316e": {
+        "id": "5615100d-bdae-4ed2-8383-51368d72316e",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "id_adopcion",
+        "comment": "Adopción supervisada; integra UQ(id_adopcion, fecha_programada).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "6c481097-9230-47a1-bad6-48c6e0dde908": {
+        "id": "6c481097-9230-47a1-bad6-48c6e0dde908",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "observaciones",
+        "comment": "Comentarios sobre aclimatación y conducta del animal.",
+        "dataType": "NVARCHAR(500)",
+        "default": "",
+        "options": 0
+      },
+      "7fe59d4a-f687-4af9-9b00-8af546b0f464": {
+        "id": "7fe59d4a-f687-4af9-9b00-8af546b0f464",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "fecha_reporte",
+        "comment": "Fecha real de envío; obligatoria cuando el estado es COMPLETADO.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0
+      },
+      "af300c9d-d99d-48a7-a032-11d70bf47e5c": {
+        "id": "af300c9d-d99d-48a7-a032-11d70bf47e5c",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "name": "fecha_programada",
+        "comment": "Fecha programada para el control periódico.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8
+      },
+      "0e485ac8-9de7-423f-a174-8cdcfe801efb": {
+        "id": "0e485ac8-9de7-423f-a174-8cdcfe801efb",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "fecha_emision",
+        "comment": "Fecha de emisión del documento.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8
+      },
+      "87b0675e-98ad-44a3-bfae-b6292914669c": {
+        "id": "87b0675e-98ad-44a3-bfae-b6292914669c",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "tipo_comprobante",
+        "comment": "Tipo: BOLETA, FACTURA, RECIBO, VOUCHER u OTRO; integra UQ con numero_comprobante.",
+        "dataType": "VARCHAR(10) CHECK (tipo_comprobante IN ('BOLETA','FACTURA','RECIBO','VOUCHER','OTRO'))",
+        "default": "",
+        "options": 8
+      },
+      "acff164d-a403-435b-9113-665f1cc1f2dc": {
+        "id": "acff164d-a403-435b-9113-665f1cc1f2dc",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "id_comprobante",
+        "comment": "Identificador único del comprobante sustentatorio.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "b7764abf-3683-48bb-80c8-f083807cc427": {
+        "id": "b7764abf-3683-48bb-80c8-f083807cc427",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "archivo_url",
+        "comment": "Enlace al comprobante digitalizado.",
+        "dataType": "NVARCHAR(300)",
+        "default": "",
+        "options": 0
+      },
+      "be5d3642-60e4-45da-978a-cecffb6fe1ff": {
+        "id": "be5d3642-60e4-45da-978a-cecffb6fe1ff",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "numero_comprobante",
+        "comment": "Serie y numeración del comprobante.",
+        "dataType": "VARCHAR(30)",
+        "default": "",
+        "options": 8
+      },
+      "d586afca-bc02-4e20-9f36-f3d3e80de795": {
+        "id": "d586afca-bc02-4e20-9f36-f3d3e80de795",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "name": "monto",
+        "comment": "Importe consignado en el comprobante; CHECK (monto > 0).",
+        "dataType": "DECIMAL(10,2) CHECK (monto IS NULL OR monto > 0)",
+        "default": "",
+        "options": 0
+      },
+      "458a066a-a927-4ec3-8ba2-79908e30c902": {
+        "id": "458a066a-a927-4ec3-8ba2-79908e30c902",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "apellidos",
+        "comment": "Apellidos del profesional veterinario.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "8433e718-b6d0-4256-80c4-48a2d418600b": {
+        "id": "8433e718-b6d0-4256-80c4-48a2d418600b",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "telefono",
+        "comment": "Teléfono móvil profesional único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "9850e72c-2ceb-4833-bf80-3b50a7b901b5": {
+        "id": "9850e72c-2ceb-4833-bf80-3b50a7b901b5",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "correo",
+        "comment": "Correo electrónico profesional único.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 12
+      },
+      "acf66edf-17cf-46f9-aca5-65b0737ed688": {
+        "id": "acf66edf-17cf-46f9-aca5-65b0737ed688",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "numero_colegiatura",
+        "comment": "Código único de colegiatura CMVP.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "af270b64-f710-4edd-9f4c-e9da1ecaa674": {
+        "id": "af270b64-f710-4edd-9f4c-e9da1ecaa674",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "id_veterinario",
+        "comment": "Identificador único del médico veterinario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "c1ff4448-6abb-4375-b136-529a96f69aab": {
+        "id": "c1ff4448-6abb-4375-b136-529a96f69aab",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "nombres",
+        "comment": "Nombres del profesional veterinario.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "fd5d9cb1-d039-4050-8578-8b2dad16c0f3": {
+        "id": "fd5d9cb1-d039-4050-8578-8b2dad16c0f3",
+        "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+        "name": "documento_identidad",
+        "comment": "Número de documento de identidad único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "658b732b-70f2-420c-a43a-143c98a74346": {
+        "id": "658b732b-70f2-420c-a43a-143c98a74346",
+        "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "direccion",
+        "comment": "Dirección física del establecimiento clínico.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 8
+      },
+      "874b6a0c-2ea8-4864-859f-cc00425cef79": {
+        "id": "874b6a0c-2ea8-4864-859f-cc00425cef79",
+        "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "id_clinica",
+        "comment": "Identificador único de la clínica veterinaria aliada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "b821fc84-7019-4265-ae9d-e8dd0f649bbd": {
+        "id": "b821fc84-7019-4265-ae9d-e8dd0f649bbd",
+        "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "nombre",
+        "comment": "Razón social o nombre comercial único.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 12
+      },
+      "b9c5dc65-2921-4772-adbf-67247554ad1d": {
+        "id": "b9c5dc65-2921-4772-adbf-67247554ad1d",
+        "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "telefono",
+        "comment": "Teléfono de contacto único de la clínica.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "bb389fd7-82df-469b-9af4-5c6c0ed45836": {
+        "id": "bb389fd7-82df-469b-9af4-5c6c0ed45836",
+        "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "distrito",
+        "comment": "Distrito de ubicación de la clínica.",
+        "dataType": "NVARCHAR(60)",
+        "default": "",
+        "options": 8
+      },
+      "bd72643f-6c6f-49da-b5f6-bca785fef8fe": {
+        "id": "bd72643f-6c6f-49da-b5f6-bca785fef8fe",
+        "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+        "name": "correo",
+        "comment": "Correo electrónico institucional único.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 12
+      },
+      "058e4131-2500-4af6-84c1-356d1f38df6f": {
+        "id": "058e4131-2500-4af6-84c1-356d1f38df6f",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "fecha_resolucion",
+        "comment": "Fecha de respuesta; validación CHECK (fecha_resolucion >= fecha_solicitud).",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0
+      },
+      "074dfb52-0511-4302-81f4-fa8d1da4e659": {
+        "id": "074dfb52-0511-4302-81f4-fa8d1da4e659",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "id_administrador_evaluador",
+        "comment": "Administrador que evalúa y resuelve la solicitud.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0
+      },
+      "16d87240-2cc8-4cbc-87ae-143e5cee7d30": {
+        "id": "16d87240-2cc8-4cbc-87ae-143e5cee7d30",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "motivo_solicitud",
+        "comment": "Sustento expresado por el postulante para adoptar.",
+        "dataType": "NVARCHAR(200)",
+        "default": "",
+        "options": 0
+      },
+      "1886dea9-42df-4948-8a03-9a85fdfcb9f8": {
+        "id": "1886dea9-42df-4948-8a03-9a85fdfcb9f8",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "id_adoptante",
+        "comment": "Adoptante que postula; integra índice único filtrado de solicitud activa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "2a9c083f-3921-49ad-8bb6-7bae90c29814": {
+        "id": "2a9c083f-3921-49ad-8bb6-7bae90c29814",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "estado_solicitud",
+        "comment": "Estado: PENDIENTE, EN_REVISION, APROBADA, RECHAZADA o CANCELADA.",
+        "dataType": "VARCHAR(12) CHECK (estado_solicitud IN ('PENDIENTE','EN_REVISION','APROBADA','RECHAZADA','CANCELADA'))",
+        "default": "('PENDIENTE')",
+        "options": 8
+      },
+      "5d92d0f0-4595-4469-9efd-c2e999f75c62": {
+        "id": "5d92d0f0-4595-4469-9efd-c2e999f75c62",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "fecha_solicitud",
+        "comment": "Fecha de envío de la postulación.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "82a296bd-e053-43bf-a630-ff65ab12b02e": {
+        "id": "82a296bd-e053-43bf-a630-ff65ab12b02e",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "id_animal",
+        "comment": "Animal solicitado; integra UQ(id_solicitud, id_animal) e índice filtrado UX_solicitud_activa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "ec161d9b-cd14-42e3-83ee-3e77b1b7f569": {
+        "id": "ec161d9b-cd14-42e3-83ee-3e77b1b7f569",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "name": "id_solicitud",
+        "comment": "Identificador único de la solicitud de adopción.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "4ac51fa5-807a-4fe4-b7c5-049e54de7b5b": {
+        "id": "4ac51fa5-807a-4fe4-b7c5-049e54de7b5b",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "peso_kg",
+        "comment": "Peso del animal durante la consulta; CHECK (peso_kg > 0).",
+        "dataType": "DECIMAL(6,2) CHECK (peso_kg IS NULL OR peso_kg > 0)",
+        "default": "",
+        "options": 0
+      },
+      "5d19dc5b-05f3-48ae-a0ce-fa1646eed2e4": {
+        "id": "5d19dc5b-05f3-48ae-a0ce-fa1646eed2e4",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "fecha_atencion",
+        "comment": "Fecha en que se realizó la consulta médica.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "756a5050-ad4a-47ab-95f3-d02bd18f6b86": {
+        "id": "756a5050-ad4a-47ab-95f3-d02bd18f6b86",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "id_documento_mongo",
+        "comment": "ObjectId hexadecimal (VARCHAR(24)) con el detalle clínico dinámico en MongoDB.",
+        "dataType": "VARCHAR(24)",
+        "default": "",
+        "options": 0
+      },
+      "79638781-1c17-413f-b52a-b4ecf143e1a3": {
+        "id": "79638781-1c17-413f-b52a-b4ecf143e1a3",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "id_clinica",
+        "comment": "Clínica donde ocurrió la atención; integra FK compuesta hacia veterinario_clinica.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "823bfe7d-06b0-4846-8d8c-ba059f26a470": {
+        "id": "823bfe7d-06b0-4846-8d8c-ba059f26a470",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "id_atencion",
+        "comment": "Identificador único de la atención clínica.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "916abb80-13bc-4625-a5f7-2f7ce71dff12": {
+        "id": "916abb80-13bc-4625-a5f7-2f7ce71dff12",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "id_animal",
+        "comment": "Identifica al animal atendido.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "dbd4e982-8f10-40d5-bac7-7c3b73cf6a2d": {
+        "id": "dbd4e982-8f10-40d5-bac7-7c3b73cf6a2d",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "id_veterinario",
+        "comment": "Veterinario responsable; integra FK compuesta (id_clinica, id_veterinario).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "ebdc355a-632e-4332-ab61-938c3c7a70d7": {
+        "id": "ebdc355a-632e-4332-ab61-938c3c7a70d7",
+        "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+        "name": "motivo_atencion",
+        "comment": "Descripción del motivo de consulta o triaje.",
+        "dataType": "NVARCHAR(500)",
+        "default": "",
+        "options": 8
+      },
+      "219798fb-ab9d-420c-ba9d-1d9e81553b30": {
+        "id": "219798fb-ab9d-420c-ba9d-1d9e81553b30",
+        "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+        "name": "id_veterinario",
+        "comment": "Identifica al médico veterinario afiliado (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "70a4fef8-62e4-46a5-bc3a-b4e722df4fa2": {
+        "id": "70a4fef8-62e4-46a5-bc3a-b4e722df4fa2",
+        "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+        "name": "fecha_fin",
+        "comment": "Fecha de cese; validación CHECK (fecha_fin IS NULL OR fecha_fin >= fecha_inicio).",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0
+      },
+      "7a4429b0-85e5-4d63-8920-31c676807e3c": {
+        "id": "7a4429b0-85e5-4d63-8920-31c676807e3c",
+        "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+        "name": "id_clinica",
+        "comment": "Identifica la clínica donde labora el veterinario (parte de PK compuesta).",
+        "dataType": "INT",
+        "default": "",
+        "options": 10
+      },
+      "e8f8f91c-fa7b-466c-b6c1-389d42f6c24c": {
+        "id": "e8f8f91c-fa7b-466c-b6c1-389d42f6c24c",
+        "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+        "name": "fecha_inicio",
+        "comment": "Fecha de inicio de labores en la clínica.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "03h1n1o3aqlxnubeq0mvmj67s": {
+        "id": "03h1n1o3aqlxnubeq0mvmj67s",
+        "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+        "name": "id_especie",
+        "comment": "Identifica la especie a la que pertenece; integra UQ(id_especie, nombre_raza).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "50baa160-98db-4643-83ef-b6e395c6c001": {
+        "id": "50baa160-98db-4643-83ef-b6e395c6c001",
+        "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+        "name": "id_raza",
+        "comment": "Identificador único de la raza.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "5a7d224d-42a2-4993-932f-414d3ce8e5a1": {
+        "id": "5a7d224d-42a2-4993-932f-414d3ce8e5a1",
+        "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+        "name": "nombre_raza",
+        "comment": "Nombre de la raza dentro de la especie.",
+        "dataType": "NVARCHAR(60)",
+        "default": "('Mestizo')",
+        "options": 8
+      },
+      "74fd0ed9-4d62-4b06-ad4c-26f332107c13": {
+        "id": "74fd0ed9-4d62-4b06-ad4c-26f332107c13",
+        "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+        "name": "descripcion",
+        "comment": "Descripción de las características de la raza.",
+        "dataType": "NVARCHAR(200)",
+        "default": "",
+        "options": 0
+      },
+      "0280b22c-e208-41be-8611-be375e0caadf": {
+        "id": "0280b22c-e208-41be-8611-be375e0caadf",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "nombres",
+        "comment": "Nombres completos del administrador.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "4590256f-8758-4114-8432-cd69b752fa0b": {
+        "id": "4590256f-8758-4114-8432-cd69b752fa0b",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "id_administrador",
+        "comment": "Identificador único del administrador.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "4e571981-339d-4074-a65c-4ff81597f209": {
+        "id": "4e571981-339d-4074-a65c-4ff81597f209",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "apellidos",
+        "comment": "Apellidos completos del administrador.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "58964349-50cf-4e5c-aa51-4792ea08dcf0": {
+        "id": "58964349-50cf-4e5c-aa51-4792ea08dcf0",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "telefono",
+        "comment": "Número telefónico móvil único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "7dd31d3b-f283-41ec-b99c-52ae1744d428": {
+        "id": "7dd31d3b-f283-41ec-b99c-52ae1744d428",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "correo",
+        "comment": "Correo electrónico laboral único.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 12
+      },
+      "97d04f95-56d7-4e3d-ab98-aac32ee50836": {
+        "id": "97d04f95-56d7-4e3d-ab98-aac32ee50836",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "fecha_registro",
+        "comment": "Fecha y hora de alta en el sistema.",
+        "dataType": "DATETIME2",
+        "default": "(SYSDATETIME())",
+        "options": 8
+      },
+      "a4f0cfd7-501c-45c2-905f-2d8f223bd4b2": {
+        "id": "a4f0cfd7-501c-45c2-905f-2d8f223bd4b2",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "documento_identidad",
+        "comment": "Número de documento de identidad único.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 12
+      },
+      "a69faa57-5bf8-4af2-9e7a-32bed2214995": {
+        "id": "a69faa57-5bf8-4af2-9e7a-32bed2214995",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "name": "id_albergue",
+        "comment": "Identifica al albergue al que pertenece; integra clave única compuesta UQ(id_administrador, id_albergue).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "04af5b2f-915e-4cfd-ad1d-60a39a9147e5": {
+        "id": "04af5b2f-915e-4cfd-ad1d-60a39a9147e5",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "categoria",
+        "comment": "Rubro: ALIMENTO, MEDICINA, SERVICIOS, ALQUILER, LIMPIEZA u OTROS.",
+        "dataType": "VARCHAR(15) CHECK (categoria IN ('ALIMENTO','MEDICINA','SERVICIOS','ALQUILER','LIMPIEZA','OTROS'))",
+        "default": "",
+        "options": 8
+      },
+      "05d5891b-842d-4d6a-adeb-f81fcc5ff8b3": {
+        "id": "05d5891b-842d-4d6a-adeb-f81fcc5ff8b3",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "id_comprobante",
+        "comment": "Comprobante obligatorio que sustenta el gasto ejecutado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "5f23ea0e-70cb-47d9-a0a0-c306f84cf229": {
+        "id": "5f23ea0e-70cb-47d9-a0a0-c306f84cf229",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "fecha_gasto",
+        "comment": "Fecha de realización del gasto.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      },
+      "a62a8d90-acea-4481-95a6-fc7146d6b783": {
+        "id": "a62a8d90-acea-4481-95a6-fc7146d6b783",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "id_albergue",
+        "comment": "Albergue que ejecuta el gasto; integra FK compuesta con id_administrador_registro.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "ba44c033-b2ce-4b59-a4f3-60a45e311cb1": {
+        "id": "ba44c033-b2ce-4b59-a4f3-60a45e311cb1",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "descripcion",
+        "comment": "Detalle del concepto de gasto.",
+        "dataType": "NVARCHAR(200)",
+        "default": "",
+        "options": 8
+      },
+      "edc347b5-dd6d-42c9-bc6c-deb9f83e340d": {
+        "id": "edc347b5-dd6d-42c9-bc6c-deb9f83e340d",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "id_administrador_registro",
+        "comment": "Administrador que registra el egreso; validado en el mismo albergue.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "ef0e1ebb-070b-49df-8389-78197fe772b4": {
+        "id": "ef0e1ebb-070b-49df-8389-78197fe772b4",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "id_gasto",
+        "comment": "Identificador único del gasto operativo.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "f2f54e88-d0fc-431c-9302-6b9dfbf87d24": {
+        "id": "f2f54e88-d0fc-431c-9302-6b9dfbf87d24",
+        "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+        "name": "monto",
+        "comment": "Importe desembolsado; validación CHECK (monto > 0).",
+        "dataType": "DECIMAL(10,2) CHECK (monto > 0)",
+        "default": "",
+        "options": 8
+      },
+      "07d8d34e-c9ff-4b51-8cb1-06b8c585457c": {
+        "id": "07d8d34e-c9ff-4b51-8cb1-06b8c585457c",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "nombre",
+        "comment": "Nombre oficial del albergue o refugio.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 8
+      },
+      "268b92af-a55d-4c2e-bded-12009e9a770e": {
+        "id": "268b92af-a55d-4c2e-bded-12009e9a770e",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "estado_albergue",
+        "comment": "Estado operativo: ACTIVO, INACTIVO o CLAUSURADO.",
+        "dataType": "VARCHAR(15) CHECK (estado_albergue IN ('ACTIVO','INACTIVO','CLAUSURADO'))",
+        "default": "('INACTIVO')",
+        "options": 8
+      },
+      "6b66d31a-b14e-423b-93bb-ee2921c47646": {
+        "id": "6b66d31a-b14e-423b-93bb-ee2921c47646",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "telefono",
+        "comment": "Número telefónico de contacto institucional.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 4
+      },
+      "86049855-7651-4896-b720-5c1917c8cd82": {
+        "id": "86049855-7651-4896-b720-5c1917c8cd82",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "correo",
+        "comment": "Correo electrónico institucional único.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 12
+      },
+      "9b4b5bbe-54d2-4705-9976-70bb0fc83640": {
+        "id": "9b4b5bbe-54d2-4705-9976-70bb0fc83640",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "direccion",
+        "comment": "Dirección física de ubicación del albergue.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 8
+      },
+      "ca017974-4e98-4872-90b7-f508441be802": {
+        "id": "ca017974-4e98-4872-90b7-f508441be802",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "id_albergue",
+        "comment": "Identificador único del albergue.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "e55dc00a-46e8-4f2a-99a7-8a8ddc1b7082": {
+        "id": "e55dc00a-46e8-4f2a-99a7-8a8ddc1b7082",
+        "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+        "name": "distrito",
+        "comment": "Distrito donde opera el albergue.",
+        "dataType": "NVARCHAR(60)",
+        "default": "",
+        "options": 8
+      },
+      "46d56019-a714-4f31-a010-55ea7196178c": {
+        "id": "46d56019-a714-4f31-a010-55ea7196178c",
+        "tableId": "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc",
+        "name": "id_especialidad",
+        "comment": "Identificador único de la especialidad médica.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "9c14ede1-6e08-4445-831e-c796d8644243": {
+        "id": "9c14ede1-6e08-4445-831e-c796d8644243",
+        "tableId": "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc",
+        "name": "descripcion",
+        "comment": "Alcance clínico de la especialidad.",
+        "dataType": "NVARCHAR(120)",
+        "default": "",
+        "options": 8
+      },
+      "feee9866-9eb8-4d77-85aa-aa76cc42c3c9": {
+        "id": "feee9866-9eb8-4d77-85aa-aa76cc42c3c9",
+        "tableId": "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc",
+        "name": "nombre_especialidad",
+        "comment": "Nombre único de la especialidad veterinaria.",
+        "dataType": "NVARCHAR(80)",
+        "default": "",
+        "options": 12
+      },
+      "0182f66f-8f1d-4a86-b929-ed41155c2d2e": {
+        "id": "0182f66f-8f1d-4a86-b929-ed41155c2d2e",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "numero_contrato",
+        "comment": "Código único del contrato de adopción firmado.",
+        "dataType": "VARCHAR(30)",
+        "default": "",
+        "options": 4
+      },
+      "08a0a99d-7cd1-4987-866d-85b987e2f88f": {
+        "id": "08a0a99d-7cd1-4987-866d-85b987e2f88f",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "id_animal",
+        "comment": "Animal adoptado; validado por FK compuesta e índice filtrado UX_adopcion_vigente.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "19bd35b7-5422-48d0-b66f-660c3fe155ee": {
+        "id": "19bd35b7-5422-48d0-b66f-660c3fe155ee",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "estado_adopcion",
+        "comment": "Estado jurídico: VIGENTE, DEVUELTA o REVOCADA.",
+        "dataType": "VARCHAR(10) CHECK (estado_adopcion IN ('VIGENTE','DEVUELTA','REVOCADA'))",
+        "default": "('VIGENTE')",
+        "options": 8
+      },
+      "3bf26abf-0c7c-42a6-b102-4bc3f1c38fa4": {
+        "id": "3bf26abf-0c7c-42a6-b102-4bc3f1c38fa4",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "fecha_entrega",
+        "comment": "Fecha efectiva de entrega; CHECK (fecha_entrega >= fecha_adopcion).",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0
+      },
+      "4dbab91b-5f84-4f06-b2af-cc48fcb788f6": {
+        "id": "4dbab91b-5f84-4f06-b2af-cc48fcb788f6",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "id_solicitud",
+        "comment": "Solicitud aprobada origen (UNIQUE 1:1); integra FK compuesta (id_solicitud, id_animal).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8
+      },
+      "5d4a1e41-a1e8-4c8c-82b5-80222a4d82f4": {
+        "id": "5d4a1e41-a1e8-4c8c-82b5-80222a4d82f4",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "id_adopcion",
+        "comment": "Identificador único de la adopción concretada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11
+      },
+      "f5e10765-9807-45e7-b6c2-fbb8bc9af21b": {
+        "id": "f5e10765-9807-45e7-b6c2-fbb8bc9af21b",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "name": "fecha_adopcion",
+        "comment": "Fecha de aprobación formal de la adopción.",
+        "dataType": "DATE",
+        "default": "(CONVERT(date, GETDATE()))",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "02206f3d-c234-4364-b750-8e8e919775dc": {
+        "id": "02206f3d-c234-4364-b750-8e8e919775dc",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+          "columnIds": [
+            "ca017974-4e98-4872-90b7-f508441be802"
+          ]
+        },
+        "end": {
+          "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+          "columnIds": [
+            "91aaca25-b1f6-4a37-a158-4dfdac92a488"
+          ]
+        }
+      },
+      "02c7448c-5c16-4077-a28b-c4b6ab0ab552": {
+        "id": "02c7448c-5c16-4077-a28b-c4b6ab0ab552",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+          "columnIds": [
+            "acff164d-a403-435b-9113-665f1cc1f2dc"
+          ]
+        },
+        "end": {
+          "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+          "columnIds": [
+            "05d5891b-842d-4d6a-adeb-f81fcc5ff8b3"
+          ]
+        }
+      },
+      "02f0dc34-0ea0-47db-bb1a-0adf5c929991": {
+        "id": "02f0dc34-0ea0-47db-bb1a-0adf5c929991",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+          "columnIds": [
+            "7a4429b0-85e5-4d63-8920-31c676807e3c",
+            "219798fb-ab9d-420c-ba9d-1d9e81553b30"
+          ]
+        },
+        "end": {
+          "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+          "columnIds": [
+            "79638781-1c17-413f-b52a-b4ecf143e1a3",
+            "dbd4e982-8f10-40d5-bac7-7c3b73cf6a2d"
+          ]
+        }
+      },
+      "03h1mzvvd6nfxk4iepqxwu7gb": {
+        "id": "03h1mzvvd6nfxk4iepqxwu7gb",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+          "columnIds": [
+            "50baa160-98db-4643-83ef-b6e395c6c001"
+          ]
+        },
+        "end": {
+          "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+          "columnIds": [
+            "03h1mzvvd6nfxk4iepq4k6n25"
+          ]
+        }
+      },
+      "03h1n1o3aqlxnubeq0pqjao5w": {
+        "id": "03h1n1o3aqlxnubeq0pqjao5w",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "1eb983c0-ed9d-4431-be49-8710140bc67b",
+          "columnIds": [
+            "d8b93f7f-58ce-4da1-9feb-551f2f86fc02"
+          ]
+        },
+        "end": {
+          "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+          "columnIds": [
+            "03h1n1o3aqlxnubeq0mvmj67s"
+          ]
+        }
+      },
+      "03h2w3ej17oz7mzx4esg9woh2": {
+        "id": "03h2w3ej17oz7mzx4esg9woh2",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+          "columnIds": [
+            "4590256f-8758-4114-8432-cd69b752fa0b"
+          ]
+        },
+        "end": {
+          "tableId": "03h2w0tp5bdrnz24w05rr28yg",
+          "columnIds": [
+            "03h2w3eizujseue4wd5goll7a"
+          ]
+        }
+      },
+      "0414e387-4f66-46ca-9a4b-5ccaaaa58dc4": {
+        "id": "0414e387-4f66-46ca-9a4b-5ccaaaa58dc4",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+          "columnIds": [
+            "195d2518-648e-414d-abeb-0429b9af9792"
+          ]
+        },
+        "end": {
+          "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+          "columnIds": [
+            "0b294f5c-5509-466f-9699-d170768b3062"
+          ]
+        }
+      },
+      "0ab0f629-48da-432d-9728-97383304ab81": {
+        "id": "0ab0f629-48da-432d-9728-97383304ab81",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "e52b2d59-6c89-4753-b0fd-5ac39ee4c5cc",
+          "columnIds": [
+            "46d56019-a714-4f31-a010-55ea7196178c"
+          ]
+        },
+        "end": {
+          "tableId": "7be97191-17c8-42cc-84cc-0bb91722da34",
+          "columnIds": [
+            "99a045e2-f87d-4ce0-90c8-9124a162826e"
+          ]
+        }
+      },
+      "0e155e21-7ba6-41cb-aeed-20e166e9c192": {
+        "id": "0e155e21-7ba6-41cb-aeed-20e166e9c192",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+          "columnIds": [
+            "ca017974-4e98-4872-90b7-f508441be802"
+          ]
+        },
+        "end": {
+          "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+          "columnIds": [
+            "0becb148-ce71-48d8-a96b-556a2ea9d24b"
+          ]
+        }
+      },
+      "0ebc913a-f4bd-464c-9763-d17bcd2f84f5": {
+        "id": "0ebc913a-f4bd-464c-9763-d17bcd2f84f5",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+          "columnIds": [
+            "823bfe7d-06b0-4846-8d8c-ba059f26a470"
+          ]
+        },
+        "end": {
+          "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+          "columnIds": [
+            "1351b97c-8203-48a9-86d1-9087d83db1a6"
+          ]
+        }
+      },
+      "141436e8-a659-4036-a4af-f59665f3a585": {
+        "id": "141436e8-a659-4036-a4af-f59665f3a585",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+          "columnIds": [
+            "acff164d-a403-435b-9113-665f1cc1f2dc"
+          ]
+        },
+        "end": {
+          "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+          "columnIds": [
+            "a904c5c9-1199-424d-baa0-416a5edc6e0b"
+          ]
+        }
+      },
+      "1b960325-ace6-4a8c-b806-f4c90451a7a9": {
+        "id": "1b960325-ace6-4a8c-b806-f4c90451a7a9",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+          "columnIds": [
+            "af270b64-f710-4edd-9f4c-e9da1ecaa674"
+          ]
+        },
+        "end": {
+          "tableId": "7be97191-17c8-42cc-84cc-0bb91722da34",
+          "columnIds": [
+            "78cada56-f68a-4715-8623-3599e566d523"
+          ]
+        }
+      },
+      "21038ec0-b7ef-4d0c-a1af-fa3b7b0c10f1": {
+        "id": "21038ec0-b7ef-4d0c-a1af-fa3b7b0c10f1",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+          "columnIds": [
+            "df33285e-d1e2-4d99-bec9-f03edb3637ae"
+          ]
+        },
+        "end": {
+          "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+          "columnIds": [
+            "bcf62015-e304-44c9-ae94-70c3d98962f4"
+          ]
+        }
+      },
+      "2a8706ac-9ddd-4892-89d7-e5d1e770a68b": {
+        "id": "2a8706ac-9ddd-4892-89d7-e5d1e770a68b",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+          "columnIds": [
+            "30a34f6b-4592-4839-b151-1eea27ad69a4"
+          ]
+        },
+        "end": {
+          "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+          "columnIds": [
+            "1886dea9-42df-4948-8a03-9a85fdfcb9f8"
+          ]
+        }
+      },
+      "2bc7545c-e1f5-4846-9208-56655bd52565": {
+        "id": "2bc7545c-e1f5-4846-9208-56655bd52565",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+          "columnIds": [
+            "ca017974-4e98-4872-90b7-f508441be802"
+          ]
+        },
+        "end": {
+          "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+          "columnIds": [
+            "a69faa57-5bf8-4af2-9e7a-32bed2214995"
+          ]
+        }
+      },
+      "310fa9d5-e0d3-432b-910c-cc7b19067db2": {
+        "id": "310fa9d5-e0d3-432b-910c-cc7b19067db2",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+          "columnIds": [
+            "a796313e-abc5-4a7e-9aa0-b93a17821bb4"
+          ]
+        },
+        "end": {
+          "tableId": "b26f6c8d-7810-4f55-8ae6-3bea04e7ec12",
+          "columnIds": [
+            "916abb80-13bc-4625-a5f7-2f7ce71dff12"
+          ]
+        }
+      },
+      "39289a4f-4dd2-42c2-a1ce-fbc99ea2c4ac": {
+        "id": "39289a4f-4dd2-42c2-a1ce-fbc99ea2c4ac",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+          "columnIds": [
+            "5d4a1e41-a1e8-4c8c-82b5-80222a4d82f4"
+          ]
+        },
+        "end": {
+          "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+          "columnIds": [
+            "5615100d-bdae-4ed2-8383-51368d72316e"
+          ]
+        }
+      },
+      "39f2cd74-9525-4731-87ec-885a44e567f0": {
+        "id": "39f2cd74-9525-4731-87ec-885a44e567f0",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+          "columnIds": [
+            "ef0e1ebb-070b-49df-8389-78197fe772b4"
+          ]
+        },
+        "end": {
+          "tableId": "81657371-016f-4227-bd00-9d34b22f0c11",
+          "columnIds": [
+            "8963e458-6d10-4de8-8444-50155f3ee68a"
+          ]
+        }
+      },
+      "4d8ad12e-3295-4c2f-b701-bb41a30af7a0": {
+        "id": "4d8ad12e-3295-4c2f-b701-bb41a30af7a0",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "1793b086-1008-45c7-8feb-def4be30cd05",
+          "columnIds": [
+            "5b96b8a2-b01e-425d-bba3-696d2fad5079"
+          ]
+        },
+        "end": {
+          "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+          "columnIds": [
+            "56387e5c-e30e-4c9f-8c45-d4fd18242300"
+          ]
+        }
+      },
+      "6c6e6063-5cf7-48ed-a967-124724381042": {
+        "id": "6c6e6063-5cf7-48ed-a967-124724381042",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+          "columnIds": [
+            "6b70d9a0-7d9c-4ea9-87be-6bd60ee0675e"
+          ]
+        },
+        "end": {
+          "tableId": "81657371-016f-4227-bd00-9d34b22f0c11",
+          "columnIds": [
+            "f1d762d7-3388-419c-ba1f-3eb54bdbbb1f"
+          ]
+        }
+      },
+      "7a8d3c7a-3780-4153-8826-3fc2c8767c12": {
+        "id": "7a8d3c7a-3780-4153-8826-3fc2c8767c12",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d81994d6-0642-4b99-ae94-b697a40f0fbf",
+          "columnIds": [
+            "ca017974-4e98-4872-90b7-f508441be802"
+          ]
+        },
+        "end": {
+          "tableId": "552b2d9d-f77c-443f-a350-00b02b4127b3",
+          "columnIds": [
+            "ce2e93fe-87cd-449e-9819-5dd0370e2a6f"
+          ]
+        }
+      },
+      "8298e962-ea0c-4d59-9eda-dad4e4578bb1": {
+        "id": "8298e962-ea0c-4d59-9eda-dad4e4578bb1",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "15cbc8ac-22cd-4322-9b69-a6ab3b2f7d5b",
+          "columnIds": [
+            "f3d9e4f3-6e1c-47a4-a505-5225c5adea34"
+          ]
+        },
+        "end": {
+          "tableId": "3fca9dfd-4c31-4b46-aa54-9beebbd1fa44",
+          "columnIds": [
+            "17a29398-bbb5-4370-9fc9-0b44c5d9a1c8"
+          ]
+        }
+      },
+      "889aa82d-a5c9-4179-ab5d-12c6f9238487": {
+        "id": "889aa82d-a5c9-4179-ab5d-12c6f9238487",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+          "columnIds": [
+            "4590256f-8758-4114-8432-cd69b752fa0b",
+            "a69faa57-5bf8-4af2-9e7a-32bed2214995"
+          ]
+        },
+        "end": {
+          "tableId": "d6be9fb5-5aaf-4ddd-936a-48faf8ad66e0",
+          "columnIds": [
+            "edc347b5-dd6d-42c9-bc6c-deb9f83e340d",
+            "a62a8d90-acea-4481-95a6-fc7146d6b783"
+          ]
+        }
+      },
+      "96c0663c-c67e-440a-b5e1-937d34190733": {
+        "id": "96c0663c-c67e-440a-b5e1-937d34190733",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+          "columnIds": [
+            "874b6a0c-2ea8-4864-859f-cc00425cef79"
+          ]
+        },
+        "end": {
+          "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+          "columnIds": [
+            "7a4429b0-85e5-4d63-8920-31c676807e3c"
+          ]
+        }
+      },
+      "9e165013-1576-4d4d-a6d1-cf5efe7038ea": {
+        "id": "9e165013-1576-4d4d-a6d1-cf5efe7038ea",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "59e29d02-be14-444b-aa18-cfa9a02d4a23",
+          "columnIds": [
+            "df33285e-d1e2-4d99-bec9-f03edb3637ae"
+          ]
+        },
+        "end": {
+          "tableId": "3b833c23-10d7-4fff-b9b8-3464d54d6421",
+          "columnIds": [
+            "663ec9f3-5ced-41a9-80cc-36e6f465833f"
+          ]
+        }
+      },
+      "a75fc51e-874c-4d46-a87a-af271cbb5589": {
+        "id": "a75fc51e-874c-4d46-a87a-af271cbb5589",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+          "columnIds": [
+            "a796313e-abc5-4a7e-9aa0-b93a17821bb4"
+          ]
+        },
+        "end": {
+          "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+          "columnIds": [
+            "82a296bd-e053-43bf-a630-ff65ab12b02e"
+          ]
+        }
+      },
+      "b0d9d266-353d-4b27-b51a-025f19b250e4": {
+        "id": "b0d9d266-353d-4b27-b51a-025f19b250e4",
+        "relationshipType": 8,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+          "columnIds": [
+            "ec161d9b-cd14-42e3-83ee-3e77b1b7f569",
+            "82a296bd-e053-43bf-a630-ff65ab12b02e"
+          ]
+        },
+        "end": {
+          "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+          "columnIds": [
+            "4dbab91b-5f84-4f06-b2af-cc48fcb788f6",
+            "08a0a99d-7cd1-4987-866d-85b987e2f88f"
+          ]
+        }
+      },
+      "b26a0fc3-d2a4-428b-adc5-cd0d93a568ac": {
+        "id": "b26a0fc3-d2a4-428b-adc5-cd0d93a568ac",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "776a1a73-3d16-46ad-b03b-9249598f6731",
+          "columnIds": [
+            "a3327116-769b-4d95-b4f8-be9339d18f09"
+          ]
+        },
+        "end": {
+          "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+          "columnIds": [
+            "12c478aa-c6cd-4425-aa3d-02bd7f2c6d4f"
+          ]
+        }
+      },
+      "baba8aaa-f45a-4f10-a935-f18f2f8e84e2": {
+        "id": "baba8aaa-f45a-4f10-a935-f18f2f8e84e2",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+          "columnIds": [
+            "4590256f-8758-4114-8432-cd69b752fa0b"
+          ]
+        },
+        "end": {
+          "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+          "columnIds": [
+            "074dfb52-0511-4302-81f4-fa8d1da4e659"
+          ]
+        }
+      },
+      "baf6b673-df14-4cd8-a4ed-4390dca0e9ab": {
+        "id": "baf6b673-df14-4cd8-a4ed-4390dca0e9ab",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "a4b5127c-de1a-466f-91d7-9c7061661e5e",
+          "columnIds": [
+            "af270b64-f710-4edd-9f4c-e9da1ecaa674"
+          ]
+        },
+        "end": {
+          "tableId": "bdbc3551-a509-4f1b-9358-25b5818841b5",
+          "columnIds": [
+            "219798fb-ab9d-420c-ba9d-1d9e81553b30"
+          ]
+        }
+      },
+      "c83f47d9-2873-446d-9f9a-d924bb53fad6": {
+        "id": "c83f47d9-2873-446d-9f9a-d924bb53fad6",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+          "columnIds": [
+            "4590256f-8758-4114-8432-cd69b752fa0b"
+          ]
+        },
+        "end": {
+          "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+          "columnIds": [
+            "a60ee893-0082-4ba7-9227-4595154354a1"
+          ]
+        }
+      },
+      "d60493b4-cc9b-410f-957a-248de55b1cc8": {
+        "id": "d60493b4-cc9b-410f-957a-248de55b1cc8",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "ac8ba9fc-35d5-47be-adc1-6a71d3521788",
+          "columnIds": [
+            "874b6a0c-2ea8-4864-859f-cc00425cef79"
+          ]
+        },
+        "end": {
+          "tableId": "552b2d9d-f77c-443f-a350-00b02b4127b3",
+          "columnIds": [
+            "a4f98258-5011-40b0-97bc-ba4c5a6ae1ba"
+          ]
+        }
+      },
+      "d63a47f3-8c73-42f9-be7b-64576b1b554e": {
+        "id": "d63a47f3-8c73-42f9-be7b-64576b1b554e",
+        "relationshipType": 4,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "08fa36d9-7e47-4bf6-ace5-585f99026051",
+          "columnIds": [
+            "30a34f6b-4592-4839-b151-1eea27ad69a4"
+          ]
+        },
+        "end": {
+          "tableId": "50ef672a-254d-486d-85cf-fdfb80500872",
+          "columnIds": [
+            "276a02b1-d26a-4e9c-8046-e1c553100722"
+          ]
+        }
+      },
+      "f2398cc5-cd3b-49ce-bd16-1d882e4713fa": {
+        "id": "f2398cc5-cd3b-49ce-bd16-1d882e4713fa",
+        "relationshipType": 16,
+        "onDelete": 16,
+        "onUpdate": 16,
+        "start": {
+          "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+          "columnIds": [
+            "4590256f-8758-4114-8432-cd69b752fa0b",
+            "a69faa57-5bf8-4af2-9e7a-32bed2214995"
+          ]
+        },
+        "end": {
+          "tableId": "2889cecb-f913-4a20-b3c2-b7e3add9f3ce",
+          "columnIds": [
+            "e835f991-a594-4e96-9d36-582251f8dbcb",
+            "d682ae92-3344-46c9-921f-7a278eeb4f67"
+          ]
+        }
+      }
+    },
+    "indexEntities": {
+      "3d26f206-5978-4881-8a92-3ea5dcf03cef": {
+        "id": "3d26f206-5978-4881-8a92-3ea5dcf03cef",
+        "name": "UQ_administrador_albergue",
+        "tableId": "d08647ea-1dbd-4ab5-bba5-0af4581a5519",
+        "indexColumnIds": [
+          "069d5386-83d8-43b2-a804-66f75e8d03c1",
+          "ba452098-c025-4613-a8c3-adfb701e06ba"
+        ],
+        "unique": true
+      },
+      "4e477e74-243c-4ab6-a955-9676691c1914": {
+        "id": "4e477e74-243c-4ab6-a955-9676691c1914",
+        "name": "UQ_comprobante_tipo_numero",
+        "tableId": "a136f121-f368-4e6c-bba1-3fb81fddbec3",
+        "indexColumnIds": [
+          "2bfd7a94-b144-44e7-9d84-c29f81086a8e",
+          "045b090a-8b40-48bb-8f4d-0cf389dada14"
+        ],
+        "unique": true
+      },
+      "6abfa53c-979e-40b5-b7ae-bba77b74110e": {
+        "id": "6abfa53c-979e-40b5-b7ae-bba77b74110e",
+        "name": "UQ_solicitud_animal",
+        "tableId": "ad201758-a34c-4db9-983e-f204df089947",
+        "indexColumnIds": [
+          "d8b4d0a2-48f2-4640-a754-641efa00c6b3",
+          "0a04d585-92df-484a-b6a8-b0b75ccb0ea1"
+        ],
+        "unique": true
+      },
+      "7f1660d7-d8fe-42a0-8a73-7fe82588ba64": {
+        "id": "7f1660d7-d8fe-42a0-8a73-7fe82588ba64",
+        "name": "UQ_adopcion_solicitud",
+        "tableId": "e6e7b04f-7003-47ec-80c3-5bf345dc0eaa",
+        "indexColumnIds": [
+          "ccb1aec8-8d19-406b-b2fd-1caeec1a57fd"
+        ],
+        "unique": true
+      },
+      "f6d32256-e413-4679-83ce-3c0cd8e34013": {
+        "id": "f6d32256-e413-4679-83ce-3c0cd8e34013",
+        "name": "UQ_seguimiento_fecha",
+        "tableId": "99189886-8a9a-4e58-a2ce-2fd132e6311b",
+        "indexColumnIds": [
+          "d8027076-7565-4ecc-94ea-c2524a2688e1",
+          "f32fd6d1-4aaf-4977-8d5b-8960930e75db"
+        ],
+        "unique": true
+      },
+      "10ce604c-4208-41da-bc8d-02f129a7cc8d": {
+        "id": "10ce604c-4208-41da-bc8d-02f129a7cc8d",
+        "name": "UQ_raza_especie_nombre",
+        "tableId": "c9ea201f-864c-4ba1-8f27-21251050c4b4",
+        "indexColumnIds": [
+          "3b689fc4-d7d6-4708-ba4f-509ea37a96a0",
+          "127205ae-397d-464b-8a79-72db7c9e267b"
+        ],
+        "unique": true
+      }
+    },
+    "indexColumnEntities": {
+      "069d5386-83d8-43b2-a804-66f75e8d03c1": {
+        "id": "069d5386-83d8-43b2-a804-66f75e8d03c1",
+        "indexId": "3d26f206-5978-4881-8a92-3ea5dcf03cef",
+        "columnId": "4590256f-8758-4114-8432-cd69b752fa0b",
+        "orderType": 1
+      },
+      "ba452098-c025-4613-a8c3-adfb701e06ba": {
+        "id": "ba452098-c025-4613-a8c3-adfb701e06ba",
+        "indexId": "3d26f206-5978-4881-8a92-3ea5dcf03cef",
+        "columnId": "a69faa57-5bf8-4af2-9e7a-32bed2214995",
+        "orderType": 1
+      },
+      "045b090a-8b40-48bb-8f4d-0cf389dada14": {
+        "id": "045b090a-8b40-48bb-8f4d-0cf389dada14",
+        "indexId": "4e477e74-243c-4ab6-a955-9676691c1914",
+        "columnId": "be5d3642-60e4-45da-978a-cecffb6fe1ff",
+        "orderType": 1
+      },
+      "2bfd7a94-b144-44e7-9d84-c29f81086a8e": {
+        "id": "2bfd7a94-b144-44e7-9d84-c29f81086a8e",
+        "indexId": "4e477e74-243c-4ab6-a955-9676691c1914",
+        "columnId": "87b0675e-98ad-44a3-bfae-b6292914669c",
+        "orderType": 1
+      },
+      "0a04d585-92df-484a-b6a8-b0b75ccb0ea1": {
+        "id": "0a04d585-92df-484a-b6a8-b0b75ccb0ea1",
+        "indexId": "6abfa53c-979e-40b5-b7ae-bba77b74110e",
+        "columnId": "82a296bd-e053-43bf-a630-ff65ab12b02e",
+        "orderType": 1
+      },
+      "d8b4d0a2-48f2-4640-a754-641efa00c6b3": {
+        "id": "d8b4d0a2-48f2-4640-a754-641efa00c6b3",
+        "indexId": "6abfa53c-979e-40b5-b7ae-bba77b74110e",
+        "columnId": "ec161d9b-cd14-42e3-83ee-3e77b1b7f569",
+        "orderType": 1
+      },
+      "ccb1aec8-8d19-406b-b2fd-1caeec1a57fd": {
+        "id": "ccb1aec8-8d19-406b-b2fd-1caeec1a57fd",
+        "indexId": "7f1660d7-d8fe-42a0-8a73-7fe82588ba64",
+        "columnId": "4dbab91b-5f84-4f06-b2af-cc48fcb788f6",
+        "orderType": 1
+      },
+      "d8027076-7565-4ecc-94ea-c2524a2688e1": {
+        "id": "d8027076-7565-4ecc-94ea-c2524a2688e1",
+        "indexId": "f6d32256-e413-4679-83ce-3c0cd8e34013",
+        "columnId": "5615100d-bdae-4ed2-8383-51368d72316e",
+        "orderType": 1
+      },
+      "f32fd6d1-4aaf-4977-8d5b-8960930e75db": {
+        "id": "f32fd6d1-4aaf-4977-8d5b-8960930e75db",
+        "indexId": "f6d32256-e413-4679-83ce-3c0cd8e34013",
+        "columnId": "af300c9d-d99d-48a7-a032-11d70bf47e5c",
+        "orderType": 1
+      },
+      "3b689fc4-d7d6-4708-ba4f-509ea37a96a0": {
+        "id": "3b689fc4-d7d6-4708-ba4f-509ea37a96a0",
+        "indexId": "10ce604c-4208-41da-bc8d-02f129a7cc8d",
+        "columnId": "03h1n1o3aqlxnubeq0mvmj67s",
+        "orderType": 1
+      },
+      "127205ae-397d-464b-8a79-72db7c9e267b": {
+        "id": "127205ae-397d-464b-8a79-72db7c9e267b",
+        "indexId": "10ce604c-4208-41da-bc8d-02f129a7cc8d",
+        "columnId": "5a7d224d-42a2-4993-932f-414d3ce8e5a1",
+        "orderType": 1
+      }
+    },
+    "memoEntities": {}
+  }
+}
