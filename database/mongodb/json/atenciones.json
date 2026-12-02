@@ -1,0 +1,2653 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "id_animal": {
+   "$numberInt": "1"
+  },
+  "id_clinica": {
+   "$numberInt": "1"
+  },
+  "id_veterinario": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2024-03-10T00:00:00Z"
+  },
+  "motivo": "Vacunación anual",
+  "peso_kg": {
+   "$numberDouble": "4.9"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.2"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "87"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "21"
+   },
+   "peso_kg": {
+    "$numberDouble": "4.9"
+   },
+   "condicion_corporal": {
+    "$numberInt": "4"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000001.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "1"
+    },
+    "descripcion": "Requiere refuerzo de vacuna",
+    "fecha": {
+     "$date": "2024-03-10T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "1"
+      },
+      "tipo": "VACUNA",
+      "medicamento": "Vacuna séxtuple",
+      "motivo": "Requiere refuerzo de vacuna",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-03-10T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-03-17T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-04-09T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "id_animal": {
+   "$numberInt": "2"
+  },
+  "id_clinica": {
+   "$numberInt": "2"
+  },
+  "id_veterinario": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2024-03-19T00:00:00Z"
+  },
+  "motivo": "Desparasitación",
+  "peso_kg": {
+   "$numberDouble": "5.8"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.4"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "94"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "24"
+   },
+   "peso_kg": {
+    "$numberDouble": "5.8"
+   },
+   "condicion_corporal": {
+    "$numberInt": "5"
+   },
+   "mucosas": "PALIDAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Presencia de huevos de Toxocara",
+    "fecha": {
+     "$date": "2024-03-19T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000002.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "2"
+    },
+    "descripcion": "Parásitos intestinales",
+    "fecha": {
+     "$date": "2024-03-19T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "2"
+      },
+      "tipo": "DESPARASITACION",
+      "medicamento": "Albendazol",
+      "motivo": "Parásitos intestinales",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-03-19T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-03-26T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-04-18T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "id_animal": {
+   "$numberInt": "3"
+  },
+  "id_clinica": {
+   "$numberInt": "3"
+  },
+  "id_veterinario": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2024-03-28T00:00:00Z"
+  },
+  "motivo": "Esterilización",
+  "peso_kg": {
+   "$numberDouble": "6.7"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.6"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "101"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "27"
+   },
+   "peso_kg": {
+    "$numberDouble": "6.7"
+   },
+   "condicion_corporal": {
+    "$numberInt": "6"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Apto para cirugía",
+    "fecha": {
+     "$date": "2024-03-28T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "BIOQUIMICA",
+    "resultado": "Función renal normal",
+    "fecha": {
+     "$date": "2024-03-28T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000003.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "3"
+    },
+    "descripcion": "Apto para esterilización",
+    "fecha": {
+     "$date": "2024-03-28T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "3"
+      },
+      "tipo": "ESTERILIZACION",
+      "motivo": "Apto para esterilización",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-03-28T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-04-04T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-04-27T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "id_animal": {
+   "$numberInt": "4"
+  },
+  "id_clinica": {
+   "$numberInt": "4"
+  },
+  "id_veterinario": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2024-04-06T00:00:00Z"
+  },
+  "motivo": "Herida en pata",
+  "peso_kg": {
+   "$numberDouble": "7.6"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "108"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "30"
+   },
+   "peso_kg": {
+    "$numberDouble": "7.6"
+   },
+   "condicion_corporal": {
+    "$numberInt": "7"
+   },
+   "mucosas": "CONGESTIVAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RADIOGRAFIA",
+    "resultado": "Sin compromiso óseo",
+    "fecha": {
+     "$date": "2024-04-06T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000004-1.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000004.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000004.dcm",
+    "descripcion": "Radiografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "4"
+    },
+    "descripcion": "Laceración leve",
+    "fecha": {
+     "$date": "2024-04-06T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "4"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Amoxicilina",
+      "motivo": "Laceración leve",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-04-06T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-04-13T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-05-06T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "id_animal": {
+   "$numberInt": "5"
+  },
+  "id_clinica": {
+   "$numberInt": "5"
+  },
+  "id_veterinario": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2024-04-15T00:00:00Z"
+  },
+  "motivo": "Problema digestivo",
+  "peso_kg": {
+   "$numberDouble": "8.5"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.0"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "115"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "33"
+   },
+   "peso_kg": {
+    "$numberDouble": "8.5"
+   },
+   "condicion_corporal": {
+    "$numberInt": "3"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Negativo",
+    "fecha": {
+     "$date": "2024-04-15T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "ECOGRAFIA",
+    "resultado": "Leve engrosamiento intestinal",
+    "fecha": {
+     "$date": "2024-04-15T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000005-2.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000005.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000005.dcm",
+    "descripcion": "Ecografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "5"
+    },
+    "descripcion": "Gastroenteritis",
+    "fecha": {
+     "$date": "2024-04-15T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "5"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Metronidazol",
+      "motivo": "Gastroenteritis",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-04-15T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-04-22T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-05-15T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "id_animal": {
+   "$numberInt": "6"
+  },
+  "id_clinica": {
+   "$numberInt": "6"
+  },
+  "id_veterinario": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2024-04-24T00:00:00Z"
+  },
+  "motivo": "Revisión dental",
+  "peso_kg": {
+   "$numberDouble": "9.4"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.2"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "122"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "36"
+   },
+   "peso_kg": {
+    "$numberDouble": "9.4"
+   },
+   "condicion_corporal": {
+    "$numberInt": "4"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000006.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "6"
+    },
+    "descripcion": "Sarro dental",
+    "fecha": {
+     "$date": "2024-04-24T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "6"
+      },
+      "tipo": "OTRO",
+      "motivo": "Sarro dental",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-04-24T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-05-01T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-05-24T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "id_animal": {
+   "$numberInt": "7"
+  },
+  "id_clinica": {
+   "$numberInt": "7"
+  },
+  "id_veterinario": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2024-05-03T00:00:00Z"
+  },
+  "motivo": "Dermatitis",
+  "peso_kg": {
+   "$numberDouble": "10.3"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "129"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "19"
+   },
+   "peso_kg": {
+    "$numberDouble": "10.3"
+   },
+   "condicion_corporal": {
+    "$numberInt": "5"
+   },
+   "mucosas": "PALIDAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RASPADO_CUTANEO",
+    "resultado": "Negativo a ácaros",
+    "fecha": {
+     "$date": "2024-05-03T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000007.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "7"
+    },
+    "descripcion": "Dermatitis alérgica",
+    "fecha": {
+     "$date": "2024-05-03T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "7"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Prednisolona",
+      "motivo": "Dermatitis alérgica",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-05-03T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-05-10T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-06-02T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "id_animal": {
+   "$numberInt": "8"
+  },
+  "id_clinica": {
+   "$numberInt": "8"
+  },
+  "id_veterinario": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2024-05-12T00:00:00Z"
+  },
+  "motivo": "Control general",
+  "peso_kg": {
+   "$numberDouble": "11.2"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.6"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "136"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "22"
+   },
+   "peso_kg": {
+    "$numberDouble": "11.2"
+   },
+   "condicion_corporal": {
+    "$numberInt": "6"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Valores dentro de rango",
+    "fecha": {
+     "$date": "2024-05-12T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000008.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "8"
+    },
+    "descripcion": "Animal sano",
+    "fecha": {
+     "$date": "2024-05-12T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "8"
+      },
+      "tipo": "OTRO",
+      "motivo": "Animal sano",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-05-12T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-05-19T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-06-11T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "id_animal": {
+   "$numberInt": "9"
+  },
+  "id_clinica": {
+   "$numberInt": "9"
+  },
+  "id_veterinario": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2024-05-21T00:00:00Z"
+  },
+  "motivo": "Vacunación anual",
+  "peso_kg": {
+   "$numberDouble": "12.1"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.0"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "83"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "25"
+   },
+   "peso_kg": {
+    "$numberDouble": "12.1"
+   },
+   "condicion_corporal": {
+    "$numberInt": "7"
+   },
+   "mucosas": "CONGESTIVAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000009.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "9"
+    },
+    "descripcion": "Requiere refuerzo de vacuna",
+    "fecha": {
+     "$date": "2024-05-21T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "9"
+      },
+      "tipo": "VACUNA",
+      "medicamento": "Vacuna séxtuple",
+      "motivo": "Requiere refuerzo de vacuna",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-05-21T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-05-28T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-06-20T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "id_animal": {
+   "$numberInt": "10"
+  },
+  "id_clinica": {
+   "$numberInt": "10"
+  },
+  "id_veterinario": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2024-05-30T00:00:00Z"
+  },
+  "motivo": "Desparasitación",
+  "peso_kg": {
+   "$numberDouble": "13.0"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.2"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "90"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "28"
+   },
+   "peso_kg": {
+    "$numberDouble": "13.0"
+   },
+   "condicion_corporal": {
+    "$numberInt": "3"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Presencia de huevos de Toxocara",
+    "fecha": {
+     "$date": "2024-05-30T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000010.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "10"
+    },
+    "descripcion": "Parásitos intestinales",
+    "fecha": {
+     "$date": "2024-05-30T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "10"
+      },
+      "tipo": "DESPARASITACION",
+      "medicamento": "Albendazol",
+      "motivo": "Parásitos intestinales",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-05-30T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-06-06T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-06-29T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "id_animal": {
+   "$numberInt": "11"
+  },
+  "id_clinica": {
+   "$numberInt": "11"
+  },
+  "id_veterinario": {
+   "$numberInt": "11"
+  },
+  "fecha": {
+   "$date": "2024-06-08T00:00:00Z"
+  },
+  "motivo": "Esterilización",
+  "peso_kg": {
+   "$numberDouble": "13.9"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.4"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "97"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "31"
+   },
+   "peso_kg": {
+    "$numberDouble": "13.9"
+   },
+   "condicion_corporal": {
+    "$numberInt": "4"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Apto para cirugía",
+    "fecha": {
+     "$date": "2024-06-08T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "BIOQUIMICA",
+    "resultado": "Función renal normal",
+    "fecha": {
+     "$date": "2024-06-08T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000011.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "11"
+    },
+    "descripcion": "Apto para esterilización",
+    "fecha": {
+     "$date": "2024-06-08T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "11"
+      },
+      "tipo": "ESTERILIZACION",
+      "motivo": "Apto para esterilización",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-06-08T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-06-15T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-07-08T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "id_animal": {
+   "$numberInt": "12"
+  },
+  "id_clinica": {
+   "$numberInt": "12"
+  },
+  "id_veterinario": {
+   "$numberInt": "12"
+  },
+  "fecha": {
+   "$date": "2024-06-17T00:00:00Z"
+  },
+  "motivo": "Herida en pata",
+  "peso_kg": {
+   "$numberDouble": "14.8"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.6"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "104"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "34"
+   },
+   "peso_kg": {
+    "$numberDouble": "14.8"
+   },
+   "condicion_corporal": {
+    "$numberInt": "5"
+   },
+   "mucosas": "PALIDAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RADIOGRAFIA",
+    "resultado": "Sin compromiso óseo",
+    "fecha": {
+     "$date": "2024-06-17T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000012-1.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000012.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000012.dcm",
+    "descripcion": "Radiografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "12"
+    },
+    "descripcion": "Laceración leve",
+    "fecha": {
+     "$date": "2024-06-17T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "12"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Amoxicilina",
+      "motivo": "Laceración leve",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-06-17T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-06-24T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-07-17T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "id_animal": {
+   "$numberInt": "13"
+  },
+  "id_clinica": {
+   "$numberInt": "13"
+  },
+  "id_veterinario": {
+   "$numberInt": "13"
+  },
+  "fecha": {
+   "$date": "2024-06-26T00:00:00Z"
+  },
+  "motivo": "Problema digestivo",
+  "peso_kg": {
+   "$numberDouble": "15.7"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "111"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "37"
+   },
+   "peso_kg": {
+    "$numberDouble": "15.7"
+   },
+   "condicion_corporal": {
+    "$numberInt": "6"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Negativo",
+    "fecha": {
+     "$date": "2024-06-26T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "ECOGRAFIA",
+    "resultado": "Leve engrosamiento intestinal",
+    "fecha": {
+     "$date": "2024-06-26T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000013-2.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000013.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000013.dcm",
+    "descripcion": "Ecografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "13"
+    },
+    "descripcion": "Gastroenteritis",
+    "fecha": {
+     "$date": "2024-06-26T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "13"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Metronidazol",
+      "motivo": "Gastroenteritis",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-06-26T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-07-03T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-07-26T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "id_animal": {
+   "$numberInt": "14"
+  },
+  "id_clinica": {
+   "$numberInt": "14"
+  },
+  "id_veterinario": {
+   "$numberInt": "14"
+  },
+  "fecha": {
+   "$date": "2024-07-05T00:00:00Z"
+  },
+  "motivo": "Revisión dental",
+  "peso_kg": {
+   "$numberDouble": "16.6"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "118"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "20"
+   },
+   "peso_kg": {
+    "$numberDouble": "16.6"
+   },
+   "condicion_corporal": {
+    "$numberInt": "7"
+   },
+   "mucosas": "CONGESTIVAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000014.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "14"
+    },
+    "descripcion": "Sarro dental",
+    "fecha": {
+     "$date": "2024-07-05T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "14"
+      },
+      "tipo": "OTRO",
+      "motivo": "Sarro dental",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-07-05T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-07-12T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-08-04T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "id_animal": {
+   "$numberInt": "15"
+  },
+  "id_clinica": {
+   "$numberInt": "15"
+  },
+  "id_veterinario": {
+   "$numberInt": "15"
+  },
+  "fecha": {
+   "$date": "2024-07-14T00:00:00Z"
+  },
+  "motivo": "Dermatitis",
+  "peso_kg": {
+   "$numberDouble": "17.5"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.2"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "125"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "23"
+   },
+   "peso_kg": {
+    "$numberDouble": "17.5"
+   },
+   "condicion_corporal": {
+    "$numberInt": "3"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RASPADO_CUTANEO",
+    "resultado": "Negativo a ácaros",
+    "fecha": {
+     "$date": "2024-07-14T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000015.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "15"
+    },
+    "descripcion": "Dermatitis alérgica",
+    "fecha": {
+     "$date": "2024-07-14T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "15"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Prednisolona",
+      "motivo": "Dermatitis alérgica",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-07-14T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-07-21T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-08-13T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "id_animal": {
+   "$numberInt": "16"
+  },
+  "id_clinica": {
+   "$numberInt": "16"
+  },
+  "id_veterinario": {
+   "$numberInt": "16"
+  },
+  "fecha": {
+   "$date": "2024-07-23T00:00:00Z"
+  },
+  "motivo": "Control general",
+  "peso_kg": {
+   "$numberDouble": "18.4"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.4"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "132"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "26"
+   },
+   "peso_kg": {
+    "$numberDouble": "18.4"
+   },
+   "condicion_corporal": {
+    "$numberInt": "4"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Valores dentro de rango",
+    "fecha": {
+     "$date": "2024-07-23T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000016.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "16"
+    },
+    "descripcion": "Animal sano",
+    "fecha": {
+     "$date": "2024-07-23T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "16"
+      },
+      "tipo": "OTRO",
+      "motivo": "Animal sano",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-07-23T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-07-30T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-08-22T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "id_animal": {
+   "$numberInt": "17"
+  },
+  "id_clinica": {
+   "$numberInt": "17"
+  },
+  "id_veterinario": {
+   "$numberInt": "17"
+  },
+  "fecha": {
+   "$date": "2024-08-01T00:00:00Z"
+  },
+  "motivo": "Vacunación anual",
+  "peso_kg": {
+   "$numberDouble": "19.3"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.6"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "139"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "29"
+   },
+   "peso_kg": {
+    "$numberDouble": "19.3"
+   },
+   "condicion_corporal": {
+    "$numberInt": "5"
+   },
+   "mucosas": "PALIDAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000017.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "17"
+    },
+    "descripcion": "Requiere refuerzo de vacuna",
+    "fecha": {
+     "$date": "2024-08-01T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "17"
+      },
+      "tipo": "VACUNA",
+      "medicamento": "Vacuna séxtuple",
+      "motivo": "Requiere refuerzo de vacuna",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-08-01T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-08-08T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-08-31T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "id_animal": {
+   "$numberInt": "18"
+  },
+  "id_clinica": {
+   "$numberInt": "18"
+  },
+  "id_veterinario": {
+   "$numberInt": "18"
+  },
+  "fecha": {
+   "$date": "2024-08-10T00:00:00Z"
+  },
+  "motivo": "Desparasitación",
+  "peso_kg": {
+   "$numberDouble": "20.2"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.0"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "86"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "32"
+   },
+   "peso_kg": {
+    "$numberDouble": "20.2"
+   },
+   "condicion_corporal": {
+    "$numberInt": "6"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Presencia de huevos de Toxocara",
+    "fecha": {
+     "$date": "2024-08-10T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000018.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "18"
+    },
+    "descripcion": "Parásitos intestinales",
+    "fecha": {
+     "$date": "2024-08-10T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "18"
+      },
+      "tipo": "DESPARASITACION",
+      "medicamento": "Albendazol",
+      "motivo": "Parásitos intestinales",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-08-10T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-08-17T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-09-09T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "id_animal": {
+   "$numberInt": "19"
+  },
+  "id_clinica": {
+   "$numberInt": "19"
+  },
+  "id_veterinario": {
+   "$numberInt": "19"
+  },
+  "fecha": {
+   "$date": "2024-08-19T00:00:00Z"
+  },
+  "motivo": "Esterilización",
+  "peso_kg": {
+   "$numberDouble": "21.1"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.2"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "93"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "35"
+   },
+   "peso_kg": {
+    "$numberDouble": "21.1"
+   },
+   "condicion_corporal": {
+    "$numberInt": "7"
+   },
+   "mucosas": "CONGESTIVAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Apto para cirugía",
+    "fecha": {
+     "$date": "2024-08-19T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "BIOQUIMICA",
+    "resultado": "Función renal normal",
+    "fecha": {
+     "$date": "2024-08-19T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000019.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "19"
+    },
+    "descripcion": "Apto para esterilización",
+    "fecha": {
+     "$date": "2024-08-19T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "19"
+      },
+      "tipo": "ESTERILIZACION",
+      "motivo": "Apto para esterilización",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-08-19T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-08-26T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-09-18T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "id_animal": {
+   "$numberInt": "20"
+  },
+  "id_clinica": {
+   "$numberInt": "20"
+  },
+  "id_veterinario": {
+   "$numberInt": "20"
+  },
+  "fecha": {
+   "$date": "2024-08-28T00:00:00Z"
+  },
+  "motivo": "Herida en pata",
+  "peso_kg": {
+   "$numberDouble": "22.0"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.4"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "100"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "18"
+   },
+   "peso_kg": {
+    "$numberDouble": "22.0"
+   },
+   "condicion_corporal": {
+    "$numberInt": "3"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RADIOGRAFIA",
+    "resultado": "Sin compromiso óseo",
+    "fecha": {
+     "$date": "2024-08-28T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000020-1.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000020.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000020.dcm",
+    "descripcion": "Radiografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "20"
+    },
+    "descripcion": "Laceración leve",
+    "fecha": {
+     "$date": "2024-08-28T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "20"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Amoxicilina",
+      "motivo": "Laceración leve",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-08-28T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-09-04T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-09-27T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "id_animal": {
+   "$numberInt": "1"
+  },
+  "id_clinica": {
+   "$numberInt": "1"
+  },
+  "id_veterinario": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2024-09-06T00:00:00Z"
+  },
+  "motivo": "Problema digestivo",
+  "peso_kg": {
+   "$numberDouble": "22.9"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "107"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "21"
+   },
+   "peso_kg": {
+    "$numberDouble": "22.9"
+   },
+   "condicion_corporal": {
+    "$numberInt": "4"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Negativo",
+    "fecha": {
+     "$date": "2024-09-06T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "ECOGRAFIA",
+    "resultado": "Leve engrosamiento intestinal",
+    "fecha": {
+     "$date": "2024-09-06T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000021-2.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000021.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000021.dcm",
+    "descripcion": "Ecografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "21"
+    },
+    "descripcion": "Gastroenteritis",
+    "fecha": {
+     "$date": "2024-09-06T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "21"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Metronidazol",
+      "motivo": "Gastroenteritis",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-09-06T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-09-13T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-10-06T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "id_animal": {
+   "$numberInt": "2"
+  },
+  "id_clinica": {
+   "$numberInt": "2"
+  },
+  "id_veterinario": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2024-09-15T00:00:00Z"
+  },
+  "motivo": "Revisión dental",
+  "peso_kg": {
+   "$numberDouble": "23.8"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "114"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "24"
+   },
+   "peso_kg": {
+    "$numberDouble": "23.8"
+   },
+   "condicion_corporal": {
+    "$numberInt": "5"
+   },
+   "mucosas": "PALIDAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000022.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "22"
+    },
+    "descripcion": "Sarro dental",
+    "fecha": {
+     "$date": "2024-09-15T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "22"
+      },
+      "tipo": "OTRO",
+      "motivo": "Sarro dental",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-09-15T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-09-22T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-10-15T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "id_animal": {
+   "$numberInt": "3"
+  },
+  "id_clinica": {
+   "$numberInt": "3"
+  },
+  "id_veterinario": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2024-09-24T00:00:00Z"
+  },
+  "motivo": "Dermatitis",
+  "peso_kg": {
+   "$numberDouble": "24.7"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.0"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "121"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "27"
+   },
+   "peso_kg": {
+    "$numberDouble": "24.7"
+   },
+   "condicion_corporal": {
+    "$numberInt": "6"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RASPADO_CUTANEO",
+    "resultado": "Negativo a ácaros",
+    "fecha": {
+     "$date": "2024-09-24T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000023.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "23"
+    },
+    "descripcion": "Dermatitis alérgica",
+    "fecha": {
+     "$date": "2024-09-24T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "23"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Prednisolona",
+      "motivo": "Dermatitis alérgica",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-09-24T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-10-01T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-10-24T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "id_animal": {
+   "$numberInt": "4"
+  },
+  "id_clinica": {
+   "$numberInt": "4"
+  },
+  "id_veterinario": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2024-10-03T00:00:00Z"
+  },
+  "motivo": "Control general",
+  "peso_kg": {
+   "$numberDouble": "25.6"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.2"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "128"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "30"
+   },
+   "peso_kg": {
+    "$numberDouble": "25.6"
+   },
+   "condicion_corporal": {
+    "$numberInt": "7"
+   },
+   "mucosas": "CONGESTIVAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Valores dentro de rango",
+    "fecha": {
+     "$date": "2024-10-03T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000024.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "24"
+    },
+    "descripcion": "Animal sano",
+    "fecha": {
+     "$date": "2024-10-03T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "24"
+      },
+      "tipo": "OTRO",
+      "motivo": "Animal sano",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-10-03T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-10-10T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-11-02T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "id_animal": {
+   "$numberInt": "5"
+  },
+  "id_clinica": {
+   "$numberInt": "5"
+  },
+  "id_veterinario": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2024-10-12T00:00:00Z"
+  },
+  "motivo": "Vacunación anual",
+  "peso_kg": {
+   "$numberDouble": "26.5"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.4"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "135"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "33"
+   },
+   "peso_kg": {
+    "$numberDouble": "26.5"
+   },
+   "condicion_corporal": {
+    "$numberInt": "3"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000025.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "25"
+    },
+    "descripcion": "Requiere refuerzo de vacuna",
+    "fecha": {
+     "$date": "2024-10-12T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "25"
+      },
+      "tipo": "VACUNA",
+      "medicamento": "Vacuna séxtuple",
+      "motivo": "Requiere refuerzo de vacuna",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-10-12T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-10-19T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-11-11T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "id_animal": {
+   "$numberInt": "6"
+  },
+  "id_clinica": {
+   "$numberInt": "6"
+  },
+  "id_veterinario": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2024-10-21T00:00:00Z"
+  },
+  "motivo": "Desparasitación",
+  "peso_kg": {
+   "$numberDouble": "27.4"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.6"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "82"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "36"
+   },
+   "peso_kg": {
+    "$numberDouble": "27.4"
+   },
+   "condicion_corporal": {
+    "$numberInt": "4"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Presencia de huevos de Toxocara",
+    "fecha": {
+     "$date": "2024-10-21T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000026.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "26"
+    },
+    "descripcion": "Parásitos intestinales",
+    "fecha": {
+     "$date": "2024-10-21T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "26"
+      },
+      "tipo": "DESPARASITACION",
+      "medicamento": "Albendazol",
+      "motivo": "Parásitos intestinales",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-10-21T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-10-28T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-11-20T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "id_animal": {
+   "$numberInt": "7"
+  },
+  "id_clinica": {
+   "$numberInt": "7"
+  },
+  "id_veterinario": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2024-10-30T00:00:00Z"
+  },
+  "motivo": "Esterilización",
+  "peso_kg": {
+   "$numberDouble": "28.3"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.0"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "89"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "19"
+   },
+   "peso_kg": {
+    "$numberDouble": "28.3"
+   },
+   "condicion_corporal": {
+    "$numberInt": "5"
+   },
+   "mucosas": "PALIDAS"
+  },
+  "examenes": [
+   {
+    "tipo": "HEMOGRAMA",
+    "resultado": "Apto para cirugía",
+    "fecha": {
+     "$date": "2024-10-30T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "BIOQUIMICA",
+    "resultado": "Función renal normal",
+    "fecha": {
+     "$date": "2024-10-30T00:00:00Z"
+    }
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000027.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "27"
+    },
+    "descripcion": "Apto para esterilización",
+    "fecha": {
+     "$date": "2024-10-30T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "27"
+      },
+      "tipo": "ESTERILIZACION",
+      "motivo": "Apto para esterilización",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-10-30T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-11-06T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-11-29T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "id_animal": {
+   "$numberInt": "8"
+  },
+  "id_clinica": {
+   "$numberInt": "8"
+  },
+  "id_veterinario": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2024-11-08T00:00:00Z"
+  },
+  "motivo": "Herida en pata",
+  "peso_kg": {
+   "$numberDouble": "29.2"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "39.8"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "96"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "22"
+   },
+   "peso_kg": {
+    "$numberDouble": "29.2"
+   },
+   "condicion_corporal": {
+    "$numberInt": "6"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "examenes": [
+   {
+    "tipo": "RADIOGRAFIA",
+    "resultado": "Sin compromiso óseo",
+    "fecha": {
+     "$date": "2024-11-08T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000028-1.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000028.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000028.dcm",
+    "descripcion": "Radiografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "28"
+    },
+    "descripcion": "Laceración leve",
+    "fecha": {
+     "$date": "2024-11-08T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "28"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Amoxicilina",
+      "motivo": "Laceración leve",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-11-08T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-11-15T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-12-08T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "id_animal": {
+   "$numberInt": "9"
+  },
+  "id_clinica": {
+   "$numberInt": "9"
+  },
+  "id_veterinario": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2024-11-17T00:00:00Z"
+  },
+  "motivo": "Problema digestivo",
+  "peso_kg": {
+   "$numberDouble": "30.1"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.4"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "103"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "25"
+   },
+   "peso_kg": {
+    "$numberDouble": "30.1"
+   },
+   "condicion_corporal": {
+    "$numberInt": "7"
+   },
+   "mucosas": "CONGESTIVAS"
+  },
+  "examenes": [
+   {
+    "tipo": "COPROPARASITOLOGICO",
+    "resultado": "Negativo",
+    "fecha": {
+     "$date": "2024-11-17T00:00:00Z"
+    }
+   },
+   {
+    "tipo": "ECOGRAFIA",
+    "resultado": "Leve engrosamiento intestinal",
+    "fecha": {
+     "$date": "2024-11-17T00:00:00Z"
+    },
+    "archivo_url": "https://storage.huellitas.pe/examenes/77b000000000000000000029-2.pdf"
+   }
+  ],
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000029.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   },
+   {
+    "tipo": "IMAGEN_DIAGNOSTICA",
+    "url": "https://storage.huellitas.pe/imagenes/77b000000000000000000029.dcm",
+    "descripcion": "Ecografia"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "29"
+    },
+    "descripcion": "Gastroenteritis",
+    "fecha": {
+     "$date": "2024-11-17T00:00:00Z"
+    },
+    "observaciones": "Seguimiento según indicaciones",
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "29"
+      },
+      "tipo": "MEDICACION",
+      "medicamento": "Metronidazol",
+      "motivo": "Gastroenteritis",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-11-17T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-11-24T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-12-17T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Paciente estable al alta"
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "id_animal": {
+   "$numberInt": "10"
+  },
+  "id_clinica": {
+   "$numberInt": "10"
+  },
+  "id_veterinario": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2024-11-26T00:00:00Z"
+  },
+  "motivo": "Revisión dental",
+  "peso_kg": {
+   "$numberDouble": "31.0"
+  },
+  "triaje": {
+   "temperatura_c": {
+    "$numberDouble": "38.6"
+   },
+   "frecuencia_cardiaca": {
+    "$numberInt": "110"
+   },
+   "frecuencia_respiratoria": {
+    "$numberInt": "28"
+   },
+   "peso_kg": {
+    "$numberDouble": "31.0"
+   },
+   "condicion_corporal": {
+    "$numberInt": "3"
+   },
+   "mucosas": "ROSADAS"
+  },
+  "adjuntos": [
+   {
+    "tipo": "FOTO",
+    "url": "https://storage.huellitas.pe/fotos/77b000000000000000000030.jpg",
+    "descripcion": "Foto de ingreso a consulta"
+   }
+  ],
+  "diagnosticos": [
+   {
+    "id_diagnostico": {
+     "$numberInt": "30"
+    },
+    "descripcion": "Sarro dental",
+    "fecha": {
+     "$date": "2024-11-26T00:00:00Z"
+    },
+    "tratamientos": [
+     {
+      "id_tratamiento": {
+       "$numberInt": "30"
+      },
+      "tipo": "OTRO",
+      "motivo": "Sarro dental",
+      "indicaciones": "Seguir indicaciones del veterinario",
+      "fecha_inicio": {
+       "$date": "2024-11-26T00:00:00Z"
+      },
+      "fecha_fin": {
+       "$date": "2024-12-03T00:00:00Z"
+      },
+      "fecha_proximo_control": {
+       "$date": "2024-12-26T00:00:00Z"
+      }
+     }
+    ]
+   }
+  ],
+  "observaciones": "Requiere control en 30 días"
+ }
+]

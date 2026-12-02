@@ -1,0 +1,39 @@
+// TrazHuella - 2 find() y 2 aggregate() de Erick Jhampiere Ticlla Quispe
+// Pegar directamente en la consola >_MONGOSH de MongoDB Compass
+use trazhuella
+
+// FIND-06.1. Alertas con al menos un intento de envío fallido o rebotado
+db.alertas.find(
+  { "intentos.estado": { $in: ["FALLIDO", "REBOTADO"] } },
+  { tipo: 1, canal: 1, estado: 1, "destinatario.tipo": 1, "intentos.numero": 1, "intentos.estado": 1 }
+).sort({ _id: 1 });
+
+// FIND-06.2. Pacientes con fiebre (más de 39.5 °C) o mucosas anormales en el triaje
+db.atenciones.find(
+  { $or: [ { "triaje.temperatura_c": { $gt: 39.5 } }, { "triaje.mucosas": { $ne: "ROSADAS" } } ] },
+  { id_animal: 1, fecha: 1, "triaje.temperatura_c": 1, "triaje.mucosas": 1 }
+);
+
+// AGGREGATE-06.1. Efectividad de cada canal de alertas: intentos entregados frente a intentos realizados
+db.alertas.aggregate([
+  { $unwind: "$intentos" },
+  { $group: { _id: "$canal", intentos: { $sum: 1 },
+              entregados: { $sum: { $cond: [{ $eq: ["$intentos.estado", "ENTREGADO"] }, 1, 0] } } } },
+  { $project: { _id: 0, canal: "$_id", intentos: 1, entregados: 1,
+                efectividad_pct: { $round: [{ $multiply: [{ $divide: ["$entregados", "$intentos"] }, 100] }, 1] } } },
+  { $sort: { efectividad_pct: -1 } }
+]);
+
+// AGGREGATE-06.2. Tratamientos con próximo control, el animal tratado y el estado de su alerta ($lookup a animales y alertas)
+db.atenciones.aggregate([
+  { $unwind: "$diagnosticos" },
+  { $unwind: "$diagnosticos.tratamientos" },
+  { $match: { "diagnosticos.tratamientos.fecha_proximo_control": { $exists: true } } },
+  { $lookup: { from: "animales", localField: "id_animal", foreignField: "_id", as: "animal" } },
+  { $lookup: { from: "alertas", localField: "diagnosticos.tratamientos.id_tratamiento", foreignField: "origen.id_tratamiento", as: "alerta" } },
+  { $project: { _id: 0, animal: { $first: "$animal.nombre" }, tratamiento: "$diagnosticos.tratamientos.tipo",
+                proximo_control: "$diagnosticos.tratamientos.fecha_proximo_control",
+                estado_alerta: { $ifNull: [{ $first: "$alerta.estado" }, "SIN ALERTA"] } } },
+  { $sort: { proximo_control: 1 } },
+  { $limit: 6 }
+]);

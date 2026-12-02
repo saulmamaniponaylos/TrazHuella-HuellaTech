@@ -1,0 +1,34 @@
+// TrazHuella - 2 find() y 2 aggregate() de Loy Berry Abendaño Huarancca
+// Pegar directamente en la consola >_MONGOSH de MongoDB Compass
+use trazhuella
+
+// FIND-01.1. Animales en adopción que pueden vivir en departamento, del perfil más visitado al menos visitado
+db.animales.find(
+  { estado: "EN_ADOPCION", "perfil_publico.publicado": true, "perfil_publico.compatibilidad.departamento": true },
+  { nombre: 1, "especie.nombre": 1, "raza.nombre": 1, "perfil_publico.etiquetas": 1, "perfil_publico.visitas": 1 }
+).sort({ "perfil_publico.visitas": -1 });
+
+// FIND-01.2. Animales con necesidades especiales que el adoptante debe conocer
+db.animales.find(
+  { "perfil_publico.necesidades_especiales.0": { $exists: true } },
+  { nombre: 1, "especie.nombre": 1, estado: 1, "perfil_publico.necesidades_especiales": 1 }
+);
+
+// AGGREGATE-01.1. Cantidad de animales por albergue y estado, con el nombre del albergue ($lookup a albergues)
+db.animales.aggregate([
+  { $group: { _id: { albergue: "$id_albergue", estado: "$estado" }, animales: { $sum: 1 } } },
+  { $lookup: { from: "albergues", localField: "_id.albergue", foreignField: "_id", as: "albergue" } },
+  { $unwind: "$albergue" },
+  { $project: { _id: 0, albergue: "$albergue.nombre", estado: "$_id.estado", animales: 1 } },
+  { $sort: { estado: 1, albergue: 1 } },
+  { $limit: 8 }
+]);
+
+// AGGREGATE-01.2. Etiquetas más usadas en los perfiles públicos, separadas por especie
+db.animales.aggregate([
+  { $unwind: "$perfil_publico.etiquetas" },
+  { $group: { _id: { especie: "$especie.nombre", etiqueta: "$perfil_publico.etiquetas" }, perfiles: { $sum: 1 } } },
+  { $project: { _id: 0, especie: "$_id.especie", etiqueta: "$_id.etiqueta", perfiles: 1 } },
+  { $sort: { especie: 1, perfiles: -1, etiqueta: 1 } },
+  { $limit: 8 }
+]);
