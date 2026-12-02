@@ -1,0 +1,6062 @@
+{
+  "modelName": "trazhuella",
+  "collections": [
+    {
+      "collectionName": "adoptantes",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de adoptante",
+          "primaryKey": true,
+          "GUID": "8399e986-900c-4a57-867f-3140d5186ccc",
+          "required": true,
+          "sample": 20,
+          "childRelationships": [
+            "6d7adf04-91b1-43ea-9f35-1c72c134a19f",
+            "2f4913f3-4006-41e9-a1f7-536bbac79abe"
+          ]
+        },
+        {
+          "code": "",
+          "name": "documento_identidad",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[0-9]{8}$",
+          "primaryKey": false,
+          "GUID": "20364b48-06ff-4eff-9e9a-2c140c89e78e",
+          "required": true,
+          "sample": "45047140"
+        },
+        {
+          "code": "",
+          "name": "nombres",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "1b8933c5-e11d-4842-987a-21001d0836b6",
+          "required": true,
+          "sample": "Carmen"
+        },
+        {
+          "code": "",
+          "name": "apellidos",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "7fd8a3bc-d1eb-4b2b-bfd2-7e907588043b",
+          "required": true,
+          "sample": "Vargas Ríos"
+        },
+        {
+          "code": "",
+          "name": "correo",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[^@]+@[^@]+$",
+          "primaryKey": false,
+          "GUID": "35ec3f72-d1dd-4a32-858f-007fdbf0c2b0",
+          "required": true,
+          "sample": "adoptante20@gmail.com"
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^9[0-9]{8}$",
+          "primaryKey": false,
+          "GUID": "b43eb95d-a082-42f3-ac18-97732b43d2fa",
+          "required": true,
+          "sample": "972000020"
+        },
+        {
+          "code": "",
+          "name": "distrito",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "8cfda7ba-5f27-4565-b1e8-d549282d0ced",
+          "required": true,
+          "sample": "La Molina"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "5d55dc0b-a1d6-4f94-8d5b-80541a3c852f",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "8399e986-900c-4a57-867f-3140d5186ccc",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "e59e666c-f5f6-4bf4-b680-b136e5adbba9"
+        },
+        {
+          "key": [
+            {
+              "keyId": "20364b48-06ff-4eff-9e9a-2c140c89e78e",
+              "type": "ascending"
+            }
+          ],
+          "name": "ux_adoptante_documento",
+          "unique": true,
+          "GUID": "55911196-1108-4213-909b-cff2e9b3e962"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "5580d8ac-0235-4537-91a2-447d06746bcb",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "albergues",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de albergue",
+          "primaryKey": true,
+          "GUID": "5f330679-45e5-4aaa-be51-4ed77a8cbf7e",
+          "required": true,
+          "sample": 20,
+          "childRelationships": [
+            "45af22a1-2a31-43e1-b98d-c874a466fdb8",
+            "eba71c0c-5c91-4d85-9ecf-c5fc63f86f75",
+            "1adf5633-b163-4f07-a0b6-6df0a1f3b241",
+            "933d88c9-252b-4c92-9528-6e1600423e1d"
+          ]
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 120,
+          "primaryKey": false,
+          "GUID": "e1663100-3069-4107-8b60-0803b361bafc",
+          "required": true,
+          "sample": "Albergue Huellitas Callao"
+        },
+        {
+          "code": "",
+          "name": "direccion",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "524f0252-e4ea-4c89-8fed-267e5b6e7066",
+          "required": true,
+          "sample": "Av. Principal 240"
+        },
+        {
+          "code": "",
+          "name": "distrito",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "21f7eea9-d1c2-4496-912e-7ce6033e6a89",
+          "required": true,
+          "sample": "Callao"
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[0-9]{7,9}$",
+          "primaryKey": false,
+          "GUID": "5dc0a7df-500f-4a90-a260-e4ef2479450d",
+          "required": true,
+          "sample": "014000020"
+        },
+        {
+          "code": "",
+          "name": "correo",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[^@]+@[^@]+$",
+          "primaryKey": false,
+          "GUID": "7827398c-e566-4c03-8db5-5fe5a3fbbe61",
+          "required": true,
+          "sample": "contacto20@huellitas.pe"
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "ACTIVO",
+            "INACTIVO",
+            "CLAUSURADO"
+          ],
+          "primaryKey": false,
+          "GUID": "b52fb0b7-6a48-432e-9bbb-41fc9c5ec1a2",
+          "required": true,
+          "sample": "CLAUSURADO"
+        },
+        {
+          "code": "",
+          "name": "administradores",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "id_administrador",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "primaryKey": false,
+                  "GUID": "01a40625-058a-4c32-8ff0-9bc0dc55cd07",
+                  "required": true,
+                  "sample": 1,
+                  "childRelationships": [
+                    "72d7fa43-f967-4cb6-9026-30f7ba7ba683",
+                    "d8835535-bf73-479f-b839-d841854a6f5c",
+                    "2e66657b-0fd2-4f83-8543-99ba14713627",
+                    "acfafbe7-8415-467a-a048-82c451e1e297",
+                    "393b3bfd-dea6-4c05-a119-28accb565547"
+                  ]
+                },
+                {
+                  "code": "",
+                  "name": "documento_identidad",
+                  "isActivated": true,
+                  "type": "string",
+                  "pattern": "^[0-9]{8}$",
+                  "primaryKey": false,
+                  "GUID": "71c3741a-ab03-4ac8-b0a6-d24f5abb68d9",
+                  "required": true,
+                  "sample": "70001111"
+                },
+                {
+                  "code": "",
+                  "name": "nombres",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "902220ce-c21d-4895-b50d-559d66a0684d",
+                  "required": true,
+                  "sample": "Luis"
+                },
+                {
+                  "code": "",
+                  "name": "apellidos",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "47467da0-f0e7-4591-816b-df3610a01f4f",
+                  "required": true,
+                  "sample": "Quispe Huamán"
+                },
+                {
+                  "code": "",
+                  "name": "correo",
+                  "isActivated": true,
+                  "type": "string",
+                  "pattern": "^[^@]+@[^@]+$",
+                  "primaryKey": false,
+                  "GUID": "47263220-d984-4103-b8ee-717c6e1dd849",
+                  "required": true,
+                  "sample": "admin01@huellitas.pe"
+                },
+                {
+                  "code": "",
+                  "name": "telefono",
+                  "isActivated": true,
+                  "type": "string",
+                  "pattern": "^9[0-9]{8}$",
+                  "primaryKey": false,
+                  "GUID": "8f7d1808-55a7-4668-b9ca-4ff4002d330a",
+                  "required": true,
+                  "sample": "981000001"
+                },
+                {
+                  "code": "",
+                  "name": "fecha_registro",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "e4d173d1-6a3c-49f7-9720-c57d0ca4c3e2",
+                  "required": true
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "2f6526cb-29dc-47f1-8904-fb51734666aa",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "minItems": 1,
+          "primaryKey": false,
+          "GUID": "291295bf-8687-4f3a-aec4-e1358d50b694",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "convenios_clinica",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "id_clinica",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "description": "Referencia a clinicas",
+                  "primaryKey": false,
+                  "GUID": "636fb762-f7c6-40e3-bc4c-3e9200d94d51",
+                  "required": true,
+                  "sample": 1,
+                  "relationshipType": "Foreign Key",
+                  "foreignCollection": "f9999894-c165-481e-9101-c23d97c2d428",
+                  "foreignField": [
+                    "f9999894-c165-481e-9101-c23d97c2d428",
+                    "4a0da447-fe67-4a13-ac06-83c75a2ff069"
+                  ],
+                  "parentRelationship": "bb8974ae-cd93-4540-bf47-3a855bdf2c9c"
+                },
+                {
+                  "code": "",
+                  "name": "fecha_convenio",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "5ae915f1-cbb4-4757-9e53-a03d313bf27d",
+                  "required": true
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "d034540a-3328-411c-a9af-4cc70a026b2c",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "GUID": "fbb221ed-10c9-4da5-8ef2-a3f56370aaa2",
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "90faff1c-6647-49a0-b6c3-cb669581fd20",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "5f330679-45e5-4aaa-be51-4ed77a8cbf7e",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "9287534c-08c5-4b36-9211-e75221ba7dae"
+        },
+        {
+          "key": [
+            {
+              "keyId": "01a40625-058a-4c32-8ff0-9bc0dc55cd07",
+              "type": "ascending"
+            }
+          ],
+          "name": "ux_albergue_administrador",
+          "unique": true,
+          "GUID": "9cd0921b-d23f-401b-adef-556ecd02ec9f"
+        },
+        {
+          "key": [
+            {
+              "keyId": "21f7eea9-d1c2-4496-912e-7ce6033e6a89",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_albergue_distrito",
+          "GUID": "8c5910f3-b2c4-4c27-95a5-9598eca491bc"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "alertas",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de alerta",
+          "primaryKey": true,
+          "GUID": "005e9b77-06f6-43cc-a45e-22792a0fd8b4",
+          "required": true,
+          "sample": 30
+        },
+        {
+          "code": "",
+          "name": "tipo",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "VACUNACION",
+            "CONTROL_MEDICO",
+            "SEGUIMIENTO_POST_ADOPCION",
+            "OTRO"
+          ],
+          "primaryKey": false,
+          "GUID": "4aeeea32-5998-4f7f-b152-6a33056aa8e7",
+          "required": true,
+          "sample": "SEGUIMIENTO_POST_ADOPCION"
+        },
+        {
+          "code": "",
+          "name": "canal",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "EMAIL",
+            "WHATSAPP",
+            "SMS",
+            "SISTEMA"
+          ],
+          "primaryKey": false,
+          "GUID": "574ce58f-cfd1-433c-bf7a-3f2b3801c593",
+          "required": true,
+          "sample": "EMAIL"
+        },
+        {
+          "code": "",
+          "name": "mensaje",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 300,
+          "primaryKey": false,
+          "GUID": "3f907052-d190-4000-ab1a-d08a7762efc3",
+          "required": true,
+          "sample": "Recuerde completar el seguimiento de su mascota adoptada"
+        },
+        {
+          "code": "",
+          "name": "fecha_programada",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "afdefa36-09df-4aab-95e4-cbadbe3abc13",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "fecha_envio",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "e5666b54-c194-4b8c-b3ac-dcb439cbb9a9",
+          "required": false
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "PENDIENTE",
+            "ENVIADA",
+            "ATENDIDA",
+            "CANCELADA"
+          ],
+          "primaryKey": false,
+          "GUID": "d9993488-e34e-4e51-b4be-fd6afee078c9",
+          "required": true,
+          "sample": "PENDIENTE"
+        },
+        {
+          "code": "",
+          "name": "origen",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "tipo",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "TRATAMIENTO",
+                "SEGUIMIENTO"
+              ],
+              "primaryKey": false,
+              "GUID": "781cd059-e290-47d0-9480-4deb13c4b65d",
+              "required": true,
+              "sample": "SEGUIMIENTO"
+            },
+            {
+              "code": "",
+              "name": "id_tratamiento",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "description": "Referencia a atenciones.diagnosticos.tratamientos",
+              "primaryKey": false,
+              "GUID": "fb1ecfb4-6433-4e6e-a66e-60e2ea593d44",
+              "required": false,
+              "sample": 15,
+              "relationshipType": "Foreign Key",
+              "foreignCollection": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+              "foreignField": [
+                "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+                "8fb4ae37-7f8a-4d34-b7c4-4301886b6708",
+                "fcbbdecb-efa2-4235-85ae-f9f3f22df45b",
+                "bf24015d-97cc-42ef-91ea-0265f8ace8a9",
+                "73d182ef-9c1f-4903-8c72-fb8f69f1df01",
+                "831e2ed3-b774-4960-b0c0-8b0eeb7949b8"
+              ],
+              "parentRelationship": "0a0d3a6e-94f0-4719-90f5-7f26c0b91e0d"
+            },
+            {
+              "code": "",
+              "name": "id_seguimiento",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "description": "Referencia a solicitudes_adopcion.adopcion.seguimientos",
+              "primaryKey": false,
+              "GUID": "524eddf2-6181-4079-84b6-2745a3578f51",
+              "required": false,
+              "sample": 30,
+              "relationshipType": "Foreign Key",
+              "foreignCollection": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+              "foreignField": [
+                "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+                "95dc8643-1743-4469-96aa-76bc3331268c",
+                "96e30537-8d44-4ee4-9807-e1ba056b7a2f",
+                "db2b93b0-fccb-4d71-bad1-b6a6f8dfbece",
+                "b731e345-112a-4c01-a04e-1cc4383d9887"
+              ],
+              "parentRelationship": "3ec434bd-42c5-44b5-b202-daf30c816013"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "c2233d82-6de6-45e5-a8c7-34c693ad8383",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "destinatario",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "tipo",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "ADMINISTRADOR",
+                "ADOPTANTE"
+              ],
+              "primaryKey": false,
+              "GUID": "8ca7b3d3-ae1b-4cc6-b831-14afa5798414",
+              "required": true,
+              "sample": "ADOPTANTE"
+            },
+            {
+              "code": "",
+              "name": "id_administrador",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "primaryKey": false,
+              "GUID": "2b3f2eab-db99-4f05-8d99-80edd0927565",
+              "required": false,
+              "sample": 15,
+              "relationshipType": "Foreign Key",
+              "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+              "foreignField": [
+                "d30110e9-65af-4dde-a977-656973db2c9e",
+                "291295bf-8687-4f3a-aec4-e1358d50b694",
+                "2f6526cb-29dc-47f1-8904-fb51734666aa",
+                "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+              ],
+              "parentRelationship": "2e66657b-0fd2-4f83-8543-99ba14713627"
+            },
+            {
+              "code": "",
+              "name": "id_adoptante",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "description": "Referencia a adoptantes",
+              "primaryKey": false,
+              "GUID": "94d3e354-f532-4395-bb9f-ecef2f0f30e2",
+              "required": false,
+              "sample": 20,
+              "relationshipType": "Foreign Key",
+              "foreignCollection": "5580d8ac-0235-4537-91a2-447d06746bcb",
+              "foreignField": [
+                "5580d8ac-0235-4537-91a2-447d06746bcb",
+                "8399e986-900c-4a57-867f-3140d5186ccc"
+              ],
+              "parentRelationship": "2f4913f3-4006-41e9-a1f7-536bbac79abe"
+            },
+            {
+              "code": "",
+              "name": "correo",
+              "isActivated": true,
+              "type": "string",
+              "pattern": "^[^@]+@[^@]+$",
+              "primaryKey": false,
+              "GUID": "e6436329-21a1-4caf-be0b-01f0545d6396",
+              "required": false,
+              "sample": "adoptante17@gmail.com"
+            },
+            {
+              "code": "",
+              "name": "telefono",
+              "isActivated": true,
+              "type": "string",
+              "pattern": "^9[0-9]{8}$",
+              "primaryKey": false,
+              "GUID": "fda161e1-c386-4f0f-9490-57340de70f1e",
+              "required": false,
+              "sample": "972000016"
+            },
+            {
+              "code": "",
+              "name": "asunto",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "4c2fa0a8-55b3-4fe8-943e-6f200afcb138",
+              "required": false,
+              "sample": "Seguimiento de su mascota adoptada"
+            },
+            {
+              "code": "",
+              "name": "plantilla",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "c9c3f642-25df-4671-876d-b65530e3079a",
+              "required": false,
+              "sample": "seguimiento_post_adopcion_v1"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "9eb00083-8cb8-42f8-9543-d1011666bffe",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "intentos",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "numero",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "primaryKey": false,
+                  "GUID": "7281e118-cd83-4e31-b54a-fb21f3ea0cbd",
+                  "required": true,
+                  "sample": 1
+                },
+                {
+                  "code": "",
+                  "name": "fecha",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "e99c9ec1-29ba-4c65-9c05-90536c148a03",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "estado",
+                  "isActivated": true,
+                  "type": "string",
+                  "enum": [
+                    "ENTREGADO",
+                    "FALLIDO",
+                    "REBOTADO"
+                  ],
+                  "primaryKey": false,
+                  "GUID": "e430ead9-6ca2-4dc7-afa2-0d8ad57f95eb",
+                  "required": true,
+                  "sample": "ENTREGADO"
+                },
+                {
+                  "code": "",
+                  "name": "proveedor",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "364f325f-2602-43fe-9bb3-df7cc718e8e4",
+                  "required": true,
+                  "sample": "TrazHuella"
+                },
+                {
+                  "code": "",
+                  "name": "codigo_respuesta",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "primaryKey": false,
+                  "GUID": "25623265-4360-4a67-ab85-03eed072a800",
+                  "required": true,
+                  "sample": 0
+                },
+                {
+                  "code": "",
+                  "name": "detalle",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "8729d0d5-3e35-479d-87a4-3d3d706a9bcb",
+                  "required": true,
+                  "sample": "Entregado al destinatario"
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "88490a1f-9c03-48a9-8f24-912db235d137",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "maxItems": 5,
+          "primaryKey": false,
+          "GUID": "95d295b8-0c8e-4b17-9518-fb1ae11ee256",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "lectura",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "leido",
+              "isActivated": true,
+              "type": "boolean",
+              "primaryKey": false,
+              "GUID": "22797ed4-fe3f-4892-9fee-ce9962e430db",
+              "required": true,
+              "sample": false
+            },
+            {
+              "code": "",
+              "name": "fecha_lectura",
+              "isActivated": true,
+              "type": "date",
+              "primaryKey": false,
+              "GUID": "422e0084-ab1c-4155-9c4f-1d78520b3821",
+              "required": false
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "78d6521a-c2f7-4c62-b8e3-a1d1e17ccf46",
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "e16ca572-4256-400b-8cc4-220a4fdf5442",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "005e9b77-06f6-43cc-a45e-22792a0fd8b4",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "44dec18e-acf5-4ba0-be46-f528bcc1a0e2"
+        },
+        {
+          "key": [
+            {
+              "keyId": "d9993488-e34e-4e51-b4be-fd6afee078c9",
+              "type": "ascending"
+            },
+            {
+              "keyId": "afdefa36-09df-4aab-95e4-cbadbe3abc13",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_alerta_estado_fecha",
+          "GUID": "e2a1c486-8e4d-427d-a108-2cf09ea61469"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "animales",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de animal",
+          "primaryKey": true,
+          "GUID": "a3572947-d51b-43d5-b609-8329f0a660a4",
+          "required": true,
+          "sample": 20,
+          "childRelationships": [
+            "848383cc-df05-42d5-b7b0-211a7030e9d2",
+            "834d80d0-3eac-4fa1-83a5-0e193cecb379"
+          ]
+        },
+        {
+          "code": "",
+          "name": "id_albergue",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues",
+          "primaryKey": false,
+          "GUID": "6485f3d0-2e17-4f16-b23a-105d7b1cfde0",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+          ],
+          "parentRelationship": "45af22a1-2a31-43e1-b98d-c874a466fdb8"
+        },
+        {
+          "code": "",
+          "name": "id_administrador_registro",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues.administradores",
+          "primaryKey": false,
+          "GUID": "6c9af958-65c3-4f6e-89e5-5721782f7fc3",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "291295bf-8687-4f3a-aec4-e1358d50b694",
+            "2f6526cb-29dc-47f1-8904-fb51734666aa",
+            "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+          ],
+          "parentRelationship": "72d7fa43-f967-4cb6-9026-30f7ba7ba683"
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 60,
+          "primaryKey": false,
+          "GUID": "d1df3ed8-c3ad-4458-84bf-6a775b5bd274",
+          "required": true,
+          "sample": "Chispa"
+        },
+        {
+          "code": "",
+          "name": "especie",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "id_especie",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "primaryKey": false,
+              "GUID": "296deeee-a416-4734-a376-6f7d2ae7c6ae",
+              "required": true,
+              "sample": 2
+            },
+            {
+              "code": "",
+              "name": "nombre",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "2f09b079-b36a-4ddc-9ee6-f6835e98df28",
+              "required": true,
+              "sample": "Perro"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "6a178708-ff19-4b8a-8bc7-3553ad66a7e1",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "raza",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "id_raza",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "primaryKey": false,
+              "GUID": "7bda84bd-b21a-40c9-ae2e-81cf02c3ce71",
+              "required": true,
+              "sample": 15
+            },
+            {
+              "code": "",
+              "name": "nombre",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "1307d464-b86d-407f-8419-7e802d995426",
+              "required": true,
+              "sample": "Schnauzer"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "a228db17-a5f5-4091-864e-d1d69398057a",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "fecha_nacimiento",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "2edb2fbb-5767-4ea7-8d6e-db16d3cbd0d8",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "sexo",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "M",
+            "H"
+          ],
+          "primaryKey": false,
+          "GUID": "f0bf45ac-4849-4aad-bf99-b5686d506cb5",
+          "required": true,
+          "sample": "H"
+        },
+        {
+          "code": "",
+          "name": "tamanio",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "PEQUENO",
+            "MEDIANO",
+            "GRANDE"
+          ],
+          "primaryKey": false,
+          "GUID": "93530d6f-4f6a-4baa-82c8-dfe58c39ded4",
+          "required": true,
+          "sample": "GRANDE"
+        },
+        {
+          "code": "",
+          "name": "color",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "3588417d-5f7c-477b-9513-1fc64ff011af",
+          "required": true,
+          "sample": "Marrón"
+        },
+        {
+          "code": "",
+          "name": "temperamento",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "ed84ebb6-05bc-443f-abe6-d117f38402e8",
+          "required": true,
+          "sample": "Tranquilo, algo tímido"
+        },
+        {
+          "code": "",
+          "name": "peso_kg",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "double",
+          "minimum": 0,
+          "primaryKey": false,
+          "GUID": "a814867f-212d-4a38-97b6-8c6058598a95",
+          "required": true,
+          "sample": 4.75
+        },
+        {
+          "code": "",
+          "name": "fecha_ingreso",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "f6c8c3b2-29d7-4989-add5-4772ed80f876",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "lugar_rescate",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "10035eb2-60bc-4874-a792-e65eee268544",
+          "required": true,
+          "sample": "Calle Callao"
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "EN_ALBERGUE",
+            "EN_ADOPCION",
+            "ADOPTADO",
+            "FALLECIDO"
+          ],
+          "primaryKey": false,
+          "GUID": "a6c3851c-c066-4a25-9e19-b18f7378c98f",
+          "required": true,
+          "sample": "ADOPTADO"
+        },
+        {
+          "code": "",
+          "name": "perfil_publico",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "publicado",
+              "isActivated": true,
+              "type": "boolean",
+              "primaryKey": false,
+              "GUID": "d8f1d87a-6b45-40d7-abc6-2cfcc018bb0b",
+              "required": true,
+              "sample": false
+            },
+            {
+              "code": "",
+              "name": "historia",
+              "isActivated": true,
+              "type": "string",
+              "maxLength": 2000,
+              "primaryKey": false,
+              "GUID": "74ff0a3c-e1e5-4aa6-bcc5-2cd00082073f",
+              "required": true,
+              "sample": "Lo encontraron atado frente a un mercado; se recuperó y aprendió a pasear con correa."
+            },
+            {
+              "code": "",
+              "name": "fotos",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "document",
+                  "properties": [
+                    {
+                      "code": "",
+                      "name": "url",
+                      "isActivated": true,
+                      "type": "string",
+                      "pattern": "^https://",
+                      "primaryKey": false,
+                      "GUID": "5c433e58-d81b-48d4-b127-e58759b69b04",
+                      "required": true,
+                      "sample": "https://storage.huellitas.pe/perfiles/01_3.jpg"
+                    },
+                    {
+                      "code": "",
+                      "name": "principal",
+                      "isActivated": true,
+                      "type": "boolean",
+                      "primaryKey": false,
+                      "GUID": "0bd9b835-6880-43ab-b61f-8b14cf0296ab",
+                      "required": true,
+                      "sample": false
+                    },
+                    {
+                      "code": "",
+                      "name": "fecha",
+                      "isActivated": true,
+                      "type": "date",
+                      "primaryKey": false,
+                      "GUID": "a76a08d8-aa51-43b2-b955-519c1a0a1688",
+                      "required": true
+                    }
+                  ],
+                  "additionalProperties": true,
+                  "GUID": "10aac896-8a22-48d9-8163-c3fc8d77fa7d",
+                  "arrayItem": true
+                }
+              ],
+              "additionalItems": true,
+              "maxItems": 15,
+              "primaryKey": false,
+              "GUID": "cb741cca-ffe3-4fa7-9d80-4c7a131ba4f5",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "etiquetas",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "b3ce8735-57f0-4d22-9fbc-f74336a83c0d",
+                  "arrayItem": true,
+                  "sample": "guardián"
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "f350486c-08ea-4f18-85cc-472f3a2430de",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "compatibilidad",
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "ninos",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "primaryKey": false,
+                  "GUID": "8fc30be8-f9b4-4942-9ed6-4ca8311ea9d5",
+                  "required": true,
+                  "sample": true
+                },
+                {
+                  "code": "",
+                  "name": "perros",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "primaryKey": false,
+                  "GUID": "a6d2c425-9d78-47c1-9783-d2e10354ffc0",
+                  "required": true,
+                  "sample": true
+                },
+                {
+                  "code": "",
+                  "name": "gatos",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "primaryKey": false,
+                  "GUID": "d57ff917-a07f-4b36-acc2-3baf83a1f108",
+                  "required": true,
+                  "sample": false
+                },
+                {
+                  "code": "",
+                  "name": "departamento",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "primaryKey": false,
+                  "GUID": "2776b2b5-7033-4203-9fe0-17cfad6ac336",
+                  "required": true,
+                  "sample": true
+                }
+              ],
+              "additionalProperties": true,
+              "primaryKey": false,
+              "GUID": "06816f20-bb9e-4111-ab1c-ade0802ffc9e",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "visitas",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 0,
+              "primaryKey": false,
+              "GUID": "cbaeac2b-05cd-43cc-8147-7344a93f4f37",
+              "required": true,
+              "sample": 755
+            },
+            {
+              "code": "",
+              "name": "necesidades_especiales",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "b3bfa742-488b-4e9e-8011-afd129036283",
+                  "arrayItem": true,
+                  "sample": "dieta blanda"
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "6f34f613-d6c6-4b65-90a1-76cdc4b42d6f",
+              "required": false
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "18570753-7391-4170-9e38-b3e7ef45399f",
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "95d8acc7-69f8-4db1-b891-dfaa83b944f5",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "a3572947-d51b-43d5-b609-8329f0a660a4",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "1365d149-818e-41cf-adaf-2358a2a95090"
+        },
+        {
+          "key": [
+            {
+              "keyId": "6485f3d0-2e17-4f16-b23a-105d7b1cfde0",
+              "type": "ascending"
+            },
+            {
+              "keyId": "a6c3851c-c066-4a25-9e19-b18f7378c98f",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_animal_albergue_estado",
+          "GUID": "685d6566-530d-43ef-8bcf-38a617decee1"
+        },
+        {
+          "key": [
+            {
+              "keyId": "f350486c-08ea-4f18-85cc-472f3a2430de",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_animal_etiquetas",
+          "GUID": "a4fe7c41-043c-4aba-80fa-294ffeca2234"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "atenciones",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de atencion_veterinaria",
+          "primaryKey": true,
+          "GUID": "48cf2103-4e4e-4861-8ca2-a733a851a0b0",
+          "required": true,
+          "sample": 30
+        },
+        {
+          "code": "",
+          "name": "id_animal",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a animales",
+          "primaryKey": false,
+          "GUID": "c776a5eb-9123-44d3-bcf4-3526b804e0cf",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+          "foreignField": [
+            "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+            "a3572947-d51b-43d5-b609-8329f0a660a4"
+          ],
+          "parentRelationship": "848383cc-df05-42d5-b7b0-211a7030e9d2"
+        },
+        {
+          "code": "",
+          "name": "id_clinica",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a clinicas",
+          "primaryKey": false,
+          "GUID": "c58cd9d5-c668-436c-9ae1-9760482a12c4",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "f9999894-c165-481e-9101-c23d97c2d428",
+          "foreignField": [
+            "f9999894-c165-481e-9101-c23d97c2d428",
+            "4a0da447-fe67-4a13-ac06-83c75a2ff069"
+          ],
+          "parentRelationship": "8bd75abb-beba-425c-8751-4f97ecdf3294"
+        },
+        {
+          "code": "",
+          "name": "id_veterinario",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a veterinarios",
+          "primaryKey": false,
+          "GUID": "b4beb4d5-374b-46a2-8bc6-b4a28782473a",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+          "foreignField": [
+            "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+            "515e08ac-fac4-40ab-bdd8-32db18602ba3"
+          ],
+          "parentRelationship": "e8cf90ba-9be4-4b2d-b8cf-cbbc2d6ea30a"
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "dea23d62-bc4d-4689-89d4-034786ebdd16",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "motivo",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 500,
+          "primaryKey": false,
+          "GUID": "84efe70f-e6ba-4ea3-bcb3-7da596afa4f8",
+          "required": true,
+          "sample": "Revisión dental"
+        },
+        {
+          "code": "",
+          "name": "peso_kg",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "double",
+          "minimum": 0,
+          "primaryKey": false,
+          "GUID": "d99fba6a-9445-4ae6-96d0-cc580831c245",
+          "required": true,
+          "sample": 4.9
+        },
+        {
+          "code": "",
+          "name": "triaje",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "temperatura_c",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "double",
+              "minimum": 30,
+              "maximum": 45,
+              "primaryKey": false,
+              "GUID": "c01e6c9e-266c-484b-9e42-951df11f2785",
+              "required": true,
+              "sample": 38.2
+            },
+            {
+              "code": "",
+              "name": "frecuencia_cardiaca",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 20,
+              "maximum": 300,
+              "primaryKey": false,
+              "GUID": "1682a070-9147-4db2-8423-43dbb086bdec",
+              "required": true,
+              "sample": 139
+            },
+            {
+              "code": "",
+              "name": "frecuencia_respiratoria",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 5,
+              "maximum": 100,
+              "primaryKey": false,
+              "GUID": "7013fc6c-6e87-42f1-9d89-08eb99ad146c",
+              "required": true,
+              "sample": 37
+            },
+            {
+              "code": "",
+              "name": "peso_kg",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "double",
+              "minimum": 0,
+              "primaryKey": false,
+              "GUID": "7b86fd36-035c-4e33-908f-84a306985614",
+              "required": true,
+              "sample": 4.9
+            },
+            {
+              "code": "",
+              "name": "condicion_corporal",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "maximum": 9,
+              "primaryKey": false,
+              "GUID": "be46bf3f-c086-4bc2-8ee9-e80a9007227f",
+              "required": true,
+              "sample": 7
+            },
+            {
+              "code": "",
+              "name": "mucosas",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "ROSADAS",
+                "PALIDAS",
+                "CONGESTIVAS",
+                "CIANOTICAS",
+                "ICTERICAS"
+              ],
+              "primaryKey": false,
+              "GUID": "c15f70c3-d579-4326-a2c7-3beaef7594d8",
+              "required": true,
+              "sample": "ROSADAS"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "a2065603-3fa9-48e0-8157-864d2141341f",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "adjuntos",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "tipo",
+                  "isActivated": true,
+                  "type": "string",
+                  "enum": [
+                    "FOTO",
+                    "IMAGEN_DIAGNOSTICA",
+                    "RECETA",
+                    "OTRO"
+                  ],
+                  "primaryKey": false,
+                  "GUID": "a7820b44-5365-40e4-a206-324b505ed487",
+                  "required": true,
+                  "sample": "FOTO"
+                },
+                {
+                  "code": "",
+                  "name": "url",
+                  "isActivated": true,
+                  "type": "string",
+                  "pattern": "^https://",
+                  "primaryKey": false,
+                  "GUID": "4ac99dd0-b482-4ac9-a84f-8c501b7f17e2",
+                  "required": true,
+                  "sample": "https://storage.huellitas.pe/fotos/77b000000000000000000001.jpg"
+                },
+                {
+                  "code": "",
+                  "name": "descripcion",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "996da585-c01a-4a7a-83de-9382360e8929",
+                  "required": true,
+                  "sample": "Foto de ingreso a consulta"
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "654820ca-d652-4040-ad06-99261e8dc350",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "maxItems": 20,
+          "primaryKey": false,
+          "GUID": "582f1aed-69b7-4435-adcc-dc7ed81e15cb",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "diagnosticos",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "id_diagnostico",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "primaryKey": false,
+                  "GUID": "ecabe0a2-8c1c-4279-ab97-44b15dce84e2",
+                  "required": true,
+                  "sample": 1
+                },
+                {
+                  "code": "",
+                  "name": "descripcion",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "d4396616-a027-4fed-950a-82f3fac01012",
+                  "required": true,
+                  "sample": "Requiere refuerzo de vacuna"
+                },
+                {
+                  "code": "",
+                  "name": "fecha",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "2fb371f4-1696-4c26-ba69-95138bc63316",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "observaciones",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "e84f0a0e-72f3-49f2-b838-228b554b3346",
+                  "required": false,
+                  "sample": "Seguimiento según indicaciones"
+                },
+                {
+                  "code": "",
+                  "name": "tratamientos",
+                  "isActivated": true,
+                  "type": "array",
+                  "properties": [
+                    {
+                      "hackoladeMeta": {},
+                      "isActivated": true,
+                      "type": "document",
+                      "properties": [
+                        {
+                          "code": "",
+                          "name": "id_tratamiento",
+                          "isActivated": true,
+                          "type": "numeric",
+                          "mode": "integer32",
+                          "minimum": 1,
+                          "primaryKey": false,
+                          "GUID": "831e2ed3-b774-4960-b0c0-8b0eeb7949b8",
+                          "required": true,
+                          "sample": 1,
+                          "childRelationships": [
+                            "0a0d3a6e-94f0-4719-90f5-7f26c0b91e0d"
+                          ]
+                        },
+                        {
+                          "code": "",
+                          "name": "tipo",
+                          "isActivated": true,
+                          "type": "string",
+                          "enum": [
+                            "VACUNA",
+                            "DESPARASITACION",
+                            "ESTERILIZACION",
+                            "MEDICACION",
+                            "CIRUGIA",
+                            "OTRO"
+                          ],
+                          "primaryKey": false,
+                          "GUID": "e7bcf80a-c391-4acc-b331-569001fa45ec",
+                          "required": true,
+                          "sample": "VACUNA"
+                        },
+                        {
+                          "code": "",
+                          "name": "medicamento",
+                          "isActivated": true,
+                          "type": "string",
+                          "primaryKey": false,
+                          "GUID": "bacb4e68-8787-425c-b024-482bbacc8414",
+                          "required": false,
+                          "sample": "Vacuna séxtuple"
+                        },
+                        {
+                          "code": "",
+                          "name": "motivo",
+                          "isActivated": true,
+                          "type": "string",
+                          "primaryKey": false,
+                          "GUID": "e6bcf0ce-5b58-4125-bf4d-a5d1d6b5cfd3",
+                          "required": true,
+                          "sample": "Requiere refuerzo de vacuna"
+                        },
+                        {
+                          "code": "",
+                          "name": "indicaciones",
+                          "isActivated": true,
+                          "type": "string",
+                          "primaryKey": false,
+                          "GUID": "2e11c9bd-7532-4ecc-80a8-2b1a769c4a6b",
+                          "required": true,
+                          "sample": "Seguir indicaciones del veterinario"
+                        },
+                        {
+                          "code": "",
+                          "name": "fecha_inicio",
+                          "isActivated": true,
+                          "type": "date",
+                          "primaryKey": false,
+                          "GUID": "a0a0a095-6322-4bcf-9231-5f44fe0faaed",
+                          "required": true
+                        },
+                        {
+                          "code": "",
+                          "name": "fecha_fin",
+                          "isActivated": true,
+                          "type": "date",
+                          "primaryKey": false,
+                          "GUID": "5b9e11ba-035f-4a32-8ec5-0f42218f982f",
+                          "required": true
+                        },
+                        {
+                          "code": "",
+                          "name": "fecha_proximo_control",
+                          "isActivated": true,
+                          "type": "date",
+                          "primaryKey": false,
+                          "GUID": "fc5aa7f3-c25d-4d8b-b45f-1f1ec895a2e3",
+                          "required": true
+                        }
+                      ],
+                      "additionalProperties": true,
+                      "GUID": "73d182ef-9c1f-4903-8c72-fb8f69f1df01",
+                      "arrayItem": true
+                    }
+                  ],
+                  "additionalItems": true,
+                  "primaryKey": false,
+                  "GUID": "bf24015d-97cc-42ef-91ea-0265f8ace8a9",
+                  "required": true
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "fcbbdecb-efa2-4235-85ae-f9f3f22df45b",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "minItems": 1,
+          "primaryKey": false,
+          "GUID": "8fb4ae37-7f8a-4d34-b7c4-4301886b6708",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "observaciones",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "80d39b46-443b-4968-99c0-fa4d5a938658",
+          "required": true,
+          "sample": "Requiere control en 30 días"
+        },
+        {
+          "code": "",
+          "name": "examenes",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "tipo",
+                  "isActivated": true,
+                  "type": "string",
+                  "enum": [
+                    "HEMOGRAMA",
+                    "BIOQUIMICA",
+                    "COPROPARASITOLOGICO",
+                    "RADIOGRAFIA",
+                    "ECOGRAFIA",
+                    "RASPADO_CUTANEO",
+                    "OTRO"
+                  ],
+                  "primaryKey": false,
+                  "GUID": "b681b229-2c9b-445e-b270-0c26a76f1847",
+                  "required": true,
+                  "sample": "COPROPARASITOLOGICO"
+                },
+                {
+                  "code": "",
+                  "name": "resultado",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "ddcf3d5a-a111-438c-a28e-faf913b24247",
+                  "required": true,
+                  "sample": "Presencia de huevos de Toxocara"
+                },
+                {
+                  "code": "",
+                  "name": "fecha",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "0b9f0a64-0f0b-48b0-86c2-78cc7f8a0e8a",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "archivo_url",
+                  "isActivated": true,
+                  "type": "string",
+                  "pattern": "^https://",
+                  "primaryKey": false,
+                  "GUID": "70573426-c893-41f0-a7c4-d823101270d8",
+                  "required": false
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "c985fe01-e581-4899-aaa0-a1c4f45b1f57",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "GUID": "13e2d263-203f-4381-8fef-9040bc9c7175",
+          "required": false
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "bbbc56b0-4a30-4b68-9230-85514010c3fb",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "48cf2103-4e4e-4861-8ca2-a733a851a0b0",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "a53da57c-127f-4266-b7f8-e0b2f045b194"
+        },
+        {
+          "key": [
+            {
+              "keyId": "c776a5eb-9123-44d3-bcf4-3526b804e0cf",
+              "type": "ascending"
+            },
+            {
+              "keyId": "dea23d62-bc4d-4689-89d4-034786ebdd16",
+              "type": "descending"
+            }
+          ],
+          "name": "ix_atencion_animal_fecha",
+          "GUID": "2887a45b-f01a-43ad-9986-2c1564373edf"
+        },
+        {
+          "key": [
+            {
+              "keyId": "831e2ed3-b774-4960-b0c0-8b0eeb7949b8",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_atencion_tratamiento",
+          "GUID": "15325d36-7a29-45f8-9033-374e21269752"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "bitacora_auditoria",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de bitacora_auditoria",
+          "primaryKey": true,
+          "GUID": "d5048fc3-2d9c-430a-933c-3747809cdacd",
+          "required": true,
+          "sample": 30
+        },
+        {
+          "code": "",
+          "name": "id_administrador",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues.administradores",
+          "primaryKey": false,
+          "GUID": "5b08e99f-0561-4b83-8235-9b839fc70ccb",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "291295bf-8687-4f3a-aec4-e1358d50b694",
+            "2f6526cb-29dc-47f1-8904-fb51734666aa",
+            "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+          ],
+          "parentRelationship": "393b3bfd-dea6-4c05-a119-28accb565547"
+        },
+        {
+          "code": "",
+          "name": "tabla_afectada",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 50,
+          "primaryKey": false,
+          "GUID": "25f63d3a-eaf7-4026-bdf5-a066b6018f1a",
+          "required": true,
+          "sample": "animal"
+        },
+        {
+          "code": "",
+          "name": "id_registro",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "primaryKey": false,
+          "GUID": "7d884465-3097-44b1-984d-8b2e4355db35",
+          "required": true,
+          "sample": 20
+        },
+        {
+          "code": "",
+          "name": "accion",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "INSERT",
+            "UPDATE",
+            "DELETE"
+          ],
+          "primaryKey": false,
+          "GUID": "66f4d1b7-a350-462c-a1fc-d5db50826856",
+          "required": true,
+          "sample": "INSERT"
+        },
+        {
+          "code": "",
+          "name": "fecha_hora",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "51cd3d4e-2494-4232-a73e-c7259c95667d",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "detalle",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 255,
+          "primaryKey": false,
+          "GUID": "739c07b4-1789-484c-b88d-5a6f104b2ca2",
+          "required": true,
+          "sample": "Registro creado en animal"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "98b2ceb3-2abc-4dec-9d9c-4b3b673ea97b",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "d5048fc3-2d9c-430a-933c-3747809cdacd",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "b09acd4e-874e-49d9-b68b-7a9ed50e5d2b"
+        },
+        {
+          "key": [
+            {
+              "keyId": "25f63d3a-eaf7-4026-bdf5-a066b6018f1a",
+              "type": "ascending"
+            },
+            {
+              "keyId": "51cd3d4e-2494-4232-a73e-c7259c95667d",
+              "type": "descending"
+            }
+          ],
+          "name": "ix_bitacora_tabla_fecha",
+          "GUID": "465f0880-1548-4f1e-8a55-ff48a5566c97"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "6781fa5c-817c-4071-8faf-3b131145899b",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "clinicas",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de clinica_veterinaria",
+          "primaryKey": true,
+          "GUID": "4a0da447-fe67-4a13-ac06-83c75a2ff069",
+          "required": true,
+          "sample": 20,
+          "childRelationships": [
+            "bb8974ae-cd93-4540-bf47-3a855bdf2c9c",
+            "c90779d2-e979-474d-8c63-c5db9b8a02ea",
+            "8bd75abb-beba-425c-8751-4f97ecdf3294"
+          ]
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "025f9b87-603a-4ea2-8a05-a18eec885fee",
+          "required": true,
+          "sample": "Clínica Veterinaria San Francisco Callao"
+        },
+        {
+          "code": "",
+          "name": "direccion",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "03930953-3341-4842-9f22-01d9dcd8b584",
+          "required": true,
+          "sample": "Jr. Las Mascotas 220"
+        },
+        {
+          "code": "",
+          "name": "distrito",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "9bb57fbd-f119-49f8-a1bf-628f551f8702",
+          "required": true,
+          "sample": "Callao"
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[0-9]{7,9}$",
+          "primaryKey": false,
+          "GUID": "80a74aef-4d7e-41b7-8fb8-fa31a86ffff8",
+          "required": true,
+          "sample": "015000020"
+        },
+        {
+          "code": "",
+          "name": "correo",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[^@]+@[^@]+$",
+          "primaryKey": false,
+          "GUID": "23b09ab3-3565-4ec9-b0ed-8a859d1576d6",
+          "required": true,
+          "sample": "clinica20@vetsf.pe"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "cc84d32d-0ada-4f16-8a5d-b0082321206e",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "4a0da447-fe67-4a13-ac06-83c75a2ff069",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "e0ed9e13-9936-4082-8e8a-28e49b2bea94"
+        },
+        {
+          "key": [
+            {
+              "keyId": "9bb57fbd-f119-49f8-a1bf-628f551f8702",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_clinica_distrito",
+          "GUID": "3b50bc6e-841c-4a91-bc5b-fa200369c643"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "f9999894-c165-481e-9101-c23d97c2d428",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "donaciones",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de donacion",
+          "primaryKey": true,
+          "GUID": "051b56ba-9d58-4750-96ae-faea86dd31cf",
+          "required": true,
+          "sample": 30
+        },
+        {
+          "code": "",
+          "name": "id_albergue",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues",
+          "primaryKey": false,
+          "GUID": "43892c39-da10-458b-82f7-461b47257ac4",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+          ],
+          "parentRelationship": "eba71c0c-5c91-4d85-9ecf-c5fc63f86f75"
+        },
+        {
+          "code": "",
+          "name": "id_donante",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a donantes",
+          "primaryKey": false,
+          "GUID": "b3223c02-ed89-4dfd-b339-d0ccb9eda3f8",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+          "foreignField": [
+            "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+            "e8ba5192-9a73-47d0-8a82-399e75d4ebbf"
+          ],
+          "parentRelationship": "0a02803d-4cf3-432f-ade2-c5dbce09946d"
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "588fbd2b-1326-466f-9bfc-1e632014f4a2",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "tipo",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "MONETARIA",
+            "ESPECIE"
+          ],
+          "primaryKey": false,
+          "GUID": "55b0f9ad-ba80-4e82-bb5d-189e8b82835b",
+          "required": true,
+          "sample": "ESPECIE"
+        },
+        {
+          "code": "",
+          "name": "medio_pago",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "BANCARIO_DIGITAL",
+            "BILLETERA_DIGITAL",
+            "EFECTIVO",
+            "DEPOSITO"
+          ],
+          "primaryKey": false,
+          "GUID": "e416e036-1059-4863-9f51-8303ecefd756",
+          "required": false,
+          "sample": "DEPOSITO"
+        },
+        {
+          "code": "",
+          "name": "monto",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "double",
+          "minimum": 0,
+          "primaryKey": false,
+          "GUID": "a956450a-7336-40de-9e04-a03b6a910955",
+          "required": false,
+          "sample": 425
+        },
+        {
+          "code": "",
+          "name": "comprobante",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "id_comprobante",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "primaryKey": false,
+              "GUID": "8f64d27e-33d6-461a-844b-bf8796847f6e",
+              "required": true,
+              "sample": 15
+            },
+            {
+              "code": "",
+              "name": "tipo",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "BOLETA",
+                "FACTURA",
+                "RECIBO",
+                "VOUCHER",
+                "OTRO"
+              ],
+              "primaryKey": false,
+              "GUID": "c0929afa-d8b7-47cd-8943-dabc12ab40af",
+              "required": true,
+              "sample": "RECIBO"
+            },
+            {
+              "code": "",
+              "name": "numero",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "4f749872-fcd7-46be-bed5-11bb1806de97",
+              "required": true,
+              "sample": "R001-000015"
+            },
+            {
+              "code": "",
+              "name": "fecha_emision",
+              "isActivated": true,
+              "type": "date",
+              "primaryKey": false,
+              "GUID": "183ca476-41b0-4f73-8568-707238f2c401",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "monto",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "double",
+              "minimum": 0,
+              "primaryKey": false,
+              "GUID": "b9a3bbad-168f-4360-b0fd-9011f82fec1f",
+              "required": true,
+              "sample": 425
+            },
+            {
+              "code": "",
+              "name": "archivo_url",
+              "isActivated": true,
+              "type": "string",
+              "pattern": "^https://",
+              "primaryKey": false,
+              "GUID": "8ec78ad8-ba0a-4755-8798-dbeaf159a533",
+              "required": true,
+              "sample": "https://storage.huellitas.pe/recibos/R001-000015.pdf"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "af390dba-5120-438e-9de1-1f8c48806862",
+          "required": false
+        },
+        {
+          "code": "",
+          "name": "detalles",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "id_detalle",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "primaryKey": false,
+                  "GUID": "82f54187-e4c6-45eb-9e3b-739d12129fda",
+                  "required": true,
+                  "sample": 2
+                },
+                {
+                  "code": "",
+                  "name": "descripcion_bien",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "c616e384-467e-4654-9fdf-b53c9b574615",
+                  "required": true,
+                  "sample": "Mantas"
+                },
+                {
+                  "code": "",
+                  "name": "cantidad",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "double",
+                  "minimum": 0,
+                  "primaryKey": false,
+                  "GUID": "a51b5427-e86e-47dc-a487-8813620620c5",
+                  "required": true,
+                  "sample": 7
+                },
+                {
+                  "code": "",
+                  "name": "unidad",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "15a0a918-5d42-485b-9f50-c96b2524f7d5",
+                  "required": true,
+                  "sample": "UNIDAD"
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "98c79183-ecae-484d-83dd-422fc8661d68",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "GUID": "2354ed28-8e1a-4936-9538-1081ee3e13ac",
+          "required": false
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "0e1a75d5-3ad7-44ae-93a7-0fd2caac3d77",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "051b56ba-9d58-4750-96ae-faea86dd31cf",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "042b6ed4-c455-4318-84b1-11a53e1d9066"
+        },
+        {
+          "key": [
+            {
+              "keyId": "43892c39-da10-458b-82f7-461b47257ac4",
+              "type": "ascending"
+            },
+            {
+              "keyId": "588fbd2b-1326-466f-9bfc-1e632014f4a2",
+              "type": "descending"
+            }
+          ],
+          "name": "ix_donacion_albergue_fecha",
+          "GUID": "058bf0ef-832a-439a-b6e2-d205f3a960bd"
+        },
+        {
+          "key": [
+            {
+              "keyId": "b3223c02-ed89-4dfd-b339-d0ccb9eda3f8",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_donacion_donante",
+          "GUID": "62920baf-77cc-4869-bb3c-32e1d8dec107"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "donantes",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de donante",
+          "primaryKey": true,
+          "GUID": "e8ba5192-9a73-47d0-8a82-399e75d4ebbf",
+          "required": true,
+          "sample": 20,
+          "childRelationships": [
+            "0a02803d-4cf3-432f-ade2-c5dbce09946d",
+            "6d2fc7f7-78f7-4fdc-b961-a4c700a00ee1"
+          ]
+        },
+        {
+          "code": "",
+          "name": "tipo",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "PERSONA",
+            "EMPRESA"
+          ],
+          "primaryKey": false,
+          "GUID": "457b41bc-29b8-4d48-9958-a49d5d87b16e",
+          "required": true,
+          "sample": "EMPRESA"
+        },
+        {
+          "code": "",
+          "name": "documento_identidad",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[0-9]{8}([0-9]{3})?$",
+          "primaryKey": false,
+          "GUID": "6982a3df-eb15-4b57-87f3-948630aa48d2",
+          "required": true,
+          "sample": "20500024680"
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "ec085d31-e38a-4e79-8279-647e9d53adb7",
+          "required": true,
+          "sample": "Empresa Solidaria 20 S.A.C."
+        },
+        {
+          "code": "",
+          "name": "correo",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[^@]+@[^@]+$",
+          "primaryKey": false,
+          "GUID": "15b6ba71-e566-4893-8cee-aea8ec43aa6f",
+          "required": true,
+          "sample": "rse20@empresa20.com.pe"
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[0-9]{9}$",
+          "primaryKey": false,
+          "GUID": "2a2d1430-a156-4dfe-b516-226c0052031a",
+          "required": true,
+          "sample": "016000020"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "19520366-db8e-401a-883e-03043520cfa5",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "e8ba5192-9a73-47d0-8a82-399e75d4ebbf",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "47c2dd91-82ab-4de1-9e58-0c945d5fbbc6"
+        },
+        {
+          "key": [
+            {
+              "keyId": "6982a3df-eb15-4b57-87f3-948630aa48d2",
+              "type": "ascending"
+            }
+          ],
+          "name": "ux_donante_documento",
+          "unique": true,
+          "GUID": "728882af-f225-426d-8fd4-c3b9b0cb6fd7"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "gastos",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de gasto",
+          "primaryKey": true,
+          "GUID": "8479d693-eabe-465c-9984-0c5a7952c7ab",
+          "required": true,
+          "sample": 30,
+          "childRelationships": [
+            "efaa8df8-cef0-4a9b-926e-2cbf69141808"
+          ]
+        },
+        {
+          "code": "",
+          "name": "id_albergue",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues",
+          "primaryKey": false,
+          "GUID": "964ea785-6a27-490c-9c1a-a6685600cf8a",
+          "required": true,
+          "sample": 15,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+          ],
+          "parentRelationship": "1adf5633-b163-4f07-a0b6-6df0a1f3b241"
+        },
+        {
+          "code": "",
+          "name": "id_administrador_registro",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues.administradores",
+          "primaryKey": false,
+          "GUID": "ff916f69-2cbe-4349-ba90-a10a087c4452",
+          "required": true,
+          "sample": 15,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "291295bf-8687-4f3a-aec4-e1358d50b694",
+            "2f6526cb-29dc-47f1-8904-fb51734666aa",
+            "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+          ],
+          "parentRelationship": "acfafbe7-8415-467a-a048-82c451e1e297"
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "9deb8ab1-c2e9-481f-8f1c-c56ecb514442",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "categoria",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "ALIMENTO",
+            "MEDICINA",
+            "SERVICIOS",
+            "ALQUILER",
+            "LIMPIEZA",
+            "OTROS"
+          ],
+          "primaryKey": false,
+          "GUID": "eaa4f008-497e-4f22-9d7f-0264eb8acaee",
+          "required": true,
+          "sample": "ALIMENTO"
+        },
+        {
+          "code": "",
+          "name": "descripcion",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 200,
+          "primaryKey": false,
+          "GUID": "170e171d-e1e8-450a-bb86-2791b385cdeb",
+          "required": true,
+          "sample": "Compra de alimento para el albergue"
+        },
+        {
+          "code": "",
+          "name": "monto",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "double",
+          "minimum": 0,
+          "primaryKey": false,
+          "GUID": "1e27ff64-6453-4abb-9430-05fc80a5a363",
+          "required": true,
+          "sample": 103.5
+        },
+        {
+          "code": "",
+          "name": "comprobante",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "id_comprobante",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "primaryKey": false,
+              "GUID": "62cdf64b-4f23-4f0d-8e24-ff80d5febe8f",
+              "required": true,
+              "sample": 30
+            },
+            {
+              "code": "",
+              "name": "tipo",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "BOLETA",
+                "FACTURA",
+                "RECIBO",
+                "VOUCHER",
+                "OTRO"
+              ],
+              "primaryKey": false,
+              "GUID": "02113494-3f11-459e-b095-7e9514665772",
+              "required": true,
+              "sample": "FACTURA"
+            },
+            {
+              "code": "",
+              "name": "numero",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "2c920742-b1e6-443c-ba7b-a22c52c5530d",
+              "required": true,
+              "sample": "F001-000015"
+            },
+            {
+              "code": "",
+              "name": "fecha_emision",
+              "isActivated": true,
+              "type": "date",
+              "primaryKey": false,
+              "GUID": "be9dd9c4-8e47-40e2-bdf6-f93ff75659de",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "monto",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "double",
+              "minimum": 0,
+              "primaryKey": false,
+              "GUID": "d9c195d8-550a-4c81-bb53-a3782a8f6b06",
+              "required": true,
+              "sample": 230.5
+            },
+            {
+              "code": "",
+              "name": "archivo_url",
+              "isActivated": true,
+              "type": "string",
+              "pattern": "^https://",
+              "GUID": "27907c17-ecd5-49ab-91b8-b39217df35cb",
+              "required": false
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "dbe7a245-7c3a-4518-b793-c795cf46778a",
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "50d368af-80b2-4d79-8f67-775240542916",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "8479d693-eabe-465c-9984-0c5a7952c7ab",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "93c35276-3c82-4791-aecf-6c0c15eb8977"
+        },
+        {
+          "key": [
+            {
+              "keyId": "964ea785-6a27-490c-9c1a-a6685600cf8a",
+              "type": "ascending"
+            },
+            {
+              "keyId": "9deb8ab1-c2e9-481f-8f1c-c56ecb514442",
+              "type": "descending"
+            }
+          ],
+          "name": "ix_gasto_albergue_fecha",
+          "GUID": "02525897-661a-4e78-b33f-5d6686f33380"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "reportes",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de reporte",
+          "primaryKey": true,
+          "GUID": "c7e43ab2-f9be-4ec5-b428-e2c34db942e5",
+          "required": true,
+          "sample": 30
+        },
+        {
+          "code": "",
+          "name": "id_albergue",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues",
+          "primaryKey": false,
+          "GUID": "bf90be05-697b-423e-914a-5427c30d0d80",
+          "required": true,
+          "sample": 15,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+          ],
+          "parentRelationship": "933d88c9-252b-4c92-9528-6e1600423e1d"
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "2fb0fe12-31a2-40ec-a4f4-c3d31123c376",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "periodo_inicio",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "39fea9a9-1e01-4a3e-b43b-27265ae9fd7b",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "periodo_fin",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "8198cd11-012c-4c51-b3f2-297ffd9d535f",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "observacion",
+          "isActivated": true,
+          "type": "string",
+          "maxLength": 500,
+          "primaryKey": false,
+          "GUID": "f39cf452-25b5-45de-9a85-71a17195998a",
+          "required": true,
+          "sample": "Reporte personalizado para donante"
+        },
+        {
+          "code": "",
+          "name": "gastos",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "GUID": "56fba3d3-b9c6-4e72-998b-80594359483c",
+              "arrayItem": true,
+              "mode": "integer32",
+              "minimum": 1,
+              "description": "Referencia a gastos",
+              "sample": 1,
+              "relationshipType": "Foreign Key",
+              "foreignCollection": "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+              "foreignField": [
+                "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+                "8479d693-eabe-465c-9984-0c5a7952c7ab"
+              ],
+              "parentRelationship": "efaa8df8-cef0-4a9b-926e-2cbf69141808"
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "GUID": "1643f165-85a7-45ca-9f0a-6c46f3d91702",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "publicacion",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "estado",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "BORRADOR",
+                "PUBLICADO",
+                "ARCHIVADO"
+              ],
+              "primaryKey": false,
+              "GUID": "9ba5fe98-e905-4678-877d-a8ead2a45fb6",
+              "required": true,
+              "sample": "ARCHIVADO"
+            },
+            {
+              "code": "",
+              "name": "fecha",
+              "isActivated": true,
+              "type": "date",
+              "primaryKey": false,
+              "GUID": "124957a8-41f2-428a-819f-ca925f30d446",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "canales",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "1567c9f7-3c6d-43ae-b1c9-20c3046cb53c",
+                  "arrayItem": true,
+                  "enum": [
+                    "WEB",
+                    "FACEBOOK",
+                    "INSTAGRAM",
+                    "CORREO"
+                  ],
+                  "sample": "WEB"
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "b07237fd-64b5-4715-9e63-30a4c4f41fc6",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "interacciones",
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "vistas",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 0,
+                  "primaryKey": false,
+                  "GUID": "785e7db4-45d4-4099-a23b-05096be8817d",
+                  "required": true,
+                  "sample": 1441
+                },
+                {
+                  "code": "",
+                  "name": "descargas",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 0,
+                  "primaryKey": false,
+                  "GUID": "4565d6a2-0806-44d4-84b8-74e5657d3e9e",
+                  "required": true,
+                  "sample": 240
+                },
+                {
+                  "code": "",
+                  "name": "compartidos",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 0,
+                  "primaryKey": false,
+                  "GUID": "718c862b-8f4e-42e0-bba2-224e580204f7",
+                  "required": true,
+                  "sample": 67
+                }
+              ],
+              "additionalProperties": true,
+              "primaryKey": false,
+              "GUID": "f1d04c3d-ede7-439d-9572-4bf4b74e5c68",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "comentarios",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "document",
+                  "properties": [
+                    {
+                      "code": "",
+                      "name": "autor",
+                      "isActivated": true,
+                      "type": "string",
+                      "enum": [
+                        "DONANTE",
+                        "PUBLICO",
+                        "ADMINISTRADOR"
+                      ],
+                      "primaryKey": false,
+                      "GUID": "1a4cd1a0-d3c2-41f0-be5e-751eda445e3d",
+                      "required": true,
+                      "sample": "PUBLICO"
+                    },
+                    {
+                      "code": "",
+                      "name": "texto",
+                      "isActivated": true,
+                      "type": "string",
+                      "maxLength": 500,
+                      "primaryKey": false,
+                      "GUID": "48dcdb9c-66ec-4c39-bf01-5ced32b4282e",
+                      "required": true,
+                      "sample": "¿Aceptan voluntarios?"
+                    },
+                    {
+                      "code": "",
+                      "name": "fecha",
+                      "isActivated": true,
+                      "type": "date",
+                      "primaryKey": false,
+                      "GUID": "f2f55d73-ceea-4f19-9f7b-25497b27f418",
+                      "required": true
+                    },
+                    {
+                      "code": "",
+                      "name": "respondido",
+                      "isActivated": true,
+                      "type": "boolean",
+                      "primaryKey": false,
+                      "GUID": "261f0cf7-ae21-44e4-8a80-b99d4ee7016d",
+                      "required": true,
+                      "sample": true
+                    },
+                    {
+                      "code": "",
+                      "name": "id_donante",
+                      "isActivated": true,
+                      "type": "numeric",
+                      "mode": "integer32",
+                      "minimum": 1,
+                      "primaryKey": false,
+                      "GUID": "7cd560ce-bce4-4c41-8ff4-c63ff9da2a59",
+                      "required": false
+                    }
+                  ],
+                  "additionalProperties": true,
+                  "GUID": "a887c668-9ad7-433b-ae65-0bdfb2122125",
+                  "arrayItem": true
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "d38cc71f-7409-4488-a89b-6cb2f1a3a7cb",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "evidencias",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "document",
+                  "properties": [
+                    {
+                      "code": "",
+                      "name": "id_gasto",
+                      "isActivated": true,
+                      "type": "numeric",
+                      "mode": "integer32",
+                      "minimum": 1,
+                      "primaryKey": false,
+                      "GUID": "0129e181-6b28-4a4e-a8ab-a6fbeeb41605",
+                      "required": true,
+                      "sample": 1
+                    },
+                    {
+                      "code": "",
+                      "name": "tipo",
+                      "isActivated": true,
+                      "type": "string",
+                      "enum": [
+                        "FOTO_COMPRA",
+                        "COMPROBANTE_ESCANEADO",
+                        "FOTO_USO"
+                      ],
+                      "primaryKey": false,
+                      "GUID": "da5a4c23-3dc8-4326-a47e-471a7ced1a2e",
+                      "required": true,
+                      "sample": "FOTO_USO"
+                    },
+                    {
+                      "code": "",
+                      "name": "url",
+                      "isActivated": true,
+                      "type": "string",
+                      "pattern": "^https://",
+                      "primaryKey": false,
+                      "GUID": "e69ab079-aafc-410a-9759-a4b9c9f55de4",
+                      "required": true,
+                      "sample": "https://storage.huellitas.pe/evidencias/g01_foto_uso.jpg"
+                    }
+                  ],
+                  "additionalProperties": true,
+                  "GUID": "82b3fce4-70db-4973-b265-2b01d5aef592",
+                  "arrayItem": true
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "d94fdb40-3704-4b38-9b27-7b4755a84b10",
+              "required": true
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "6c42e6db-1d23-408b-add6-62717470402f",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "id_donante",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a donantes",
+          "primaryKey": false,
+          "GUID": "f2a42e6f-d8d7-4887-8d8c-8b11d48eb033",
+          "required": false,
+          "sample": 18,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+          "foreignField": [
+            "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+            "e8ba5192-9a73-47d0-8a82-399e75d4ebbf"
+          ],
+          "parentRelationship": "6d2fc7f7-78f7-4fdc-b961-a4c700a00ee1"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "86733499-c00a-4fdb-9746-12a87e9d4017",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "c7e43ab2-f9be-4ec5-b428-e2c34db942e5",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "4aca9f30-3664-4196-b318-122617fee2eb"
+        },
+        {
+          "key": [
+            {
+              "keyId": "bf90be05-697b-423e-914a-5427c30d0d80",
+              "type": "ascending"
+            },
+            {
+              "keyId": "39fea9a9-1e01-4a3e-b43b-27265ae9fd7b",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_reporte_albergue_periodo",
+          "GUID": "e8097229-bf2e-447d-8338-812251ac13cf"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "b19827ac-1eb7-49ad-b01d-45294ba59010",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "solicitudes_adopcion",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de solicitud_adopcion",
+          "primaryKey": true,
+          "GUID": "8f9b65f3-9dc8-40b7-b69d-08733d769320",
+          "required": true,
+          "sample": 30
+        },
+        {
+          "code": "",
+          "name": "id_animal",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a animales",
+          "primaryKey": false,
+          "GUID": "ca309c65-6761-4487-8415-0a391f0df83c",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+          "foreignField": [
+            "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+            "a3572947-d51b-43d5-b609-8329f0a660a4"
+          ],
+          "parentRelationship": "834d80d0-3eac-4fa1-83a5-0e193cecb379"
+        },
+        {
+          "code": "",
+          "name": "id_adoptante",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a adoptantes",
+          "primaryKey": false,
+          "GUID": "e0f1415d-07d8-4c1d-a6b0-08644d6993ee",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "5580d8ac-0235-4537-91a2-447d06746bcb",
+          "foreignField": [
+            "5580d8ac-0235-4537-91a2-447d06746bcb",
+            "8399e986-900c-4a57-867f-3140d5186ccc"
+          ],
+          "parentRelationship": "6d7adf04-91b1-43ea-9f35-1c72c134a19f"
+        },
+        {
+          "code": "",
+          "name": "id_administrador_evaluador",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "Referencia a albergues.administradores",
+          "primaryKey": false,
+          "GUID": "59541de0-ae36-4db6-8080-7dffc6232c43",
+          "required": true,
+          "sample": 20,
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+          "foreignField": [
+            "d30110e9-65af-4dde-a977-656973db2c9e",
+            "291295bf-8687-4f3a-aec4-e1358d50b694",
+            "2f6526cb-29dc-47f1-8904-fb51734666aa",
+            "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+          ],
+          "parentRelationship": "d8835535-bf73-479f-b839-d841854a6f5c"
+        },
+        {
+          "code": "",
+          "name": "fecha_solicitud",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "4a02979d-9579-4344-9301-63e000869fd9",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "PENDIENTE",
+            "EN_EVALUACION",
+            "APROBADA",
+            "RECHAZADA",
+            "CANCELADA"
+          ],
+          "primaryKey": false,
+          "GUID": "4c08990a-2df6-45b7-ad2b-6841b4034a49",
+          "required": true,
+          "sample": "APROBADA"
+        },
+        {
+          "code": "",
+          "name": "motivo",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "01900618-81d2-4f92-a156-627743d4f10e",
+          "required": true,
+          "sample": "Deseo darle un hogar responsable"
+        },
+        {
+          "code": "",
+          "name": "fecha_resolucion",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "152be415-2981-49db-b8fa-23a1e084009a",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "evaluacion",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "vivienda",
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "tipo",
+                  "isActivated": true,
+                  "type": "string",
+                  "enum": [
+                    "CASA_CON_JARDIN",
+                    "CASA_SIN_JARDIN",
+                    "DEPARTAMENTO"
+                  ],
+                  "primaryKey": false,
+                  "GUID": "e6111ba1-9014-4639-9209-3ae5a29fbe41",
+                  "required": true,
+                  "sample": "CASA_SIN_JARDIN"
+                },
+                {
+                  "code": "",
+                  "name": "propia",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "primaryKey": false,
+                  "GUID": "cbc55edc-0bbf-498b-986e-9548b1753065",
+                  "required": true,
+                  "sample": true
+                },
+                {
+                  "code": "",
+                  "name": "metros_cuadrados",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 10,
+                  "primaryKey": false,
+                  "GUID": "60a60af6-1740-48fa-9d3d-d87b193b5404",
+                  "required": true,
+                  "sample": 200
+                },
+                {
+                  "code": "",
+                  "name": "personas",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "primaryKey": false,
+                  "GUID": "fcafa10a-1fa9-4bfe-b93b-b579a736126b",
+                  "required": true,
+                  "sample": 5
+                }
+              ],
+              "additionalProperties": true,
+              "primaryKey": false,
+              "GUID": "51ac0925-0042-4ec0-87f4-662f6b670e1d",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "experiencia",
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "tuvo_mascotas",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "primaryKey": false,
+                  "GUID": "b9503ceb-52e2-4439-96eb-1bbe9b8b1d91",
+                  "required": true,
+                  "sample": true
+                },
+                {
+                  "code": "",
+                  "name": "mascotas_actuales",
+                  "isActivated": true,
+                  "type": "array",
+                  "properties": [
+                    {
+                      "hackoladeMeta": {},
+                      "isActivated": true,
+                      "type": "document",
+                      "properties": [
+                        {
+                          "code": "",
+                          "name": "especie",
+                          "isActivated": true,
+                          "type": "string",
+                          "primaryKey": false,
+                          "GUID": "bddb1fcb-7bed-43aa-9d29-e6a94a1d4717",
+                          "required": true,
+                          "sample": "Perro"
+                        },
+                        {
+                          "code": "",
+                          "name": "cantidad",
+                          "isActivated": true,
+                          "type": "numeric",
+                          "mode": "integer32",
+                          "minimum": 1,
+                          "primaryKey": false,
+                          "GUID": "cc45a818-489b-461d-b142-0dcc7e1c9bc2",
+                          "required": true,
+                          "sample": 1
+                        }
+                      ],
+                      "additionalProperties": true,
+                      "GUID": "7e48e51d-92d2-444a-93f7-8dafcfe9a08f",
+                      "arrayItem": true
+                    }
+                  ],
+                  "additionalItems": true,
+                  "primaryKey": false,
+                  "GUID": "26ac0b78-80d3-48c3-93bc-bfc77077f1db",
+                  "required": false
+                }
+              ],
+              "additionalProperties": true,
+              "primaryKey": false,
+              "GUID": "4a885e2d-0983-419e-8456-3b621599c8f2",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "referencias",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "document",
+                  "properties": [
+                    {
+                      "code": "",
+                      "name": "nombre",
+                      "isActivated": true,
+                      "type": "string",
+                      "primaryKey": false,
+                      "GUID": "496b3466-ce29-4968-bd88-fcac4071a3ec",
+                      "required": true,
+                      "sample": "Luis Soto"
+                    },
+                    {
+                      "code": "",
+                      "name": "relacion",
+                      "isActivated": true,
+                      "type": "string",
+                      "enum": [
+                        "FAMILIAR",
+                        "AMIGO",
+                        "VECINO",
+                        "VETERINARIO",
+                        "OTRO"
+                      ],
+                      "primaryKey": false,
+                      "GUID": "51071c18-b32e-4624-a635-181719e0f002",
+                      "required": true,
+                      "sample": "VETERINARIO"
+                    },
+                    {
+                      "code": "",
+                      "name": "telefono",
+                      "isActivated": true,
+                      "type": "string",
+                      "pattern": "^9[0-9]{8}$",
+                      "primaryKey": false,
+                      "GUID": "02e224c6-d00c-466d-955c-dc07f6ab678b",
+                      "required": true,
+                      "sample": "940432459"
+                    }
+                  ],
+                  "additionalProperties": true,
+                  "GUID": "d8c24cb3-59ec-4b3c-a95c-6bdc6c664222",
+                  "arrayItem": true
+                }
+              ],
+              "additionalItems": true,
+              "maxItems": 3,
+              "primaryKey": false,
+              "GUID": "1a65d701-83cc-4115-9671-ff4cad2faad2",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "checklist",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "document",
+                  "properties": [
+                    {
+                      "code": "",
+                      "name": "item",
+                      "isActivated": true,
+                      "type": "string",
+                      "primaryKey": false,
+                      "GUID": "73dc29c6-58c8-4084-bead-c578ef62ef4a",
+                      "required": true,
+                      "sample": "Vivienda con espacio seguro"
+                    },
+                    {
+                      "code": "",
+                      "name": "cumple",
+                      "isActivated": true,
+                      "type": "boolean",
+                      "primaryKey": false,
+                      "GUID": "7fae4a7f-5f01-494e-a523-9de098c7bbc5",
+                      "required": true,
+                      "sample": true
+                    }
+                  ],
+                  "additionalProperties": true,
+                  "GUID": "c041e8e2-1325-4a5b-b1ba-440ef834805c",
+                  "arrayItem": true
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "f7fd4641-7f1b-413d-8f17-fdde22eb2bc5",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "puntaje",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 0,
+              "maximum": 100,
+              "primaryKey": false,
+              "GUID": "e7267b29-80dd-4109-94a1-ace2249ca8d5",
+              "required": true,
+              "sample": 99
+            },
+            {
+              "code": "",
+              "name": "resultado",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "APTO",
+                "OBSERVADO",
+                "NO_APTO"
+              ],
+              "primaryKey": false,
+              "GUID": "246a5d26-bfca-4d1b-8541-ce4da1b316b5",
+              "required": true,
+              "sample": "APTO"
+            },
+            {
+              "code": "",
+              "name": "observaciones",
+              "isActivated": true,
+              "type": "string",
+              "primaryKey": false,
+              "GUID": "484f6b75-38c4-436a-99c4-8662fcdfd22d",
+              "required": false,
+              "sample": "Se aprobó con compromiso de mejorar las condiciones observadas"
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "855cf63c-6887-4433-bb3f-4212cb4580e6",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "adopcion",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "id_adopcion",
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "integer32",
+              "minimum": 1,
+              "primaryKey": false,
+              "GUID": "354aeab0-7f5d-4d45-8d52-55a87359df55",
+              "required": true,
+              "sample": 30
+            },
+            {
+              "code": "",
+              "name": "fecha_adopcion",
+              "isActivated": true,
+              "type": "date",
+              "primaryKey": false,
+              "GUID": "86f7ed47-51b0-4bf8-b3f6-d777f7181b55",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "fecha_entrega",
+              "isActivated": true,
+              "type": "date",
+              "primaryKey": false,
+              "GUID": "78d847b6-d776-4143-aa9f-8787506eb05e",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "numero_contrato",
+              "isActivated": true,
+              "type": "string",
+              "pattern": "^CT-[0-9]{4}-[0-9]{4}$",
+              "primaryKey": false,
+              "GUID": "13e7e8da-b8a7-4696-b899-c13e25778801",
+              "required": true,
+              "sample": "CT-2025-0030"
+            },
+            {
+              "code": "",
+              "name": "estado",
+              "isActivated": true,
+              "type": "string",
+              "enum": [
+                "VIGENTE",
+                "DEVUELTA",
+                "REVOCADA"
+              ],
+              "primaryKey": false,
+              "GUID": "7f584884-6340-4995-a147-e96c58bf274a",
+              "required": true,
+              "sample": "VIGENTE"
+            },
+            {
+              "code": "",
+              "name": "seguimientos",
+              "isActivated": true,
+              "type": "array",
+              "properties": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "document",
+                  "properties": [
+                    {
+                      "code": "",
+                      "name": "id_seguimiento",
+                      "isActivated": true,
+                      "type": "numeric",
+                      "mode": "integer32",
+                      "minimum": 1,
+                      "primaryKey": false,
+                      "GUID": "b731e345-112a-4c01-a04e-1cc4383d9887",
+                      "required": true,
+                      "sample": 1,
+                      "childRelationships": [
+                        "3ec434bd-42c5-44b5-b202-daf30c816013"
+                      ]
+                    },
+                    {
+                      "code": "",
+                      "name": "fecha_programada",
+                      "isActivated": true,
+                      "type": "date",
+                      "primaryKey": false,
+                      "GUID": "5b9f3527-baa6-4d8a-b345-a710bc8d52cb",
+                      "required": true
+                    },
+                    {
+                      "code": "",
+                      "name": "fecha_reporte",
+                      "isActivated": true,
+                      "type": "date",
+                      "primaryKey": false,
+                      "GUID": "504aeb22-b7e9-4952-a66c-d50272ac8f44",
+                      "required": false
+                    },
+                    {
+                      "code": "",
+                      "name": "estado",
+                      "isActivated": true,
+                      "type": "string",
+                      "enum": [
+                        "PENDIENTE",
+                        "COMPLETADO",
+                        "VENCIDO"
+                      ],
+                      "primaryKey": false,
+                      "GUID": "56641e03-8f4b-441e-ab0c-6c652a0fb6ae",
+                      "required": true,
+                      "sample": "COMPLETADO"
+                    },
+                    {
+                      "code": "",
+                      "name": "estado_salud",
+                      "isActivated": true,
+                      "type": "string",
+                      "enum": [
+                        "EXCELENTE",
+                        "BUENO",
+                        "REGULAR",
+                        "MALO"
+                      ],
+                      "primaryKey": false,
+                      "GUID": "d4d451f6-3ae4-49c0-8262-6fb73e4287a0",
+                      "required": false,
+                      "sample": "BUENO"
+                    },
+                    {
+                      "code": "",
+                      "name": "puntaje_bienestar",
+                      "isActivated": true,
+                      "type": "numeric",
+                      "mode": "integer32",
+                      "minimum": 1,
+                      "maximum": 5,
+                      "primaryKey": false,
+                      "GUID": "a2c67d3d-f186-470a-b174-849811c5fd91",
+                      "required": false,
+                      "sample": 4
+                    },
+                    {
+                      "code": "",
+                      "name": "observaciones",
+                      "isActivated": true,
+                      "type": "string",
+                      "primaryKey": false,
+                      "GUID": "54875e63-bfd9-4e54-a16c-099af2e07135",
+                      "required": false,
+                      "sample": "Mascota adaptada al nuevo hogar"
+                    },
+                    {
+                      "code": "",
+                      "name": "encuesta",
+                      "isActivated": true,
+                      "type": "document",
+                      "properties": [
+                        {
+                          "code": "",
+                          "name": "version_formulario",
+                          "isActivated": true,
+                          "type": "numeric",
+                          "mode": "integer32",
+                          "minimum": 1,
+                          "primaryKey": false,
+                          "GUID": "5a444f6b-9653-4a2a-8076-25ae9bbfb72d",
+                          "required": true,
+                          "sample": 2
+                        },
+                        {
+                          "code": "",
+                          "name": "respuestas",
+                          "isActivated": true,
+                          "type": "array",
+                          "properties": [
+                            {
+                              "hackoladeMeta": {},
+                              "isActivated": true,
+                              "type": "document",
+                              "properties": [
+                                {
+                                  "code": "",
+                                  "name": "clave",
+                                  "isActivated": true,
+                                  "type": "string",
+                                  "primaryKey": false,
+                                  "GUID": "5e3c8f8f-6449-4b98-9083-134d356e658f",
+                                  "required": true,
+                                  "sample": "espacio_vivienda"
+                                },
+                                {
+                                  "code": "",
+                                  "name": "pregunta",
+                                  "isActivated": true,
+                                  "type": "string",
+                                  "primaryKey": false,
+                                  "GUID": "a59c9025-10dd-4e25-b5ba-f2be9cdefea9",
+                                  "required": true,
+                                  "sample": "Tipo de espacio donde vive"
+                                },
+                                {
+                                  "code": "",
+                                  "name": "tipo",
+                                  "isActivated": true,
+                                  "type": "string",
+                                  "enum": [
+                                    "SI_NO",
+                                    "ESCALA",
+                                    "TEXTO",
+                                    "OPCION"
+                                  ],
+                                  "primaryKey": false,
+                                  "GUID": "5ab73d22-e107-4d15-b9f1-5e92699f616d",
+                                  "required": true,
+                                  "sample": "OPCION"
+                                },
+                                {
+                                  "code": "",
+                                  "name": "valor",
+                                  "isActivated": true,
+                                  "type": "multiple",
+                                  "multipleTypes": [
+                                    {
+                                      "hackoladeMeta": {},
+                                      "isActivated": true,
+                                      "type": "string",
+                                      "GUID": "c6d0730d-c2e4-42f7-90c5-22aa0dbf6cbe",
+                                      "primaryKey": false
+                                    },
+                                    {
+                                      "hackoladeMeta": {},
+                                      "isActivated": true,
+                                      "type": "numeric",
+                                      "GUID": "96ab839e-b645-406f-ae4c-ea55324e63cb",
+                                      "primaryKey": false
+                                    }
+                                  ],
+                                  "primaryKey": false,
+                                  "GUID": "5d82ed3d-47a4-444c-a654-a111eea9072e",
+                                  "required": true,
+                                  "sample": "DEPARTAMENTO"
+                                }
+                              ],
+                              "additionalProperties": true,
+                              "GUID": "5bdeb9b2-bc00-415c-980a-3286bf00e4d6",
+                              "arrayItem": true
+                            }
+                          ],
+                          "additionalItems": true,
+                          "minItems": 1,
+                          "primaryKey": false,
+                          "GUID": "74050664-db22-49d6-8e1c-74304bb168ca",
+                          "required": true
+                        },
+                        {
+                          "code": "",
+                          "name": "fotos",
+                          "isActivated": true,
+                          "type": "array",
+                          "properties": [
+                            {
+                              "hackoladeMeta": {},
+                              "isActivated": true,
+                              "type": "string",
+                              "GUID": "2b73ff1b-93e2-4cdd-9b83-45fd23c844e5",
+                              "arrayItem": true,
+                              "pattern": "^https://",
+                              "sample": "https://storage.huellitas.pe/seguimiento/66a000000000000000000001-1.jpg"
+                            }
+                          ],
+                          "additionalItems": true,
+                          "maxItems": 10,
+                          "primaryKey": false,
+                          "GUID": "a5ca968d-1229-492e-b9b4-3ea145d2ae6a",
+                          "required": true
+                        }
+                      ],
+                      "additionalProperties": true,
+                      "primaryKey": false,
+                      "GUID": "d070cb88-ebc8-4134-ba0f-d329bd1486e7",
+                      "required": false
+                    }
+                  ],
+                  "additionalProperties": true,
+                  "GUID": "db2b93b0-fccb-4d71-bad1-b6a6f8dfbece",
+                  "arrayItem": true
+                }
+              ],
+              "additionalItems": true,
+              "primaryKey": false,
+              "GUID": "96e30537-8d44-4ee4-9807-e1ba056b7a2f",
+              "required": true
+            }
+          ],
+          "additionalProperties": true,
+          "primaryKey": false,
+          "GUID": "95dc8643-1743-4469-96aa-76bc3331268c",
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "8e96b368-382c-4079-9103-9093f3a82a45",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "8f9b65f3-9dc8-40b7-b69d-08733d769320",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "e8193306-1a2f-46fc-b97a-cc089da34f42"
+        },
+        {
+          "key": [
+            {
+              "keyId": "ca309c65-6761-4487-8415-0a391f0df83c",
+              "type": "ascending"
+            },
+            {
+              "keyId": "4c08990a-2df6-45b7-ad2b-6841b4034a49",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_solicitud_animal_estado",
+          "GUID": "ccd285b7-0a89-4453-b9c3-5b40f60fe8ee"
+        },
+        {
+          "key": [
+            {
+              "keyId": "b731e345-112a-4c01-a04e-1cc4383d9887",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_solicitud_seguimiento",
+          "GUID": "3afb6ce3-cd36-46cb-a02d-e6adee6a4b2e"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    },
+    {
+      "collectionName": "veterinarios",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "_id",
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "integer32",
+          "minimum": 1,
+          "description": "PK de veterinario",
+          "primaryKey": true,
+          "GUID": "515e08ac-fac4-40ab-bdd8-32db18602ba3",
+          "required": true,
+          "sample": 20,
+          "childRelationships": [
+            "e8cf90ba-9be4-4b2d-b8cf-cbbc2d6ea30a"
+          ]
+        },
+        {
+          "code": "",
+          "name": "documento_identidad",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[0-9]{8}$",
+          "primaryKey": false,
+          "GUID": "d7f9ef48-333d-4ddc-acd0-3fb38bd58018",
+          "required": true,
+          "sample": "41062620"
+        },
+        {
+          "code": "",
+          "name": "nombres",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "e1e08273-c907-4d53-bc8e-e3bf1b7a2c0e",
+          "required": true,
+          "sample": "Daniela"
+        },
+        {
+          "code": "",
+          "name": "apellidos",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "f92404aa-d44f-45ad-8674-cf2f960150b8",
+          "required": true,
+          "sample": "Díaz Cárdenas"
+        },
+        {
+          "code": "",
+          "name": "correo",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^[^@]+@[^@]+$",
+          "primaryKey": false,
+          "GUID": "15b793f7-63d1-4e35-8f05-651baef17893",
+          "required": true,
+          "sample": "vet20@vetsf.pe"
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^9[0-9]{8}$",
+          "primaryKey": false,
+          "GUID": "43295015-ad97-4f6c-8e7c-c6489b6e723d",
+          "required": true,
+          "sample": "963000020"
+        },
+        {
+          "code": "",
+          "name": "colegiatura",
+          "isActivated": true,
+          "type": "string",
+          "pattern": "^CMVP-[0-9]{5}$",
+          "primaryKey": false,
+          "GUID": "6d996324-6742-41a3-b1c4-5f76fc346e4b",
+          "required": true,
+          "sample": "CMVP-10220"
+        },
+        {
+          "code": "",
+          "name": "especialidades",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "id_especialidad",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "primaryKey": false,
+                  "GUID": "1ef93fe0-7956-4710-9191-8148373dfe4d",
+                  "required": true,
+                  "sample": 1
+                },
+                {
+                  "code": "",
+                  "name": "nombre",
+                  "isActivated": true,
+                  "type": "string",
+                  "primaryKey": false,
+                  "GUID": "ef491442-b747-4c0d-95ca-3b1861d97b8e",
+                  "required": true,
+                  "sample": "Medicina interna"
+                },
+                {
+                  "code": "",
+                  "name": "fecha_acreditacion",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "2bb92331-1b83-4fac-acf0-0d4bd17fb83c",
+                  "required": true
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "a427689f-e18a-4c23-b2d5-0082ad074e59",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "GUID": "03c18807-efcb-4e34-9c32-ddd6c2726d0e",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "afiliaciones",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "id_clinica",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "integer32",
+                  "minimum": 1,
+                  "description": "Referencia a clinicas",
+                  "primaryKey": false,
+                  "GUID": "145dbfe2-c2ff-493d-81a7-add9dbc84344",
+                  "required": true,
+                  "sample": 1,
+                  "relationshipType": "Foreign Key",
+                  "foreignCollection": "f9999894-c165-481e-9101-c23d97c2d428",
+                  "foreignField": [
+                    "f9999894-c165-481e-9101-c23d97c2d428",
+                    "4a0da447-fe67-4a13-ac06-83c75a2ff069"
+                  ],
+                  "parentRelationship": "c90779d2-e979-474d-8c63-c5db9b8a02ea"
+                },
+                {
+                  "code": "",
+                  "name": "fecha_inicio",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "4000fca5-0869-4112-a3bf-cb052b8f9876",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "fecha_fin",
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "GUID": "7d9f5a2d-023d-4417-81b4-46d5de7c88a2",
+                  "required": false
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "b4f786e9-ddad-4516-ac3a-39c07d8b26ae",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "GUID": "d090c206-a8e1-42b8-8967-6ad5467db991",
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "1fc65700-7dfa-4738-bc92-0ee86abe1bfe",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "collectionUsers": [],
+      "indexes": [
+        {
+          "key": [
+            {
+              "keyId": "515e08ac-fac4-40ab-bdd8-32db18602ba3",
+              "type": "ascending"
+            }
+          ],
+          "name": "_id_",
+          "GUID": "84d2110c-4d70-466f-b572-400e6be45ac8"
+        },
+        {
+          "key": [
+            {
+              "keyId": "6d996324-6742-41a3-b1c4-5f76fc346e4b",
+              "type": "ascending"
+            }
+          ],
+          "name": "ux_veterinario_colegiatura",
+          "unique": true,
+          "GUID": "683c3d2e-e9dc-4936-8f08-b54c941326ba"
+        },
+        {
+          "key": [
+            {
+              "keyId": "145dbfe2-c2ff-493d-81a7-add9dbc84344",
+              "type": "ascending"
+            }
+          ],
+          "name": "ix_veterinario_clinica",
+          "GUID": "78dd2b1c-5581-4098-b6db-e597021335b7"
+        }
+      ],
+      "collation": {},
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+      "bucketId": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    }
+  ],
+  "buckets": [
+    {
+      "name": "trazhuella",
+      "type": "bucket",
+      "collectionIds": [
+        "5580d8ac-0235-4537-91a2-447d06746bcb",
+        "d30110e9-65af-4dde-a977-656973db2c9e",
+        "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+        "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+        "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+        "6781fa5c-817c-4071-8faf-3b131145899b",
+        "f9999894-c165-481e-9101-c23d97c2d428",
+        "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+        "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+        "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+        "b19827ac-1eb7-49ad-b01d-45294ba59010",
+        "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+        "aab79ad4-1f3d-4ced-8a6d-b00131b1404a"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+    }
+  ],
+  "views": [],
+  "relationships": [
+    {
+      "name": "animales_albergue",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+          "6485f3d0-2e17-4f16-b23a-105d7b1cfde0"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "45af22a1-2a31-43e1-b98d-c874a466fdb8",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+      "hackoladeStyles": {
+        "GUID": "3430c592-7b90-48e8-8813-2f3b36f5dc63",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2529.3333333333335,
+            "y": 2364
+          },
+          {
+            "x": 2529.3333333333335,
+            "y": 2087
+          },
+          {
+            "x": 2491,
+            "y": 2087
+          },
+          {
+            "x": 2491,
+            "y": 1810
+          }
+        ],
+        "sides": [
+          "top",
+          "bottom"
+        ]
+      }
+    },
+    {
+      "name": "animales_administrador",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "291295bf-8687-4f3a-aec4-e1358d50b694",
+          "2f6526cb-29dc-47f1-8904-fb51734666aa",
+          "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+          "6c9af958-65c3-4f6e-89e5-5721782f7fc3"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "72d7fa43-f967-4cb6-9026-30f7ba7ba683",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+      "hackoladeStyles": {
+        "GUID": "ac4b2eb7-dcef-4603-b13a-a1ca39b6c673",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2644.6666666666665,
+            "y": 2364
+          },
+          {
+            "x": 2644.6666666666665,
+            "y": 2087
+          },
+          {
+            "x": 2579.5,
+            "y": 2087
+          },
+          {
+            "x": 2579.5,
+            "y": 1810
+          }
+        ],
+        "sides": [
+          "top",
+          "bottom"
+        ]
+      }
+    },
+    {
+      "name": "albergues_convenio_clinica",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "f9999894-c165-481e-9101-c23d97c2d428",
+          "4a0da447-fe67-4a13-ac06-83c75a2ff069"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "fbb221ed-10c9-4da5-8ef2-a3f56370aaa2",
+          "d034540a-3328-411c-a9af-4cc70a026b2c",
+          "636fb762-f7c6-40e3-bc4c-3e9200d94d51"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "bb8974ae-cd93-4540-bf47-3a855bdf2c9c",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "f9999894-c165-481e-9101-c23d97c2d428",
+      "childCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "hackoladeStyles": {
+        "GUID": "19016f07-ea35-4e7b-9833-ab153b871bfe",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2314,
+            "y": 1753.4285714285716
+          },
+          {
+            "x": 2085,
+            "y": 1753.4285714285716
+          },
+          {
+            "x": 2085,
+            "y": 2562
+          },
+          {
+            "x": 1856,
+            "y": 2562
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "veterinarios_afiliacion_clinica",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "f9999894-c165-481e-9101-c23d97c2d428",
+          "4a0da447-fe67-4a13-ac06-83c75a2ff069"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+          "d090c206-a8e1-42b8-8967-6ad5467db991",
+          "b4f786e9-ddad-4516-ac3a-39c07d8b26ae",
+          "145dbfe2-c2ff-493d-81a7-add9dbc84344"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "c90779d2-e979-474d-8c63-c5db9b8a02ea",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "f9999894-c165-481e-9101-c23d97c2d428",
+      "childCollection": "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+      "hackoladeStyles": {
+        "GUID": "fc03e2a0-bcb6-4c6f-a511-6e03bbea331f",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1549,
+            "y": 2742
+          },
+          {
+            "x": 1581.5,
+            "y": 2742
+          },
+          {
+            "x": 1581.5,
+            "y": 2586
+          },
+          {
+            "x": 1614,
+            "y": 2586
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "atenciones_animal",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+          "a3572947-d51b-43d5-b609-8329f0a660a4"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+          "c776a5eb-9123-44d3-bcf4-3526b804e0cf"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "848383cc-df05-42d5-b7b0-211a7030e9d2",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+      "childCollection": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+      "hackoladeStyles": {
+        "GUID": "d9f00b31-c833-459b-ac04-183c3eff82ad",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2324,
+            "y": 2260
+          },
+          {
+            "x": 2369,
+            "y": 2260
+          },
+          {
+            "x": 2369,
+            "y": 2832
+          },
+          {
+            "x": 2414,
+            "y": 2832
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "atenciones_clinica",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "f9999894-c165-481e-9101-c23d97c2d428",
+          "4a0da447-fe67-4a13-ac06-83c75a2ff069"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+          "c58cd9d5-c668-436c-9ae1-9760482a12c4"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "8bd75abb-beba-425c-8751-4f97ecdf3294",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "f9999894-c165-481e-9101-c23d97c2d428",
+      "childCollection": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+      "hackoladeStyles": {
+        "GUID": "c46cb072-943f-46fa-bc67-afa3836d375f",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1914,
+            "y": 2260
+          },
+          {
+            "x": 1885,
+            "y": 2260
+          },
+          {
+            "x": 1885,
+            "y": 2610
+          },
+          {
+            "x": 1856,
+            "y": 2610
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "atenciones_veterinario",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+          "515e08ac-fac4-40ab-bdd8-32db18602ba3"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+          "b4beb4d5-374b-46a2-8bc6-b4a28782473a"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "e8cf90ba-9be4-4b2d-b8cf-cbbc2d6ea30a",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+      "childCollection": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+      "hackoladeStyles": {
+        "GUID": "414acb08-478a-4edd-a2fa-7f4c4837812d",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1914,
+            "y": 2458
+          },
+          {
+            "x": 1731.5,
+            "y": 2458
+          },
+          {
+            "x": 1731.5,
+            "y": 2628
+          },
+          {
+            "x": 1549,
+            "y": 2628
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "solicitudes_animal",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+          "a3572947-d51b-43d5-b609-8329f0a660a4"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+          "ca309c65-6761-4487-8415-0a391f0df83c"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "834d80d0-3eac-4fa1-83a5-0e193cecb379",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+      "childCollection": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+      "hackoladeStyles": {
+        "GUID": "755c0cf7-a583-4523-9080-354313db7340",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1841,
+            "y": 2214
+          },
+          {
+            "x": 2127.5,
+            "y": 2214
+          },
+          {
+            "x": 2127.5,
+            "y": 2598
+          },
+          {
+            "x": 2414,
+            "y": 2598
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "solicitudes_adoptante",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "5580d8ac-0235-4537-91a2-447d06746bcb",
+          "8399e986-900c-4a57-867f-3140d5186ccc"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+          "e0f1415d-07d8-4c1d-a6b0-08644d6993ee"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "6d7adf04-91b1-43ea-9f35-1c72c134a19f",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "5580d8ac-0235-4537-91a2-447d06746bcb",
+      "childCollection": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+      "hackoladeStyles": {
+        "GUID": "a9e798a2-5120-4659-a5e2-d53599f6400e",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1841,
+            "y": 1714
+          },
+          {
+            "x": 1877.5,
+            "y": 1714
+          },
+          {
+            "x": 1877.5,
+            "y": 1372
+          },
+          {
+            "x": 1914,
+            "y": 1372
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "solicitudes_evaluador",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "291295bf-8687-4f3a-aec4-e1358d50b694",
+          "2f6526cb-29dc-47f1-8904-fb51734666aa",
+          "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+          "59541de0-ae36-4db6-8080-7dffc6232c43"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "d8835535-bf73-479f-b839-d841854a6f5c",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+      "hackoladeStyles": {
+        "GUID": "ed97544a-d36f-40cd-93c4-15245e7a2385",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1841,
+            "y": 1964
+          },
+          {
+            "x": 2077.5,
+            "y": 1964
+          },
+          {
+            "x": 2077.5,
+            "y": 1640.2857142857142
+          },
+          {
+            "x": 2314,
+            "y": 1640.2857142857142
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "alertas_tratamiento",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+          "8fb4ae37-7f8a-4d34-b7c4-4301886b6708",
+          "fcbbdecb-efa2-4235-85ae-f9f3f22df45b",
+          "bf24015d-97cc-42ef-91ea-0265f8ace8a9",
+          "73d182ef-9c1f-4903-8c72-fb8f69f1df01",
+          "831e2ed3-b774-4960-b0c0-8b0eeb7949b8"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+          "c2233d82-6de6-45e5-a8c7-34c693ad8383",
+          "fb1ecfb4-6433-4e6e-a66e-60e2ea593d44"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "0a0d3a6e-94f0-4719-90f5-7f26c0b91e0d",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+      "childCollection": "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+      "hackoladeStyles": {
+        "GUID": "f16d266a-bddd-4320-9f15-289e6cbb886d",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1393,
+            "y": 1524.8
+          },
+          {
+            "x": 1653.5,
+            "y": 1524.8
+          },
+          {
+            "x": 1653.5,
+            "y": 2062
+          },
+          {
+            "x": 1914,
+            "y": 2062
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "alertas_seguimiento",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+          "95dc8643-1743-4469-96aa-76bc3331268c",
+          "96e30537-8d44-4ee4-9807-e1ba056b7a2f",
+          "db2b93b0-fccb-4d71-bad1-b6a6f8dfbece",
+          "b731e345-112a-4c01-a04e-1cc4383d9887"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+          "c2233d82-6de6-45e5-a8c7-34c693ad8383",
+          "524eddf2-6181-4079-84b6-2745a3578f51"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "3ec434bd-42c5-44b5-b202-daf30c816013",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+      "childCollection": "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+      "hackoladeStyles": {
+        "GUID": "4f8e1132-3154-4da5-bc70-9c24eddc791f",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1393,
+            "y": 1409.6
+          },
+          {
+            "x": 1428.5,
+            "y": 1409.6
+          },
+          {
+            "x": 1428.5,
+            "y": 1964
+          },
+          {
+            "x": 1464,
+            "y": 1964
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "alertas_adoptante",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "5580d8ac-0235-4537-91a2-447d06746bcb",
+          "8399e986-900c-4a57-867f-3140d5186ccc"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+          "9eb00083-8cb8-42f8-9543-d1011666bffe",
+          "94d3e354-f532-4395-bb9f-ecef2f0f30e2"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "2f4913f3-4006-41e9-a1f7-536bbac79abe",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "5580d8ac-0235-4537-91a2-447d06746bcb",
+      "childCollection": "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+      "hackoladeStyles": {
+        "GUID": "762a5d16-399d-4e31-aef8-98938c97f011",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1393,
+            "y": 1179.2
+          },
+          {
+            "x": 1653.5,
+            "y": 1179.2
+          },
+          {
+            "x": 1653.5,
+            "y": 1318
+          },
+          {
+            "x": 1914,
+            "y": 1318
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "alertas_administrador",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "291295bf-8687-4f3a-aec4-e1358d50b694",
+          "2f6526cb-29dc-47f1-8904-fb51734666aa",
+          "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+          "9eb00083-8cb8-42f8-9543-d1011666bffe",
+          "2b3f2eab-db99-4f05-8d99-80edd0927565"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "2e66657b-0fd2-4f83-8543-99ba14713627",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+      "hackoladeStyles": {
+        "GUID": "66e7c8bd-aeec-462b-8edb-ce6555422e24",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1393,
+            "y": 1294.4
+          },
+          {
+            "x": 1853.5,
+            "y": 1294.4
+          },
+          {
+            "x": 1853.5,
+            "y": 1470.5714285714287
+          },
+          {
+            "x": 2314,
+            "y": 1470.5714285714287
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "donaciones_albergue",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+          "43892c39-da10-458b-82f7-461b47257ac4"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "eba71c0c-5c91-4d85-9ecf-c5fc63f86f75",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+      "hackoladeStyles": {
+        "GUID": "80db060e-7691-473f-83bd-6e2bbc3b9ace",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2582,
+            "y": 1914
+          },
+          {
+            "x": 2582,
+            "y": 1862
+          },
+          {
+            "x": 2402.5,
+            "y": 1862
+          },
+          {
+            "x": 2402.5,
+            "y": 1810
+          }
+        ],
+        "sides": [
+          "top",
+          "bottom"
+        ]
+      }
+    },
+    {
+      "name": "donaciones_donante",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+          "e8ba5192-9a73-47d0-8a82-399e75d4ebbf"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+          "b3223c02-ed89-4dfd-b339-d0ccb9eda3f8"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "0a02803d-4cf3-432f-ade2-c5dbce09946d",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+      "childCollection": "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+      "hackoladeStyles": {
+        "GUID": "62f62129-a38a-4ac1-b38c-82faa495b762",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2414,
+            "y": 2112
+          },
+          {
+            "x": 2121,
+            "y": 2112
+          },
+          {
+            "x": 2121,
+            "y": 1336
+          },
+          {
+            "x": 1828,
+            "y": 1336
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "gastos_albergue",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+          "964ea785-6a27-490c-9c1a-a6685600cf8a"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "1adf5633-b163-4f07-a0b6-6df0a1f3b241",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+      "hackoladeStyles": {
+        "GUID": "5879a876-d0e0-48a2-97e6-b3347ebe0bd9",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2260,
+            "y": 1610
+          },
+          {
+            "x": 2287,
+            "y": 1610
+          },
+          {
+            "x": 2287,
+            "y": 1527.142857142857
+          },
+          {
+            "x": 2314,
+            "y": 1527.142857142857
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "gastos_administrador",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "291295bf-8687-4f3a-aec4-e1358d50b694",
+          "2f6526cb-29dc-47f1-8904-fb51734666aa",
+          "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+          "ff916f69-2cbe-4349-ba90-a10a087c4452"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "acfafbe7-8415-467a-a048-82c451e1e297",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+      "hackoladeStyles": {
+        "GUID": "53aa8d5b-0892-484d-a73f-d14934039192",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2260,
+            "y": 1706
+          },
+          {
+            "x": 2287,
+            "y": 1706
+          },
+          {
+            "x": 2287,
+            "y": 1583.7142857142858
+          },
+          {
+            "x": 2314,
+            "y": 1583.7142857142858
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "reportes_albergue",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "5f330679-45e5-4aaa-be51-4ed77a8cbf7e"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "b19827ac-1eb7-49ad-b01d-45294ba59010",
+          "bf90be05-697b-423e-914a-5427c30d0d80"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "933d88c9-252b-4c92-9528-6e1600423e1d",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "b19827ac-1eb7-49ad-b01d-45294ba59010",
+      "hackoladeStyles": {
+        "GUID": "afdde464-b597-44d4-8095-60bfe9e1c127",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1379,
+            "y": 2002
+          },
+          {
+            "x": 1846.5,
+            "y": 2002
+          },
+          {
+            "x": 1846.5,
+            "y": 1696.857142857143
+          },
+          {
+            "x": 2314,
+            "y": 1696.857142857143
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "reportes_donante",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+          "e8ba5192-9a73-47d0-8a82-399e75d4ebbf"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "b19827ac-1eb7-49ad-b01d-45294ba59010",
+          "f2a42e6f-d8d7-4887-8d8c-8b11d48eb033"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "6d2fc7f7-78f7-4fdc-b961-a4c700a00ee1",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+      "childCollection": "b19827ac-1eb7-49ad-b01d-45294ba59010",
+      "hackoladeStyles": {
+        "GUID": "3c0aa7d7-5e68-4d68-9918-d642b1a5d6dc",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1379,
+            "y": 1858
+          },
+          {
+            "x": 1446.5,
+            "y": 1858
+          },
+          {
+            "x": 1446.5,
+            "y": 1336
+          },
+          {
+            "x": 1514,
+            "y": 1336
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "reportes_gastos",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+          "8479d693-eabe-465c-9984-0c5a7952c7ab"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "b19827ac-1eb7-49ad-b01d-45294ba59010",
+          "1643f165-85a7-45ca-9f0a-6c46f3d91702",
+          "56fba3d3-b9c6-4e72-998b-80594359483c"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "efaa8df8-cef0-4a9b-926e-2cbf69141808",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+      "childCollection": "b19827ac-1eb7-49ad-b01d-45294ba59010",
+      "hackoladeStyles": {
+        "GUID": "892fdb79-f955-4ead-92de-e4b066b73465",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1379,
+            "y": 2146
+          },
+          {
+            "x": 1646.5,
+            "y": 2146
+          },
+          {
+            "x": 1646.5,
+            "y": 1658
+          },
+          {
+            "x": 1914,
+            "y": 1658
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "bitacora_administrador",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "d30110e9-65af-4dde-a977-656973db2c9e",
+          "291295bf-8687-4f3a-aec4-e1358d50b694",
+          "2f6526cb-29dc-47f1-8904-fb51734666aa",
+          "01a40625-058a-4c32-8ff0-9bc0dc55cd07"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "6781fa5c-817c-4071-8faf-3b131145899b",
+          "5b08e99f-0561-4b83-8235-9b839fc70ccb"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "393b3bfd-dea6-4c05-a119-28accb565547",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "d30110e9-65af-4dde-a977-656973db2c9e",
+      "childCollection": "6781fa5c-817c-4071-8faf-3b131145899b",
+      "hackoladeStyles": {
+        "GUID": "5ec8df98-00f2-4f2c-8a9c-c365d536b0f9",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 2707,
+            "y": 1326
+          },
+          {
+            "x": 2707,
+            "y": 1370
+          },
+          {
+            "x": 2491,
+            "y": 1370
+          },
+          {
+            "x": 2491,
+            "y": 1414
+          }
+        ],
+        "sides": [
+          "bottom",
+          "top"
+        ]
+      }
+    }
+  ],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa": "trazhuella",
+    "8399e986-900c-4a57-867f-3140d5186ccc": "_id",
+    "20364b48-06ff-4eff-9e9a-2c140c89e78e": "documento_identidad",
+    "1b8933c5-e11d-4842-987a-21001d0836b6": "nombres",
+    "7fd8a3bc-d1eb-4b2b-bfd2-7e907588043b": "apellidos",
+    "35ec3f72-d1dd-4a32-858f-007fdbf0c2b0": "correo",
+    "b43eb95d-a082-42f3-ac18-97732b43d2fa": "telefono",
+    "8cfda7ba-5f27-4565-b1e8-d549282d0ced": "distrito",
+    "5580d8ac-0235-4537-91a2-447d06746bcb": "adoptantes",
+    "5f330679-45e5-4aaa-be51-4ed77a8cbf7e": "_id",
+    "e1663100-3069-4107-8b60-0803b361bafc": "nombre",
+    "524f0252-e4ea-4c89-8fed-267e5b6e7066": "direccion",
+    "21f7eea9-d1c2-4496-912e-7ce6033e6a89": "distrito",
+    "5dc0a7df-500f-4a90-a260-e4ef2479450d": "telefono",
+    "7827398c-e566-4c03-8db5-5fe5a3fbbe61": "correo",
+    "b52fb0b7-6a48-432e-9bbb-41fc9c5ec1a2": "estado",
+    "291295bf-8687-4f3a-aec4-e1358d50b694": "administradores",
+    "01a40625-058a-4c32-8ff0-9bc0dc55cd07": "id_administrador",
+    "71c3741a-ab03-4ac8-b0a6-d24f5abb68d9": "documento_identidad",
+    "902220ce-c21d-4895-b50d-559d66a0684d": "nombres",
+    "47467da0-f0e7-4591-816b-df3610a01f4f": "apellidos",
+    "47263220-d984-4103-b8ee-717c6e1dd849": "correo",
+    "8f7d1808-55a7-4668-b9ca-4ff4002d330a": "telefono",
+    "e4d173d1-6a3c-49f7-9720-c57d0ca4c3e2": "fecha_registro",
+    "fbb221ed-10c9-4da5-8ef2-a3f56370aaa2": "convenios_clinica",
+    "636fb762-f7c6-40e3-bc4c-3e9200d94d51": "id_clinica",
+    "5ae915f1-cbb4-4757-9e53-a03d313bf27d": "fecha_convenio",
+    "d30110e9-65af-4dde-a977-656973db2c9e": "albergues",
+    "005e9b77-06f6-43cc-a45e-22792a0fd8b4": "_id",
+    "4aeeea32-5998-4f7f-b152-6a33056aa8e7": "tipo",
+    "574ce58f-cfd1-433c-bf7a-3f2b3801c593": "canal",
+    "3f907052-d190-4000-ab1a-d08a7762efc3": "mensaje",
+    "afdefa36-09df-4aab-95e4-cbadbe3abc13": "fecha_programada",
+    "e5666b54-c194-4b8c-b3ac-dcb439cbb9a9": "fecha_envio",
+    "d9993488-e34e-4e51-b4be-fd6afee078c9": "estado",
+    "c2233d82-6de6-45e5-a8c7-34c693ad8383": "origen",
+    "781cd059-e290-47d0-9480-4deb13c4b65d": "tipo",
+    "fb1ecfb4-6433-4e6e-a66e-60e2ea593d44": "id_tratamiento",
+    "524eddf2-6181-4079-84b6-2745a3578f51": "id_seguimiento",
+    "9eb00083-8cb8-42f8-9543-d1011666bffe": "destinatario",
+    "8ca7b3d3-ae1b-4cc6-b831-14afa5798414": "tipo",
+    "2b3f2eab-db99-4f05-8d99-80edd0927565": "id_administrador",
+    "94d3e354-f532-4395-bb9f-ecef2f0f30e2": "id_adoptante",
+    "e6436329-21a1-4caf-be0b-01f0545d6396": "correo",
+    "fda161e1-c386-4f0f-9490-57340de70f1e": "telefono",
+    "4c2fa0a8-55b3-4fe8-943e-6f200afcb138": "asunto",
+    "c9c3f642-25df-4671-876d-b65530e3079a": "plantilla",
+    "95d295b8-0c8e-4b17-9518-fb1ae11ee256": "intentos",
+    "7281e118-cd83-4e31-b54a-fb21f3ea0cbd": "numero",
+    "e99c9ec1-29ba-4c65-9c05-90536c148a03": "fecha",
+    "e430ead9-6ca2-4dc7-afa2-0d8ad57f95eb": "estado",
+    "364f325f-2602-43fe-9bb3-df7cc718e8e4": "proveedor",
+    "25623265-4360-4a67-ab85-03eed072a800": "codigo_respuesta",
+    "8729d0d5-3e35-479d-87a4-3d3d706a9bcb": "detalle",
+    "78d6521a-c2f7-4c62-b8e3-a1d1e17ccf46": "lectura",
+    "22797ed4-fe3f-4892-9fee-ce9962e430db": "leido",
+    "422e0084-ab1c-4155-9c4f-1d78520b3821": "fecha_lectura",
+    "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8": "alertas",
+    "a3572947-d51b-43d5-b609-8329f0a660a4": "_id",
+    "6485f3d0-2e17-4f16-b23a-105d7b1cfde0": "id_albergue",
+    "6c9af958-65c3-4f6e-89e5-5721782f7fc3": "id_administrador_registro",
+    "d1df3ed8-c3ad-4458-84bf-6a775b5bd274": "nombre",
+    "6a178708-ff19-4b8a-8bc7-3553ad66a7e1": "especie",
+    "296deeee-a416-4734-a376-6f7d2ae7c6ae": "id_especie",
+    "2f09b079-b36a-4ddc-9ee6-f6835e98df28": "nombre",
+    "a228db17-a5f5-4091-864e-d1d69398057a": "raza",
+    "7bda84bd-b21a-40c9-ae2e-81cf02c3ce71": "id_raza",
+    "1307d464-b86d-407f-8419-7e802d995426": "nombre",
+    "2edb2fbb-5767-4ea7-8d6e-db16d3cbd0d8": "fecha_nacimiento",
+    "f0bf45ac-4849-4aad-bf99-b5686d506cb5": "sexo",
+    "93530d6f-4f6a-4baa-82c8-dfe58c39ded4": "tamanio",
+    "3588417d-5f7c-477b-9513-1fc64ff011af": "color",
+    "ed84ebb6-05bc-443f-abe6-d117f38402e8": "temperamento",
+    "a814867f-212d-4a38-97b6-8c6058598a95": "peso_kg",
+    "f6c8c3b2-29d7-4989-add5-4772ed80f876": "fecha_ingreso",
+    "10035eb2-60bc-4874-a792-e65eee268544": "lugar_rescate",
+    "a6c3851c-c066-4a25-9e19-b18f7378c98f": "estado",
+    "18570753-7391-4170-9e38-b3e7ef45399f": "perfil_publico",
+    "d8f1d87a-6b45-40d7-abc6-2cfcc018bb0b": "publicado",
+    "74ff0a3c-e1e5-4aa6-bcc5-2cd00082073f": "historia",
+    "cb741cca-ffe3-4fa7-9d80-4c7a131ba4f5": "fotos",
+    "5c433e58-d81b-48d4-b127-e58759b69b04": "url",
+    "0bd9b835-6880-43ab-b61f-8b14cf0296ab": "principal",
+    "a76a08d8-aa51-43b2-b955-519c1a0a1688": "fecha",
+    "f350486c-08ea-4f18-85cc-472f3a2430de": "etiquetas",
+    "06816f20-bb9e-4111-ab1c-ade0802ffc9e": "compatibilidad",
+    "8fc30be8-f9b4-4942-9ed6-4ca8311ea9d5": "ninos",
+    "a6d2c425-9d78-47c1-9783-d2e10354ffc0": "perros",
+    "d57ff917-a07f-4b36-acc2-3baf83a1f108": "gatos",
+    "2776b2b5-7033-4203-9fe0-17cfad6ac336": "departamento",
+    "cbaeac2b-05cd-43cc-8147-7344a93f4f37": "visitas",
+    "6f34f613-d6c6-4b65-90a1-76cdc4b42d6f": "necesidades_especiales",
+    "28af1a56-c0a5-40e3-b1c5-40bf80d87205": "animales",
+    "48cf2103-4e4e-4861-8ca2-a733a851a0b0": "_id",
+    "c776a5eb-9123-44d3-bcf4-3526b804e0cf": "id_animal",
+    "c58cd9d5-c668-436c-9ae1-9760482a12c4": "id_clinica",
+    "b4beb4d5-374b-46a2-8bc6-b4a28782473a": "id_veterinario",
+    "dea23d62-bc4d-4689-89d4-034786ebdd16": "fecha",
+    "84efe70f-e6ba-4ea3-bcb3-7da596afa4f8": "motivo",
+    "d99fba6a-9445-4ae6-96d0-cc580831c245": "peso_kg",
+    "a2065603-3fa9-48e0-8157-864d2141341f": "triaje",
+    "c01e6c9e-266c-484b-9e42-951df11f2785": "temperatura_c",
+    "1682a070-9147-4db2-8423-43dbb086bdec": "frecuencia_cardiaca",
+    "7013fc6c-6e87-42f1-9d89-08eb99ad146c": "frecuencia_respiratoria",
+    "7b86fd36-035c-4e33-908f-84a306985614": "peso_kg",
+    "be46bf3f-c086-4bc2-8ee9-e80a9007227f": "condicion_corporal",
+    "c15f70c3-d579-4326-a2c7-3beaef7594d8": "mucosas",
+    "582f1aed-69b7-4435-adcc-dc7ed81e15cb": "adjuntos",
+    "a7820b44-5365-40e4-a206-324b505ed487": "tipo",
+    "4ac99dd0-b482-4ac9-a84f-8c501b7f17e2": "url",
+    "996da585-c01a-4a7a-83de-9382360e8929": "descripcion",
+    "8fb4ae37-7f8a-4d34-b7c4-4301886b6708": "diagnosticos",
+    "ecabe0a2-8c1c-4279-ab97-44b15dce84e2": "id_diagnostico",
+    "d4396616-a027-4fed-950a-82f3fac01012": "descripcion",
+    "2fb371f4-1696-4c26-ba69-95138bc63316": "fecha",
+    "e84f0a0e-72f3-49f2-b838-228b554b3346": "observaciones",
+    "bf24015d-97cc-42ef-91ea-0265f8ace8a9": "tratamientos",
+    "831e2ed3-b774-4960-b0c0-8b0eeb7949b8": "id_tratamiento",
+    "e7bcf80a-c391-4acc-b331-569001fa45ec": "tipo",
+    "bacb4e68-8787-425c-b024-482bbacc8414": "medicamento",
+    "e6bcf0ce-5b58-4125-bf4d-a5d1d6b5cfd3": "motivo",
+    "2e11c9bd-7532-4ecc-80a8-2b1a769c4a6b": "indicaciones",
+    "a0a0a095-6322-4bcf-9231-5f44fe0faaed": "fecha_inicio",
+    "5b9e11ba-035f-4a32-8ec5-0f42218f982f": "fecha_fin",
+    "fc5aa7f3-c25d-4d8b-b45f-1f1ec895a2e3": "fecha_proximo_control",
+    "80d39b46-443b-4968-99c0-fa4d5a938658": "observaciones",
+    "13e2d263-203f-4381-8fef-9040bc9c7175": "examenes",
+    "b681b229-2c9b-445e-b270-0c26a76f1847": "tipo",
+    "ddcf3d5a-a111-438c-a28e-faf913b24247": "resultado",
+    "0b9f0a64-0f0b-48b0-86c2-78cc7f8a0e8a": "fecha",
+    "70573426-c893-41f0-a7c4-d823101270d8": "archivo_url",
+    "9b7d7c07-7559-44cc-af79-69e42d5494a9": "atenciones",
+    "d5048fc3-2d9c-430a-933c-3747809cdacd": "_id",
+    "5b08e99f-0561-4b83-8235-9b839fc70ccb": "id_administrador",
+    "25f63d3a-eaf7-4026-bdf5-a066b6018f1a": "tabla_afectada",
+    "7d884465-3097-44b1-984d-8b2e4355db35": "id_registro",
+    "66f4d1b7-a350-462c-a1fc-d5db50826856": "accion",
+    "51cd3d4e-2494-4232-a73e-c7259c95667d": "fecha_hora",
+    "739c07b4-1789-484c-b88d-5a6f104b2ca2": "detalle",
+    "6781fa5c-817c-4071-8faf-3b131145899b": "bitacora_auditoria",
+    "4a0da447-fe67-4a13-ac06-83c75a2ff069": "_id",
+    "025f9b87-603a-4ea2-8a05-a18eec885fee": "nombre",
+    "03930953-3341-4842-9f22-01d9dcd8b584": "direccion",
+    "9bb57fbd-f119-49f8-a1bf-628f551f8702": "distrito",
+    "80a74aef-4d7e-41b7-8fb8-fa31a86ffff8": "telefono",
+    "23b09ab3-3565-4ec9-b0ed-8a859d1576d6": "correo",
+    "f9999894-c165-481e-9101-c23d97c2d428": "clinicas",
+    "051b56ba-9d58-4750-96ae-faea86dd31cf": "_id",
+    "43892c39-da10-458b-82f7-461b47257ac4": "id_albergue",
+    "b3223c02-ed89-4dfd-b339-d0ccb9eda3f8": "id_donante",
+    "588fbd2b-1326-466f-9bfc-1e632014f4a2": "fecha",
+    "55b0f9ad-ba80-4e82-bb5d-189e8b82835b": "tipo",
+    "e416e036-1059-4863-9f51-8303ecefd756": "medio_pago",
+    "a956450a-7336-40de-9e04-a03b6a910955": "monto",
+    "af390dba-5120-438e-9de1-1f8c48806862": "comprobante",
+    "8f64d27e-33d6-461a-844b-bf8796847f6e": "id_comprobante",
+    "c0929afa-d8b7-47cd-8943-dabc12ab40af": "tipo",
+    "4f749872-fcd7-46be-bed5-11bb1806de97": "numero",
+    "183ca476-41b0-4f73-8568-707238f2c401": "fecha_emision",
+    "b9a3bbad-168f-4360-b0fd-9011f82fec1f": "monto",
+    "8ec78ad8-ba0a-4755-8798-dbeaf159a533": "archivo_url",
+    "2354ed28-8e1a-4936-9538-1081ee3e13ac": "detalles",
+    "82f54187-e4c6-45eb-9e3b-739d12129fda": "id_detalle",
+    "c616e384-467e-4654-9fdf-b53c9b574615": "descripcion_bien",
+    "a51b5427-e86e-47dc-a487-8813620620c5": "cantidad",
+    "15a0a918-5d42-485b-9f50-c96b2524f7d5": "unidad",
+    "ed1f4784-21df-4139-b6c3-76462ec6dd18": "donaciones",
+    "e8ba5192-9a73-47d0-8a82-399e75d4ebbf": "_id",
+    "457b41bc-29b8-4d48-9958-a49d5d87b16e": "tipo",
+    "6982a3df-eb15-4b57-87f3-948630aa48d2": "documento_identidad",
+    "ec085d31-e38a-4e79-8279-647e9d53adb7": "nombre",
+    "15b6ba71-e566-4893-8cee-aea8ec43aa6f": "correo",
+    "2a2d1430-a156-4dfe-b516-226c0052031a": "telefono",
+    "20127d8e-2f9f-4118-9f6b-f04d52602a21": "donantes",
+    "8479d693-eabe-465c-9984-0c5a7952c7ab": "_id",
+    "964ea785-6a27-490c-9c1a-a6685600cf8a": "id_albergue",
+    "ff916f69-2cbe-4349-ba90-a10a087c4452": "id_administrador_registro",
+    "9deb8ab1-c2e9-481f-8f1c-c56ecb514442": "fecha",
+    "eaa4f008-497e-4f22-9d7f-0264eb8acaee": "categoria",
+    "170e171d-e1e8-450a-bb86-2791b385cdeb": "descripcion",
+    "1e27ff64-6453-4abb-9430-05fc80a5a363": "monto",
+    "dbe7a245-7c3a-4518-b793-c795cf46778a": "comprobante",
+    "62cdf64b-4f23-4f0d-8e24-ff80d5febe8f": "id_comprobante",
+    "02113494-3f11-459e-b095-7e9514665772": "tipo",
+    "2c920742-b1e6-443c-ba7b-a22c52c5530d": "numero",
+    "be9dd9c4-8e47-40e2-bdf6-f93ff75659de": "fecha_emision",
+    "d9c195d8-550a-4c81-bb53-a3782a8f6b06": "monto",
+    "27907c17-ecd5-49ab-91b8-b39217df35cb": "archivo_url",
+    "b8af9848-56f1-46e1-98bd-14ef00dfd82d": "gastos",
+    "c7e43ab2-f9be-4ec5-b428-e2c34db942e5": "_id",
+    "bf90be05-697b-423e-914a-5427c30d0d80": "id_albergue",
+    "2fb0fe12-31a2-40ec-a4f4-c3d31123c376": "fecha",
+    "39fea9a9-1e01-4a3e-b43b-27265ae9fd7b": "periodo_inicio",
+    "8198cd11-012c-4c51-b3f2-297ffd9d535f": "periodo_fin",
+    "f39cf452-25b5-45de-9a85-71a17195998a": "observacion",
+    "1643f165-85a7-45ca-9f0a-6c46f3d91702": "gastos",
+    "6c42e6db-1d23-408b-add6-62717470402f": "publicacion",
+    "9ba5fe98-e905-4678-877d-a8ead2a45fb6": "estado",
+    "124957a8-41f2-428a-819f-ca925f30d446": "fecha",
+    "b07237fd-64b5-4715-9e63-30a4c4f41fc6": "canales",
+    "f1d04c3d-ede7-439d-9572-4bf4b74e5c68": "interacciones",
+    "785e7db4-45d4-4099-a23b-05096be8817d": "vistas",
+    "4565d6a2-0806-44d4-84b8-74e5657d3e9e": "descargas",
+    "718c862b-8f4e-42e0-bba2-224e580204f7": "compartidos",
+    "d38cc71f-7409-4488-a89b-6cb2f1a3a7cb": "comentarios",
+    "1a4cd1a0-d3c2-41f0-be5e-751eda445e3d": "autor",
+    "48dcdb9c-66ec-4c39-bf01-5ced32b4282e": "texto",
+    "f2f55d73-ceea-4f19-9f7b-25497b27f418": "fecha",
+    "261f0cf7-ae21-44e4-8a80-b99d4ee7016d": "respondido",
+    "7cd560ce-bce4-4c41-8ff4-c63ff9da2a59": "id_donante",
+    "d94fdb40-3704-4b38-9b27-7b4755a84b10": "evidencias",
+    "0129e181-6b28-4a4e-a8ab-a6fbeeb41605": "id_gasto",
+    "da5a4c23-3dc8-4326-a47e-471a7ced1a2e": "tipo",
+    "e69ab079-aafc-410a-9759-a4b9c9f55de4": "url",
+    "f2a42e6f-d8d7-4887-8d8c-8b11d48eb033": "id_donante",
+    "b19827ac-1eb7-49ad-b01d-45294ba59010": "reportes",
+    "8f9b65f3-9dc8-40b7-b69d-08733d769320": "_id",
+    "ca309c65-6761-4487-8415-0a391f0df83c": "id_animal",
+    "e0f1415d-07d8-4c1d-a6b0-08644d6993ee": "id_adoptante",
+    "59541de0-ae36-4db6-8080-7dffc6232c43": "id_administrador_evaluador",
+    "4a02979d-9579-4344-9301-63e000869fd9": "fecha_solicitud",
+    "4c08990a-2df6-45b7-ad2b-6841b4034a49": "estado",
+    "01900618-81d2-4f92-a156-627743d4f10e": "motivo",
+    "152be415-2981-49db-b8fa-23a1e084009a": "fecha_resolucion",
+    "855cf63c-6887-4433-bb3f-4212cb4580e6": "evaluacion",
+    "51ac0925-0042-4ec0-87f4-662f6b670e1d": "vivienda",
+    "e6111ba1-9014-4639-9209-3ae5a29fbe41": "tipo",
+    "cbc55edc-0bbf-498b-986e-9548b1753065": "propia",
+    "60a60af6-1740-48fa-9d3d-d87b193b5404": "metros_cuadrados",
+    "fcafa10a-1fa9-4bfe-b93b-b579a736126b": "personas",
+    "4a885e2d-0983-419e-8456-3b621599c8f2": "experiencia",
+    "b9503ceb-52e2-4439-96eb-1bbe9b8b1d91": "tuvo_mascotas",
+    "26ac0b78-80d3-48c3-93bc-bfc77077f1db": "mascotas_actuales",
+    "bddb1fcb-7bed-43aa-9d29-e6a94a1d4717": "especie",
+    "cc45a818-489b-461d-b142-0dcc7e1c9bc2": "cantidad",
+    "1a65d701-83cc-4115-9671-ff4cad2faad2": "referencias",
+    "496b3466-ce29-4968-bd88-fcac4071a3ec": "nombre",
+    "51071c18-b32e-4624-a635-181719e0f002": "relacion",
+    "02e224c6-d00c-466d-955c-dc07f6ab678b": "telefono",
+    "f7fd4641-7f1b-413d-8f17-fdde22eb2bc5": "checklist",
+    "73dc29c6-58c8-4084-bead-c578ef62ef4a": "item",
+    "7fae4a7f-5f01-494e-a523-9de098c7bbc5": "cumple",
+    "e7267b29-80dd-4109-94a1-ace2249ca8d5": "puntaje",
+    "246a5d26-bfca-4d1b-8541-ce4da1b316b5": "resultado",
+    "484f6b75-38c4-436a-99c4-8662fcdfd22d": "observaciones",
+    "95dc8643-1743-4469-96aa-76bc3331268c": "adopcion",
+    "354aeab0-7f5d-4d45-8d52-55a87359df55": "id_adopcion",
+    "86f7ed47-51b0-4bf8-b3f6-d777f7181b55": "fecha_adopcion",
+    "78d847b6-d776-4143-aa9f-8787506eb05e": "fecha_entrega",
+    "13e7e8da-b8a7-4696-b899-c13e25778801": "numero_contrato",
+    "7f584884-6340-4995-a147-e96c58bf274a": "estado",
+    "96e30537-8d44-4ee4-9807-e1ba056b7a2f": "seguimientos",
+    "b731e345-112a-4c01-a04e-1cc4383d9887": "id_seguimiento",
+    "5b9f3527-baa6-4d8a-b345-a710bc8d52cb": "fecha_programada",
+    "504aeb22-b7e9-4952-a66c-d50272ac8f44": "fecha_reporte",
+    "56641e03-8f4b-441e-ab0c-6c652a0fb6ae": "estado",
+    "d4d451f6-3ae4-49c0-8262-6fb73e4287a0": "estado_salud",
+    "a2c67d3d-f186-470a-b174-849811c5fd91": "puntaje_bienestar",
+    "54875e63-bfd9-4e54-a16c-099af2e07135": "observaciones",
+    "d070cb88-ebc8-4134-ba0f-d329bd1486e7": "encuesta",
+    "5a444f6b-9653-4a2a-8076-25ae9bbfb72d": "version_formulario",
+    "74050664-db22-49d6-8e1c-74304bb168ca": "respuestas",
+    "5e3c8f8f-6449-4b98-9083-134d356e658f": "clave",
+    "a59c9025-10dd-4e25-b5ba-f2be9cdefea9": "pregunta",
+    "5ab73d22-e107-4d15-b9f1-5e92699f616d": "tipo",
+    "5d82ed3d-47a4-444c-a654-a111eea9072e": "valor",
+    "a5ca968d-1229-492e-b9b4-3ea145d2ae6a": "fotos",
+    "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d": "solicitudes_adopcion",
+    "515e08ac-fac4-40ab-bdd8-32db18602ba3": "_id",
+    "d7f9ef48-333d-4ddc-acd0-3fb38bd58018": "documento_identidad",
+    "e1e08273-c907-4d53-bc8e-e3bf1b7a2c0e": "nombres",
+    "f92404aa-d44f-45ad-8674-cf2f960150b8": "apellidos",
+    "15b793f7-63d1-4e35-8f05-651baef17893": "correo",
+    "43295015-ad97-4f6c-8e7c-c6489b6e723d": "telefono",
+    "6d996324-6742-41a3-b1c4-5f76fc346e4b": "colegiatura",
+    "03c18807-efcb-4e34-9c32-ddd6c2726d0e": "especialidades",
+    "1ef93fe0-7956-4710-9191-8148373dfe4d": "id_especialidad",
+    "ef491442-b747-4c0d-95ca-3b1861d97b8e": "nombre",
+    "2bb92331-1b83-4fac-acf0-0d4bd17fb83c": "fecha_acreditacion",
+    "d090c206-a8e1-42b8-8967-6ad5467db991": "afiliaciones",
+    "145dbfe2-c2ff-493d-81a7-add9dbc84344": "id_clinica",
+    "4000fca5-0869-4112-a3bf-cb052b8f9876": "fecha_inicio",
+    "7d9f5a2d-023d-4417-81b4-46d5de7c88a2": "fecha_fin",
+    "aab79ad4-1f3d-4ced-8a6d-b00131b1404a": "veterinarios",
+    "d21cc5b7-5719-4864-8026-7b7306d795e5": "animales_albergue",
+    "7667eb3a-ab7c-401d-a2c4-7984bf63edd0": "atenciones_animal",
+    "594f77e9-2e05-4f19-9036-d46af352ed3a": "atenciones_animal",
+    "dd1c88d3-5415-471b-84a4-5d52f831eaa7": "New Relationship"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "32935155-b191-4a6b-89e3-ca103a1254bc"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "67642748-c669-4be4-91ac-b4019324c552"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "c7e3f880-2543-4eaa-853e-1801d6f033cc"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v9.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-12-02T14:33:25.184Z",
+  "GUID": "db0edc22-4e23-4ece-b430-b82931899e27",
+  "isLineageEnabled": false,
+  "hackoladeMeta": {
+    "validationErrors": {
+      "modelName": false
+    }
+  },
+  "lastModifTS": "2026-12-02T14:38:44.518Z",
+  "persistenceSchemaVersion": "9",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "9.0.1"
+  },
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "5580d8ac-0235-4537-91a2-447d06746bcb",
+            "x": 1914,
+            "y": 1264,
+            "width": 314,
+            "height": 162,
+            "color": {}
+          },
+          {
+            "GUID": "d30110e9-65af-4dde-a977-656973db2c9e",
+            "x": 2314,
+            "y": 1414,
+            "width": 354,
+            "height": 396,
+            "color": {}
+          },
+          {
+            "GUID": "c8eaf5a5-371a-4bc6-bd41-98fcdf53fcb8",
+            "x": 1064,
+            "y": 1064,
+            "width": 329,
+            "height": 576,
+            "color": {}
+          },
+          {
+            "GUID": "28af1a56-c0a5-40e3-b1c5-40bf80d87205",
+            "x": 2414,
+            "y": 2364,
+            "width": 346,
+            "height": 702,
+            "color": {}
+          },
+          {
+            "GUID": "9b7d7c07-7559-44cc-af79-69e42d5494a9",
+            "x": 1914,
+            "y": 1864,
+            "width": 410,
+            "height": 792,
+            "color": {}
+          },
+          {
+            "GUID": "6781fa5c-817c-4071-8faf-3b131145899b",
+            "x": 2564,
+            "y": 1164,
+            "width": 286,
+            "height": 162,
+            "color": {}
+          },
+          {
+            "GUID": "f9999894-c165-481e-9101-c23d97c2d428",
+            "x": 1614,
+            "y": 2514,
+            "width": 242,
+            "height": 144,
+            "color": {}
+          },
+          {
+            "GUID": "ed1f4784-21df-4139-b6c3-76462ec6dd18",
+            "x": 2414,
+            "y": 1914,
+            "width": 336,
+            "height": 396,
+            "color": {}
+          },
+          {
+            "GUID": "20127d8e-2f9f-4118-9f6b-f04d52602a21",
+            "x": 1514,
+            "y": 1264,
+            "width": 314,
+            "height": 144,
+            "color": {}
+          },
+          {
+            "GUID": "b8af9848-56f1-46e1-98bd-14ef00dfd82d",
+            "x": 1914,
+            "y": 1514,
+            "width": 346,
+            "height": 288,
+            "color": {}
+          },
+          {
+            "GUID": "b19827ac-1eb7-49ad-b01d-45294ba59010",
+            "x": 1064,
+            "y": 1714,
+            "width": 315,
+            "height": 576,
+            "color": {}
+          },
+          {
+            "GUID": "9c8a947c-cd1f-4836-8c5c-f1d1ee0b4b8d",
+            "x": 1464,
+            "y": 1464,
+            "width": 377,
+            "height": 1000,
+            "color": {}
+          },
+          {
+            "GUID": "aab79ad4-1f3d-4ced-8a6d-b00131b1404a",
+            "x": 1214,
+            "y": 2514,
+            "width": 335,
+            "height": 342,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 1000,
+            "y": 1000,
+            "GUID": "c6980ba4-b4f7-4ab1-8a83-92c17baefaaa"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [],
+        "relationshipUpdateDisabled": false,
+        "displayOptions": {}
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}
