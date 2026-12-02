@@ -1,0 +1,512 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "id_administrador": {
+   "$numberInt": "1"
+  },
+  "tabla_afectada": "adopcion",
+  "id_registro": {
+   "$numberInt": "1"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-02-02T09:01:00Z"
+  },
+  "detalle": "Registro creado en adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "id_administrador": {
+   "$numberInt": "2"
+  },
+  "tabla_afectada": "donacion",
+  "id_registro": {
+   "$numberInt": "2"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-03-03T10:02:00Z"
+  },
+  "detalle": "Registro creado en donacion"
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "id_administrador": {
+   "$numberInt": "3"
+  },
+  "tabla_afectada": "gasto",
+  "id_registro": {
+   "$numberInt": "3"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-04-04T11:03:00Z"
+  },
+  "detalle": "Registro creado en gasto"
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "id_administrador": {
+   "$numberInt": "4"
+  },
+  "tabla_afectada": "solicitud_adopcion",
+  "id_registro": {
+   "$numberInt": "4"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-05-05T12:04:00Z"
+  },
+  "detalle": "Registro actualizado en solicitud_adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "id_administrador": {
+   "$numberInt": "5"
+  },
+  "tabla_afectada": "animal",
+  "id_registro": {
+   "$numberInt": "5"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-06-06T13:05:00Z"
+  },
+  "detalle": "Registro creado en animal"
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "id_administrador": {
+   "$numberInt": "6"
+  },
+  "tabla_afectada": "adopcion",
+  "id_registro": {
+   "$numberInt": "6"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-07-07T14:06:00Z"
+  },
+  "detalle": "Registro creado en adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "id_administrador": {
+   "$numberInt": "7"
+  },
+  "tabla_afectada": "donacion",
+  "id_registro": {
+   "$numberInt": "7"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-08-08T15:07:00Z"
+  },
+  "detalle": "Registro creado en donacion"
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "id_administrador": {
+   "$numberInt": "8"
+  },
+  "tabla_afectada": "gasto",
+  "id_registro": {
+   "$numberInt": "8"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-09-09T16:08:00Z"
+  },
+  "detalle": "Registro actualizado en gasto"
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "id_administrador": {
+   "$numberInt": "9"
+  },
+  "tabla_afectada": "solicitud_adopcion",
+  "id_registro": {
+   "$numberInt": "9"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-10-10T17:09:00Z"
+  },
+  "detalle": "Registro creado en solicitud_adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "id_administrador": {
+   "$numberInt": "10"
+  },
+  "tabla_afectada": "animal",
+  "id_registro": {
+   "$numberInt": "10"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-11-11T08:10:00Z"
+  },
+  "detalle": "Registro creado en animal"
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "id_administrador": {
+   "$numberInt": "11"
+  },
+  "tabla_afectada": "adopcion",
+  "id_registro": {
+   "$numberInt": "11"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-12-12T09:11:00Z"
+  },
+  "detalle": "Registro creado en adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "id_administrador": {
+   "$numberInt": "12"
+  },
+  "tabla_afectada": "donacion",
+  "id_registro": {
+   "$numberInt": "12"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-01-13T10:12:00Z"
+  },
+  "detalle": "Registro actualizado en donacion"
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "id_administrador": {
+   "$numberInt": "13"
+  },
+  "tabla_afectada": "gasto",
+  "id_registro": {
+   "$numberInt": "13"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-02-14T11:13:00Z"
+  },
+  "detalle": "Registro creado en gasto"
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "id_administrador": {
+   "$numberInt": "14"
+  },
+  "tabla_afectada": "solicitud_adopcion",
+  "id_registro": {
+   "$numberInt": "14"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-03-15T12:14:00Z"
+  },
+  "detalle": "Registro creado en solicitud_adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "id_administrador": {
+   "$numberInt": "15"
+  },
+  "tabla_afectada": "animal",
+  "id_registro": {
+   "$numberInt": "15"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-04-16T13:15:00Z"
+  },
+  "detalle": "Registro creado en animal"
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "id_administrador": {
+   "$numberInt": "16"
+  },
+  "tabla_afectada": "adopcion",
+  "id_registro": {
+   "$numberInt": "16"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-05-17T14:16:00Z"
+  },
+  "detalle": "Registro actualizado en adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "id_administrador": {
+   "$numberInt": "17"
+  },
+  "tabla_afectada": "donacion",
+  "id_registro": {
+   "$numberInt": "17"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-06-18T15:17:00Z"
+  },
+  "detalle": "Registro creado en donacion"
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "id_administrador": {
+   "$numberInt": "18"
+  },
+  "tabla_afectada": "gasto",
+  "id_registro": {
+   "$numberInt": "18"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-07-19T16:18:00Z"
+  },
+  "detalle": "Registro creado en gasto"
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "id_administrador": {
+   "$numberInt": "19"
+  },
+  "tabla_afectada": "solicitud_adopcion",
+  "id_registro": {
+   "$numberInt": "19"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-08-20T17:19:00Z"
+  },
+  "detalle": "Registro creado en solicitud_adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "id_administrador": {
+   "$numberInt": "20"
+  },
+  "tabla_afectada": "animal",
+  "id_registro": {
+   "$numberInt": "20"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-09-21T08:20:00Z"
+  },
+  "detalle": "Registro actualizado en animal"
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "id_administrador": {
+   "$numberInt": "1"
+  },
+  "tabla_afectada": "adopcion",
+  "id_registro": {
+   "$numberInt": "1"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-10-22T09:21:00Z"
+  },
+  "detalle": "Registro creado en adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "id_administrador": {
+   "$numberInt": "2"
+  },
+  "tabla_afectada": "donacion",
+  "id_registro": {
+   "$numberInt": "2"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-11-23T10:22:00Z"
+  },
+  "detalle": "Registro creado en donacion"
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "id_administrador": {
+   "$numberInt": "3"
+  },
+  "tabla_afectada": "gasto",
+  "id_registro": {
+   "$numberInt": "3"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-12-24T11:23:00Z"
+  },
+  "detalle": "Registro creado en gasto"
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "id_administrador": {
+   "$numberInt": "4"
+  },
+  "tabla_afectada": "solicitud_adopcion",
+  "id_registro": {
+   "$numberInt": "4"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-01-25T12:24:00Z"
+  },
+  "detalle": "Registro actualizado en solicitud_adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "id_administrador": {
+   "$numberInt": "5"
+  },
+  "tabla_afectada": "animal",
+  "id_registro": {
+   "$numberInt": "5"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-02-26T13:25:00Z"
+  },
+  "detalle": "Registro creado en animal"
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "id_administrador": {
+   "$numberInt": "6"
+  },
+  "tabla_afectada": "adopcion",
+  "id_registro": {
+   "$numberInt": "6"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-03-27T14:26:00Z"
+  },
+  "detalle": "Registro creado en adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "id_administrador": {
+   "$numberInt": "7"
+  },
+  "tabla_afectada": "donacion",
+  "id_registro": {
+   "$numberInt": "7"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-04-28T15:27:00Z"
+  },
+  "detalle": "Registro creado en donacion"
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "id_administrador": {
+   "$numberInt": "8"
+  },
+  "tabla_afectada": "gasto",
+  "id_registro": {
+   "$numberInt": "8"
+  },
+  "accion": "UPDATE",
+  "fecha_hora": {
+   "$date": "2025-05-01T16:28:00Z"
+  },
+  "detalle": "Registro actualizado en gasto"
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "id_administrador": {
+   "$numberInt": "9"
+  },
+  "tabla_afectada": "solicitud_adopcion",
+  "id_registro": {
+   "$numberInt": "9"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-06-02T17:29:00Z"
+  },
+  "detalle": "Registro creado en solicitud_adopcion"
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "id_administrador": {
+   "$numberInt": "10"
+  },
+  "tabla_afectada": "animal",
+  "id_registro": {
+   "$numberInt": "10"
+  },
+  "accion": "INSERT",
+  "fecha_hora": {
+   "$date": "2025-07-03T08:30:00Z"
+  },
+  "detalle": "Registro creado en animal"
+ }
+]

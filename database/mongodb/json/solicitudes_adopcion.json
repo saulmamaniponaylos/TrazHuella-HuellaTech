@@ -1,0 +1,4179 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "id_animal": {
+   "$numberInt": "1"
+  },
+  "id_adoptante": {
+   "$numberInt": "1"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "1"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-08T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-01-15T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "DEPARTAMENTO",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "75"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Luis Soto",
+     "relacion": "VETERINARIO",
+     "telefono": "940432459"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "81"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "1"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-01-15T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-01-18T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0001",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "1"
+     },
+     "fecha_programada": {
+      "$date": "2025-02-17T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-02-19T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "DEPARTAMENTO"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000001-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "id_animal": {
+   "$numberInt": "2"
+  },
+  "id_adoptante": {
+   "$numberInt": "2"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "2"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-11T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-01-18T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "DEPARTAMENTO",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "AMIGO",
+     "telefono": "923711300"
+    },
+    {
+     "nombre": "Luis Soto",
+     "relacion": "VETERINARIO",
+     "telefono": "936401454"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": false
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "82"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "2"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-01-18T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-01-21T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0002",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "2"
+     },
+     "fecha_programada": {
+      "$date": "2025-02-20T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-02-22T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "REGULAR",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000002-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000002-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "id_animal": {
+   "$numberInt": "3"
+  },
+  "id_adoptante": {
+   "$numberInt": "3"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "3"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-14T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-01-21T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "2"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Iván Salas",
+     "relacion": "AMIGO",
+     "telefono": "968240437"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "83"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "3"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-01-21T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-01-24T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0003",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "3"
+     },
+     "fecha_programada": {
+      "$date": "2025-02-23T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-02-25T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_CON_JARDIN"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "id_animal": {
+   "$numberInt": "4"
+  },
+  "id_adoptante": {
+   "$numberInt": "4"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "4"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-17T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-01-24T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Carla Peña",
+     "relacion": "VETERINARIO",
+     "telefono": "998027796"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": false
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": false
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "74"
+   },
+   "resultado": "OBSERVADO",
+   "observaciones": "Se aprobó con compromiso de mejorar las condiciones observadas"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "4"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-01-24T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-01-27T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0004",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "4"
+     },
+     "fecha_programada": {
+      "$date": "2025-02-26T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-02-28T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000004-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "id_animal": {
+   "$numberInt": "5"
+  },
+  "id_adoptante": {
+   "$numberInt": "5"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "5"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-20T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-01-27T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "DEPARTAMENTO",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "150"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true
+   },
+   "referencias": [
+    {
+     "nombre": "Rosa Vega",
+     "relacion": "AMIGO",
+     "telefono": "938325623"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "96"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "5"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-01-27T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-01-30T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0005",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "5"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-01T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-03T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_SIN_JARDIN"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000005-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000005-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "id_animal": {
+   "$numberInt": "6"
+  },
+  "id_adoptante": {
+   "$numberInt": "6"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "6"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-23T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-01-30T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "90"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true
+   },
+   "referencias": [
+    {
+     "nombre": "Rosa Vega",
+     "relacion": "AMIGO",
+     "telefono": "981380338"
+    },
+    {
+     "nombre": "Carla Peña",
+     "relacion": "FAMILIAR",
+     "telefono": "969072565"
+    },
+    {
+     "nombre": "Carla Peña",
+     "relacion": "FAMILIAR",
+     "telefono": "930106149"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "99"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "6"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-01-30T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-02T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0006",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "6"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-04T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-06T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "id_animal": {
+   "$numberInt": "7"
+  },
+  "id_adoptante": {
+   "$numberInt": "7"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "7"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-26T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-02T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "DEPARTAMENTO",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "60"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Perro",
+      "cantidad": {
+       "$numberInt": "1"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Iván Salas",
+     "relacion": "FAMILIAR",
+     "telefono": "918505221"
+    },
+    {
+     "nombre": "Iván Salas",
+     "relacion": "VECINO",
+     "telefono": "992212100"
+    },
+    {
+     "nombre": "Luis Soto",
+     "relacion": "VECINO",
+     "telefono": "970712824"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "97"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "7"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-02T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-05T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0007",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "7"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-07T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-09T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "REGULAR",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "DEPARTAMENTO"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000007-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "id_animal": {
+   "$numberInt": "8"
+  },
+  "id_adoptante": {
+   "$numberInt": "8"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "8"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-01-29T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-05T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "150"
+    },
+    "personas": {
+     "$numberInt": "2"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "1"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Luis Soto",
+     "relacion": "VETERINARIO",
+     "telefono": "919814103"
+    },
+    {
+     "nombre": "Luis Soto",
+     "relacion": "VECINO",
+     "telefono": "926421523"
+    },
+    {
+     "nombre": "Carla Peña",
+     "relacion": "VECINO",
+     "telefono": "929190316"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "98"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "8"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-05T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-08T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0008",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "8"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-10T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-12T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000008-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000008-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "id_animal": {
+   "$numberInt": "9"
+  },
+  "id_adoptante": {
+   "$numberInt": "9"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "9"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-01T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-08T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Rosa Vega",
+     "relacion": "VECINO",
+     "telefono": "966542771"
+    },
+    {
+     "nombre": "Luis Soto",
+     "relacion": "VECINO",
+     "telefono": "952751778"
+    },
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "VECINO",
+     "telefono": "912614954"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "92"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "9"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-08T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-11T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0009",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "9"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-13T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-15T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_CON_JARDIN"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "id_animal": {
+   "$numberInt": "10"
+  },
+  "id_adoptante": {
+   "$numberInt": "10"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "10"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-04T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-11T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "75"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "VECINO",
+     "telefono": "946496546"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "95"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "10"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-11T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-14T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0010",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "10"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-16T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-18T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000010-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "id_animal": {
+   "$numberInt": "11"
+  },
+  "id_adoptante": {
+   "$numberInt": "11"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "11"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-07T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-14T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true
+   },
+   "referencias": [
+    {
+     "nombre": "Pedro Cruz",
+     "relacion": "FAMILIAR",
+     "telefono": "947455108"
+    },
+    {
+     "nombre": "Ana Torres",
+     "relacion": "AMIGO",
+     "telefono": "967085086"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": false
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "89"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "11"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-14T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-17T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0011",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "11"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-19T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-21T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_SIN_JARDIN"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000011-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000011-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "id_animal": {
+   "$numberInt": "12"
+  },
+  "id_adoptante": {
+   "$numberInt": "12"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "12"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-10T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-17T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "75"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "2"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Carla Peña",
+     "relacion": "FAMILIAR",
+     "telefono": "980721337"
+    },
+    {
+     "nombre": "Luis Soto",
+     "relacion": "FAMILIAR",
+     "telefono": "931669330"
+    },
+    {
+     "nombre": "María León",
+     "relacion": "FAMILIAR",
+     "telefono": "934313000"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "99"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "12"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-17T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-20T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0012",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "12"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-22T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-24T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "REGULAR",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "id_animal": {
+   "$numberInt": "13"
+  },
+  "id_adoptante": {
+   "$numberInt": "13"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "13"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-13T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-20T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "90"
+    },
+    "personas": {
+     "$numberInt": "5"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Ana Torres",
+     "relacion": "FAMILIAR",
+     "telefono": "977867728"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "85"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "13"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-20T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-23T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0013",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "13"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-25T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-27T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "DEPARTAMENTO"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000013-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "id_animal": {
+   "$numberInt": "14"
+  },
+  "id_adoptante": {
+   "$numberInt": "14"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "14"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-16T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-23T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Luis Soto",
+     "relacion": "AMIGO",
+     "telefono": "955997036"
+    },
+    {
+     "nombre": "Luis Soto",
+     "relacion": "AMIGO",
+     "telefono": "964317606"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": false
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": false
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": false
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "62"
+   },
+   "resultado": "OBSERVADO",
+   "observaciones": "Se aprobó con compromiso de mejorar las condiciones observadas"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "14"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-23T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-02-26T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0014",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "14"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-28T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-03-30T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000014-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000014-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "id_animal": {
+   "$numberInt": "15"
+  },
+  "id_adoptante": {
+   "$numberInt": "15"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "15"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-19T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-02-26T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "DEPARTAMENTO",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "60"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "María León",
+     "relacion": "AMIGO",
+     "telefono": "949333645"
+    },
+    {
+     "nombre": "Ana Torres",
+     "relacion": "VETERINARIO",
+     "telefono": "934877528"
+    },
+    {
+     "nombre": "Carla Peña",
+     "relacion": "VECINO",
+     "telefono": "969837566"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": false
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "72"
+   },
+   "resultado": "OBSERVADO",
+   "observaciones": "Se aprobó con compromiso de mejorar las condiciones observadas"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "15"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-02-26T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-03-01T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0015",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "15"
+     },
+     "fecha_programada": {
+      "$date": "2025-03-31T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-04-02T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_CON_JARDIN"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "id_animal": {
+   "$numberInt": "16"
+  },
+  "id_adoptante": {
+   "$numberInt": "16"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "16"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-22T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-03-01T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "150"
+    },
+    "personas": {
+     "$numberInt": "5"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Perro",
+      "cantidad": {
+       "$numberInt": "1"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Ana Torres",
+     "relacion": "FAMILIAR",
+     "telefono": "945456120"
+    },
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "AMIGO",
+     "telefono": "963621481"
+    },
+    {
+     "nombre": "Ana Torres",
+     "relacion": "VETERINARIO",
+     "telefono": "913019113"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": false
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "76"
+   },
+   "resultado": "OBSERVADO",
+   "observaciones": "Se aprobó con compromiso de mejorar las condiciones observadas"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "16"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-03-01T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-03-04T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0016",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "16"
+     },
+     "fecha_programada": {
+      "$date": "2025-04-03T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-04-05T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000016-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "id_animal": {
+   "$numberInt": "17"
+  },
+  "id_adoptante": {
+   "$numberInt": "17"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "17"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-25T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-03-04T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "150"
+    },
+    "personas": {
+     "$numberInt": "2"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Iván Salas",
+     "relacion": "AMIGO",
+     "telefono": "948141534"
+    },
+    {
+     "nombre": "Carla Peña",
+     "relacion": "FAMILIAR",
+     "telefono": "978851172"
+    },
+    {
+     "nombre": "Rosa Vega",
+     "relacion": "AMIGO",
+     "telefono": "980297512"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "95"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "17"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-03-04T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-03-07T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0017",
+   "estado": "DEVUELTA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "17"
+     },
+     "fecha_programada": {
+      "$date": "2025-04-06T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-04-08T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "REGULAR",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_SIN_JARDIN"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000017-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000017-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "id_animal": {
+   "$numberInt": "18"
+  },
+  "id_adoptante": {
+   "$numberInt": "18"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "18"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-02-28T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-03-07T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "1"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Iván Salas",
+     "relacion": "FAMILIAR",
+     "telefono": "994257475"
+    },
+    {
+     "nombre": "Ana Torres",
+     "relacion": "AMIGO",
+     "telefono": "975671971"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": false
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "75"
+   },
+   "resultado": "OBSERVADO",
+   "observaciones": "Se aprobó con compromiso de mejorar las condiciones observadas"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "18"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-03-07T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-03-10T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0018",
+   "estado": "REVOCADA",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "18"
+     },
+     "fecha_programada": {
+      "$date": "2025-04-09T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-04-11T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "id_animal": {
+   "$numberInt": "19"
+  },
+  "id_adoptante": {
+   "$numberInt": "19"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "19"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-03-03T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-03-10T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "60"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Luis Soto",
+     "relacion": "AMIGO",
+     "telefono": "940968878"
+    },
+    {
+     "nombre": "Iván Salas",
+     "relacion": "VETERINARIO",
+     "telefono": "961346398"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": false
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "81"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "19"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-03-10T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-03-13T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0019",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "19"
+     },
+     "fecha_programada": {
+      "$date": "2025-04-12T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-04-14T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "DEPARTAMENTO"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000019-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "id_animal": {
+   "$numberInt": "20"
+  },
+  "id_adoptante": {
+   "$numberInt": "20"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "20"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-03-06T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-03-13T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "45"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true
+   },
+   "referencias": [
+    {
+     "nombre": "Carla Peña",
+     "relacion": "FAMILIAR",
+     "telefono": "974749410"
+    },
+    {
+     "nombre": "Ana Torres",
+     "relacion": "VETERINARIO",
+     "telefono": "946074069"
+    },
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "AMIGO",
+     "telefono": "975714920"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "99"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "20"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-03-13T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-03-16T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0020",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "20"
+     },
+     "fecha_programada": {
+      "$date": "2025-04-15T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-04-17T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000020-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000020-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "id_animal": {
+   "$numberInt": "1"
+  },
+  "id_adoptante": {
+   "$numberInt": "8"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "1"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-22T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-09-29T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "60"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "2"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Luis Soto",
+     "relacion": "AMIGO",
+     "telefono": "920014369"
+    },
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "AMIGO",
+     "telefono": "980338909"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "95"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "21"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-09-29T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-02T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0021",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "21"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-01T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-11-03T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_CON_JARDIN"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "id_animal": {
+   "$numberInt": "2"
+  },
+  "id_adoptante": {
+   "$numberInt": "9"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "2"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-23T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-09-30T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "150"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "2"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "María León",
+     "relacion": "AMIGO",
+     "telefono": "965858894"
+    },
+    {
+     "nombre": "Pedro Cruz",
+     "relacion": "VETERINARIO",
+     "telefono": "952423277"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "96"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "22"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-09-30T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-03T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0022",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "22"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-02T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-11-04T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "REGULAR",
+     "puntaje_bienestar": {
+      "$numberInt": "4"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "4"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000022-1.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "id_animal": {
+   "$numberInt": "3"
+  },
+  "id_adoptante": {
+   "$numberInt": "10"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "3"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-24T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-01T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": false,
+    "metros_cuadrados": {
+     "$numberInt": "200"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Perro",
+      "cantidad": {
+       "$numberInt": "2"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "María León",
+     "relacion": "FAMILIAR",
+     "telefono": "947666555"
+    },
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "FAMILIAR",
+     "telefono": "998849207"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": false
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "86"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "23"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-01T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-04T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0023",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "23"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-03T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-11-05T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "BUENO",
+     "puntaje_bienestar": {
+      "$numberInt": "5"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "2"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "5"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "SI"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Juguetón y tranquilo con la familia"
+       },
+       {
+        "clave": "espacio_vivienda",
+        "pregunta": "Tipo de espacio donde vive",
+        "tipo": "OPCION",
+        "valor": "CASA_SIN_JARDIN"
+       }
+      ],
+      "fotos": [
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000023-1.jpg",
+       "https://storage.huellitas.pe/seguimiento/66a000000000000000000023-2.jpg"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "id_animal": {
+   "$numberInt": "4"
+  },
+  "id_adoptante": {
+   "$numberInt": "11"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "4"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-25T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-02T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "150"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Rosa Vega",
+     "relacion": "AMIGO",
+     "telefono": "920814848"
+    },
+    {
+     "nombre": "Ana Torres",
+     "relacion": "VETERINARIO",
+     "telefono": "970513461"
+    },
+    {
+     "nombre": "Carla Peña",
+     "relacion": "VECINO",
+     "telefono": "975172784"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": false
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "82"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "24"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-02T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-05T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0024",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "24"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-04T00:00:00Z"
+     },
+     "fecha_reporte": {
+      "$date": "2025-11-06T00:00:00Z"
+     },
+     "estado": "COMPLETADO",
+     "estado_salud": "EXCELENTE",
+     "puntaje_bienestar": {
+      "$numberInt": "3"
+     },
+     "observaciones": "Mascota adaptada al nuevo hogar",
+     "encuesta": {
+      "version_formulario": {
+       "$numberInt": "1"
+      },
+      "respuestas": [
+       {
+        "clave": "alimentacion_adecuada",
+        "pregunta": "¿La mascota se alimenta con normalidad?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "adaptacion_hogar",
+        "pregunta": "Del 1 al 5, ¿cómo se adaptó al hogar?",
+        "tipo": "ESCALA",
+        "valor": {
+         "$numberInt": "3"
+        }
+       },
+       {
+        "clave": "visita_veterinaria",
+        "pregunta": "¿Asistió a control veterinario este mes?",
+        "tipo": "SI_NO",
+        "valor": "NO"
+       },
+       {
+        "clave": "conducta",
+        "pregunta": "Describa la conducta de la mascota",
+        "tipo": "TEXTO",
+        "valor": "Algo ansioso al quedarse solo"
+       }
+      ],
+      "fotos": []
+     }
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "id_animal": {
+   "$numberInt": "5"
+  },
+  "id_adoptante": {
+   "$numberInt": "12"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "5"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-26T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-03T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "120"
+    },
+    "personas": {
+     "$numberInt": "2"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "1"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Carla Peña",
+     "relacion": "FAMILIAR",
+     "telefono": "937900177"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "98"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "25"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-03T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-06T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0025",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "25"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-05T00:00:00Z"
+     },
+     "estado": "VENCIDO",
+     "observaciones": "Adoptante no respondió"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "id_animal": {
+   "$numberInt": "6"
+  },
+  "id_adoptante": {
+   "$numberInt": "13"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "6"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-27T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-04T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "75"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Perro",
+      "cantidad": {
+       "$numberInt": "2"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Pedro Cruz",
+     "relacion": "VECINO",
+     "telefono": "986452799"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": false
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "86"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "26"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-04T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-07T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0026",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "26"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-06T00:00:00Z"
+     },
+     "estado": "VENCIDO",
+     "observaciones": "Adoptante no respondió"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "id_animal": {
+   "$numberInt": "7"
+  },
+  "id_adoptante": {
+   "$numberInt": "14"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "7"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-28T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-05T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "90"
+    },
+    "personas": {
+     "$numberInt": "4"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true
+   },
+   "referencias": [
+    {
+     "nombre": "Luis Soto",
+     "relacion": "FAMILIAR",
+     "telefono": "946375806"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": false
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "85"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "27"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-05T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-08T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0027",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "27"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-07T00:00:00Z"
+     },
+     "estado": "VENCIDO",
+     "observaciones": "Adoptante no respondió"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "id_animal": {
+   "$numberInt": "8"
+  },
+  "id_adoptante": {
+   "$numberInt": "15"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "8"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-29T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-06T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "DEPARTAMENTO",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "200"
+    },
+    "personas": {
+     "$numberInt": "1"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true,
+    "mascotas_actuales": [
+     {
+      "especie": "Gato",
+      "cantidad": {
+       "$numberInt": "2"
+      }
+     }
+    ]
+   },
+   "referencias": [
+    {
+     "nombre": "Jorge Ríos",
+     "relacion": "AMIGO",
+     "telefono": "930720316"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": false
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": false
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "78"
+   },
+   "resultado": "OBSERVADO",
+   "observaciones": "Se aprobó con compromiso de mejorar las condiciones observadas"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "28"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-06T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-09T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0028",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "28"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-08T00:00:00Z"
+     },
+     "estado": "PENDIENTE"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "id_animal": {
+   "$numberInt": "9"
+  },
+  "id_adoptante": {
+   "$numberInt": "16"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "9"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-09-30T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-07T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_CON_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "120"
+    },
+    "personas": {
+     "$numberInt": "2"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": false
+   },
+   "referencias": [
+    {
+     "nombre": "Ana Torres",
+     "relacion": "VECINO",
+     "telefono": "927175419"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": true
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "92"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "29"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-07T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-10T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0029",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "29"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-09T00:00:00Z"
+     },
+     "estado": "PENDIENTE"
+    }
+   ]
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "id_animal": {
+   "$numberInt": "10"
+  },
+  "id_adoptante": {
+   "$numberInt": "17"
+  },
+  "id_administrador_evaluador": {
+   "$numberInt": "10"
+  },
+  "fecha_solicitud": {
+   "$date": "2025-10-01T00:00:00Z"
+  },
+  "estado": "APROBADA",
+  "motivo": "Deseo darle un hogar responsable",
+  "fecha_resolucion": {
+   "$date": "2025-10-08T00:00:00Z"
+  },
+  "evaluacion": {
+   "vivienda": {
+    "tipo": "CASA_SIN_JARDIN",
+    "propia": true,
+    "metros_cuadrados": {
+     "$numberInt": "90"
+    },
+    "personas": {
+     "$numberInt": "3"
+    }
+   },
+   "experiencia": {
+    "tuvo_mascotas": true
+   },
+   "referencias": [
+    {
+     "nombre": "Ana Torres",
+     "relacion": "VECINO",
+     "telefono": "971832849"
+    }
+   ],
+   "checklist": [
+    {
+     "item": "Acepta visitas de seguimiento",
+     "cumple": true
+    },
+    {
+     "item": "Todos en casa están de acuerdo",
+     "cumple": true
+    },
+    {
+     "item": "Tiene tiempo para paseos y cuidado",
+     "cumple": false
+    },
+    {
+     "item": "Puede cubrir gastos veterinarios",
+     "cumple": true
+    },
+    {
+     "item": "Vivienda con espacio seguro",
+     "cumple": true
+    }
+   ],
+   "puntaje": {
+    "$numberInt": "89"
+   },
+   "resultado": "APTO"
+  },
+  "adopcion": {
+   "id_adopcion": {
+    "$numberInt": "30"
+   },
+   "fecha_adopcion": {
+    "$date": "2025-10-08T00:00:00Z"
+   },
+   "fecha_entrega": {
+    "$date": "2025-10-11T00:00:00Z"
+   },
+   "numero_contrato": "CT-2025-0030",
+   "estado": "VIGENTE",
+   "seguimientos": [
+    {
+     "id_seguimiento": {
+      "$numberInt": "30"
+     },
+     "fecha_programada": {
+      "$date": "2025-11-10T00:00:00Z"
+     },
+     "estado": "PENDIENTE"
+    }
+   ]
+  }
+ }
+]

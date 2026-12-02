@@ -1,0 +1,1052 @@
+[
+ {
+  "_id": {
+   "$numberInt": "1"
+  },
+  "id_albergue": {
+   "$numberInt": "1"
+  },
+  "id_donante": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-02-10T11:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BILLETERA_DIGITAL",
+  "monto": {
+   "$numberDouble": "75.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "1"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000001",
+   "fecha_emision": {
+    "$date": "2025-02-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "75.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000001.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "2"
+  },
+  "id_albergue": {
+   "$numberInt": "2"
+  },
+  "id_donante": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2025-03-10T12:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "EFECTIVO",
+  "monto": {
+   "$numberDouble": "100.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "2"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000002",
+   "fecha_emision": {
+    "$date": "2025-03-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "100.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000002.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "3"
+  },
+  "id_albergue": {
+   "$numberInt": "3"
+  },
+  "id_donante": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2025-04-10T13:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "DEPOSITO",
+  "monto": {
+   "$numberDouble": "125.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "3"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000003",
+   "fecha_emision": {
+    "$date": "2025-04-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "125.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000003.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "4"
+  },
+  "id_albergue": {
+   "$numberInt": "4"
+  },
+  "id_donante": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-05-10T14:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BANCARIO_DIGITAL",
+  "monto": {
+   "$numberDouble": "150.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "4"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000004",
+   "fecha_emision": {
+    "$date": "2025-05-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "150.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000004.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "5"
+  },
+  "id_albergue": {
+   "$numberInt": "5"
+  },
+  "id_donante": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2025-06-10T15:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BILLETERA_DIGITAL",
+  "monto": {
+   "$numberDouble": "175.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "5"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000005",
+   "fecha_emision": {
+    "$date": "2025-06-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "175.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000005.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "6"
+  },
+  "id_albergue": {
+   "$numberInt": "6"
+  },
+  "id_donante": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2025-07-10T16:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "EFECTIVO",
+  "monto": {
+   "$numberDouble": "200.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "6"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000006",
+   "fecha_emision": {
+    "$date": "2025-07-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "200.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000006.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "7"
+  },
+  "id_albergue": {
+   "$numberInt": "7"
+  },
+  "id_donante": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-08-10T17:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "DEPOSITO",
+  "monto": {
+   "$numberDouble": "225.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "7"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000007",
+   "fecha_emision": {
+    "$date": "2025-08-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "225.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000007.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "8"
+  },
+  "id_albergue": {
+   "$numberInt": "8"
+  },
+  "id_donante": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2025-09-10T10:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BANCARIO_DIGITAL",
+  "monto": {
+   "$numberDouble": "250.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "8"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000008",
+   "fecha_emision": {
+    "$date": "2025-09-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "250.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000008.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "9"
+  },
+  "id_albergue": {
+   "$numberInt": "9"
+  },
+  "id_donante": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2025-10-10T11:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BILLETERA_DIGITAL",
+  "monto": {
+   "$numberDouble": "275.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "9"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000009",
+   "fecha_emision": {
+    "$date": "2025-10-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "275.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000009.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "10"
+  },
+  "id_albergue": {
+   "$numberInt": "10"
+  },
+  "id_donante": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-11-10T12:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "EFECTIVO",
+  "monto": {
+   "$numberDouble": "300.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "10"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000010",
+   "fecha_emision": {
+    "$date": "2025-11-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "300.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000010.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "11"
+  },
+  "id_albergue": {
+   "$numberInt": "11"
+  },
+  "id_donante": {
+   "$numberInt": "11"
+  },
+  "fecha": {
+   "$date": "2025-12-10T13:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "DEPOSITO",
+  "monto": {
+   "$numberDouble": "325.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "11"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000011",
+   "fecha_emision": {
+    "$date": "2025-12-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "325.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000011.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "12"
+  },
+  "id_albergue": {
+   "$numberInt": "12"
+  },
+  "id_donante": {
+   "$numberInt": "12"
+  },
+  "fecha": {
+   "$date": "2025-01-10T14:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BANCARIO_DIGITAL",
+  "monto": {
+   "$numberDouble": "350.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "12"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000012",
+   "fecha_emision": {
+    "$date": "2025-01-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "350.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000012.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "13"
+  },
+  "id_albergue": {
+   "$numberInt": "13"
+  },
+  "id_donante": {
+   "$numberInt": "13"
+  },
+  "fecha": {
+   "$date": "2025-02-10T15:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "BILLETERA_DIGITAL",
+  "monto": {
+   "$numberDouble": "375.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "13"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000013",
+   "fecha_emision": {
+    "$date": "2025-02-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "375.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000013.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "14"
+  },
+  "id_albergue": {
+   "$numberInt": "14"
+  },
+  "id_donante": {
+   "$numberInt": "14"
+  },
+  "fecha": {
+   "$date": "2025-03-10T16:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "EFECTIVO",
+  "monto": {
+   "$numberDouble": "400.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "14"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000014",
+   "fecha_emision": {
+    "$date": "2025-03-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "400.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000014.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "15"
+  },
+  "id_albergue": {
+   "$numberInt": "15"
+  },
+  "id_donante": {
+   "$numberInt": "15"
+  },
+  "fecha": {
+   "$date": "2025-04-10T17:00:00Z"
+  },
+  "tipo": "MONETARIA",
+  "medio_pago": "DEPOSITO",
+  "monto": {
+   "$numberDouble": "425.0"
+  },
+  "comprobante": {
+   "id_comprobante": {
+    "$numberInt": "15"
+   },
+   "tipo": "RECIBO",
+   "numero": "R001-000015",
+   "fecha_emision": {
+    "$date": "2025-04-10T00:00:00Z"
+   },
+   "monto": {
+    "$numberDouble": "425.0"
+   },
+   "archivo_url": "https://storage.huellitas.pe/recibos/R001-000015.pdf"
+  }
+ },
+ {
+  "_id": {
+   "$numberInt": "16"
+  },
+  "id_albergue": {
+   "$numberInt": "16"
+  },
+  "id_donante": {
+   "$numberInt": "16"
+  },
+  "fecha": {
+   "$date": "2025-05-10T10:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "1"
+    },
+    "descripcion_bien": "Alimento para gato",
+    "cantidad": {
+     "$numberDouble": "6.0"
+    },
+    "unidad": "KG"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "2"
+    },
+    "descripcion_bien": "Mantas",
+    "cantidad": {
+     "$numberDouble": "7.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "17"
+  },
+  "id_albergue": {
+   "$numberInt": "17"
+  },
+  "id_donante": {
+   "$numberInt": "17"
+  },
+  "fecha": {
+   "$date": "2025-06-10T11:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "3"
+    },
+    "descripcion_bien": "Collares",
+    "cantidad": {
+     "$numberDouble": "8.0"
+    },
+    "unidad": "UNIDAD"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "4"
+    },
+    "descripcion_bien": "Arena sanitaria",
+    "cantidad": {
+     "$numberDouble": "9.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "18"
+  },
+  "id_albergue": {
+   "$numberInt": "18"
+  },
+  "id_donante": {
+   "$numberInt": "18"
+  },
+  "fecha": {
+   "$date": "2025-07-10T12:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "5"
+    },
+    "descripcion_bien": "Desinfectante",
+    "cantidad": {
+     "$numberDouble": "10.0"
+    },
+    "unidad": "LITRO"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "6"
+    },
+    "descripcion_bien": "Platos de acero",
+    "cantidad": {
+     "$numberDouble": "11.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "19"
+  },
+  "id_albergue": {
+   "$numberInt": "19"
+  },
+  "id_donante": {
+   "$numberInt": "19"
+  },
+  "fecha": {
+   "$date": "2025-08-10T13:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "7"
+    },
+    "descripcion_bien": "Medicamentos antiparasitarios",
+    "cantidad": {
+     "$numberDouble": "12.0"
+    },
+    "unidad": "CAJA"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "8"
+    },
+    "descripcion_bien": "Alimento balanceado para perro",
+    "cantidad": {
+     "$numberDouble": "13.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "20"
+  },
+  "id_albergue": {
+   "$numberInt": "20"
+  },
+  "id_donante": {
+   "$numberInt": "20"
+  },
+  "fecha": {
+   "$date": "2025-09-10T14:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "9"
+    },
+    "descripcion_bien": "Alimento para gato",
+    "cantidad": {
+     "$numberDouble": "14.0"
+    },
+    "unidad": "KG"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "10"
+    },
+    "descripcion_bien": "Mantas",
+    "cantidad": {
+     "$numberDouble": "5.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "21"
+  },
+  "id_albergue": {
+   "$numberInt": "1"
+  },
+  "id_donante": {
+   "$numberInt": "1"
+  },
+  "fecha": {
+   "$date": "2025-10-10T15:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "11"
+    },
+    "descripcion_bien": "Collares",
+    "cantidad": {
+     "$numberDouble": "6.0"
+    },
+    "unidad": "UNIDAD"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "12"
+    },
+    "descripcion_bien": "Arena sanitaria",
+    "cantidad": {
+     "$numberDouble": "7.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "22"
+  },
+  "id_albergue": {
+   "$numberInt": "2"
+  },
+  "id_donante": {
+   "$numberInt": "2"
+  },
+  "fecha": {
+   "$date": "2025-11-10T16:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "13"
+    },
+    "descripcion_bien": "Desinfectante",
+    "cantidad": {
+     "$numberDouble": "8.0"
+    },
+    "unidad": "LITRO"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "14"
+    },
+    "descripcion_bien": "Platos de acero",
+    "cantidad": {
+     "$numberDouble": "9.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "23"
+  },
+  "id_albergue": {
+   "$numberInt": "3"
+  },
+  "id_donante": {
+   "$numberInt": "3"
+  },
+  "fecha": {
+   "$date": "2025-12-10T17:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "15"
+    },
+    "descripcion_bien": "Medicamentos antiparasitarios",
+    "cantidad": {
+     "$numberDouble": "10.0"
+    },
+    "unidad": "CAJA"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "16"
+    },
+    "descripcion_bien": "Alimento balanceado para perro",
+    "cantidad": {
+     "$numberDouble": "11.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "24"
+  },
+  "id_albergue": {
+   "$numberInt": "4"
+  },
+  "id_donante": {
+   "$numberInt": "4"
+  },
+  "fecha": {
+   "$date": "2025-01-10T10:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "17"
+    },
+    "descripcion_bien": "Alimento para gato",
+    "cantidad": {
+     "$numberDouble": "12.0"
+    },
+    "unidad": "KG"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "18"
+    },
+    "descripcion_bien": "Mantas",
+    "cantidad": {
+     "$numberDouble": "13.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "25"
+  },
+  "id_albergue": {
+   "$numberInt": "5"
+  },
+  "id_donante": {
+   "$numberInt": "5"
+  },
+  "fecha": {
+   "$date": "2025-02-10T11:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "19"
+    },
+    "descripcion_bien": "Collares",
+    "cantidad": {
+     "$numberDouble": "14.0"
+    },
+    "unidad": "UNIDAD"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "20"
+    },
+    "descripcion_bien": "Arena sanitaria",
+    "cantidad": {
+     "$numberDouble": "5.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "26"
+  },
+  "id_albergue": {
+   "$numberInt": "6"
+  },
+  "id_donante": {
+   "$numberInt": "6"
+  },
+  "fecha": {
+   "$date": "2025-03-10T12:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "21"
+    },
+    "descripcion_bien": "Desinfectante",
+    "cantidad": {
+     "$numberDouble": "6.0"
+    },
+    "unidad": "LITRO"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "22"
+    },
+    "descripcion_bien": "Platos de acero",
+    "cantidad": {
+     "$numberDouble": "7.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "27"
+  },
+  "id_albergue": {
+   "$numberInt": "7"
+  },
+  "id_donante": {
+   "$numberInt": "7"
+  },
+  "fecha": {
+   "$date": "2025-04-10T13:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "23"
+    },
+    "descripcion_bien": "Medicamentos antiparasitarios",
+    "cantidad": {
+     "$numberDouble": "8.0"
+    },
+    "unidad": "CAJA"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "24"
+    },
+    "descripcion_bien": "Alimento balanceado para perro",
+    "cantidad": {
+     "$numberDouble": "9.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "28"
+  },
+  "id_albergue": {
+   "$numberInt": "8"
+  },
+  "id_donante": {
+   "$numberInt": "8"
+  },
+  "fecha": {
+   "$date": "2025-05-10T14:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "25"
+    },
+    "descripcion_bien": "Alimento para gato",
+    "cantidad": {
+     "$numberDouble": "10.0"
+    },
+    "unidad": "KG"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "26"
+    },
+    "descripcion_bien": "Mantas",
+    "cantidad": {
+     "$numberDouble": "11.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "29"
+  },
+  "id_albergue": {
+   "$numberInt": "9"
+  },
+  "id_donante": {
+   "$numberInt": "9"
+  },
+  "fecha": {
+   "$date": "2025-06-10T15:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "27"
+    },
+    "descripcion_bien": "Collares",
+    "cantidad": {
+     "$numberDouble": "12.0"
+    },
+    "unidad": "UNIDAD"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "28"
+    },
+    "descripcion_bien": "Arena sanitaria",
+    "cantidad": {
+     "$numberDouble": "13.0"
+    },
+    "unidad": "KG"
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$numberInt": "30"
+  },
+  "id_albergue": {
+   "$numberInt": "10"
+  },
+  "id_donante": {
+   "$numberInt": "10"
+  },
+  "fecha": {
+   "$date": "2025-07-10T16:00:00Z"
+  },
+  "tipo": "ESPECIE",
+  "detalles": [
+   {
+    "id_detalle": {
+     "$numberInt": "29"
+    },
+    "descripcion_bien": "Desinfectante",
+    "cantidad": {
+     "$numberDouble": "14.0"
+    },
+    "unidad": "LITRO"
+   },
+   {
+    "id_detalle": {
+     "$numberInt": "30"
+    },
+    "descripcion_bien": "Platos de acero",
+    "cantidad": {
+     "$numberDouble": "5.0"
+    },
+    "unidad": "UNIDAD"
+   }
+  ]
+ }
+]
