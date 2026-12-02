@@ -1,0 +1,22 @@
+// TrazHuella - consultas aggregate() de Loy Berry Abendaño Huarancca
+// Pegar directamente en la consola >_MONGOSH de MongoDB Compass
+use trazhuella
+
+// AGGREGATE-01.1. Cantidad de animales por albergue y estado, con el nombre del albergue ($lookup a albergues)
+db.animales.aggregate([
+  { $group: { _id: { albergue: "$id_albergue", estado: "$estado" }, animales: { $sum: 1 } } },
+  { $lookup: { from: "albergues", localField: "_id.albergue", foreignField: "_id", as: "albergue" } },
+  { $unwind: "$albergue" },
+  { $project: { _id: 0, albergue: "$albergue.nombre", estado: "$_id.estado", animales: 1 } },
+  { $sort: { estado: 1, albergue: 1 } },
+  { $limit: 8 }
+]);
+
+// AGGREGATE-01.2. Etiquetas más usadas en los perfiles públicos, separadas por especie
+db.animales.aggregate([
+  { $unwind: "$perfil_publico.etiquetas" },
+  { $group: { _id: { especie: "$especie.nombre", etiqueta: "$perfil_publico.etiquetas" }, perfiles: { $sum: 1 } } },
+  { $project: { _id: 0, especie: "$_id.especie", etiqueta: "$_id.etiqueta", perfiles: 1 } },
+  { $sort: { especie: 1, perfiles: -1, etiqueta: 1 } },
+  { $limit: 8 }
+]);

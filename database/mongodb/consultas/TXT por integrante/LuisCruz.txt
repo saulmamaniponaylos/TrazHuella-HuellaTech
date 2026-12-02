@@ -1,0 +1,36 @@
+// TrazHuella - 2 find() y 2 aggregate() de Luis Angel Cruz Lozano
+// Pegar directamente en la consola >_MONGOSH de MongoDB Compass
+use trazhuella
+
+// FIND-04.1. Donaciones en dinero mayores a S/ 200 hechas por billetera digital o depósito, con su comprobante
+db.donaciones.find(
+  { tipo: "MONETARIA", medio_pago: { $in: ["BILLETERA_DIGITAL", "DEPOSITO"] }, monto: { $gt: 200 } },
+  { id_donante: 1, id_albergue: 1, fecha: 1, medio_pago: 1, monto: 1, "comprobante.numero": 1 }
+).sort({ monto: -1 });
+
+// FIND-04.2. Donaciones en especie que incluyen alimento para los animales
+db.donaciones.find(
+  { tipo: "ESPECIE", detalles: { $elemMatch: { descripcion_bien: { $regex: "^Alimento" } } } },
+  { id_donante: 1, id_albergue: 1, fecha: 1, detalles: 1 }
+);
+
+// AGGREGATE-04.1. Total donado en dinero por cada donante, con su nombre ($lookup a donantes)
+db.donaciones.aggregate([
+  { $match: { tipo: "MONETARIA" } },
+  { $group: { _id: "$id_donante", donaciones: { $sum: 1 }, total: { $sum: "$monto" } } },
+  { $lookup: { from: "donantes", localField: "_id", foreignField: "_id", as: "donante" } },
+  { $unwind: "$donante" },
+  { $project: { _id: 0, donante: "$donante.nombre", tipo: "$donante.tipo", donaciones: 1, total: 1 } },
+  { $sort: { total: -1 } },
+  { $limit: 5 }
+]);
+
+// AGGREGATE-04.2. Bienes recibidos en especie: cantidad total por bien y unidad
+db.donaciones.aggregate([
+  { $match: { tipo: "ESPECIE" } },
+  { $unwind: "$detalles" },
+  { $group: { _id: { bien: "$detalles.descripcion_bien", unidad: "$detalles.unidad" },
+              cantidad: { $sum: "$detalles.cantidad" }, donaciones: { $sum: 1 } } },
+  { $project: { _id: 0, bien: "$_id.bien", unidad: "$_id.unidad", cantidad: 1, donaciones: 1 } },
+  { $sort: { cantidad: -1 } }
+]);

@@ -1,0 +1,15 @@
+// TrazHuella - consultas find() de Loy Berry Abendaño Huarancca
+// Pegar directamente en la consola >_MONGOSH de MongoDB Compass
+use trazhuella
+
+// FIND-01.1. Animales en adopción que pueden vivir en departamento, del perfil más visitado al menos visitado
+db.animales.find(
+  { estado: "EN_ADOPCION", "perfil_publico.publicado": true, "perfil_publico.compatibilidad.departamento": true },
+  { nombre: 1, "especie.nombre": 1, "raza.nombre": 1, "perfil_publico.etiquetas": 1, "perfil_publico.visitas": 1 }
+).sort({ "perfil_publico.visitas": -1 });
+
+// FIND-01.2. Animales con necesidades especiales que el adoptante debe conocer
+db.animales.find(
+  { "perfil_publico.necesidades_especiales.0": { $exists: true } },
+  { nombre: 1, "especie.nombre": 1, estado: 1, "perfil_publico.necesidades_especiales": 1 }
+);
