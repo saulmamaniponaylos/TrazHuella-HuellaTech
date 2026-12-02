@@ -1,0 +1,6 @@
+* text=auto
+*.sql text eol=crlf
+*.js text
+*.json text
+*.pdf binary
+*.png binary
